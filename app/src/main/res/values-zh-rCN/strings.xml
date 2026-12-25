@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The phone's language is Chinese: Android picks these instead of values/strings.xml (跟随系统). Keep the keys and the
+         %1$s / %1$d arguments the English ones have; tools/l10n/sync.py copies nothing here, the resources go into the APK. -->
+    <string name="not_supported_yet">尚不支持</string>
+    <string name="cheats_title">作弊</string>
+    <string name="cheats_caution">作弊后的数值会在游戏存档时保存。</string>
+    <string name="cheats_off">无作弊</string>
+    <string name="cheats_files_title">作弊文件</string>
+    <string name="cheats_files_note">游戏自带的文件，以及你为这个游戏构建导入的 Atmosphère 格式文件</string>
+    <string name="cheats_shipped">%1$s（随应用附带）</string>
+    <string name="cheats_shipped_missing">游戏自带的文件：重新准备即可把它加入此游戏的包</string>
+    <string name="cheats_import_file">导入作弊文件…</string>
+    <string name="cheats_export">导出作弊…</string>
+    <string name="cheats_import_zip">导入作弊…</string>
+    <string name="cheats_remove">移除</string>
+    <string name="cheats_imported">已导入 %1$s。其作弊项会在下次启动后列在游戏内面板中。</string>
+    <string name="cheats_refused">未导入：%1$s</string>
+    <string name="cheats_zip_done">已导入 %1$d 个作弊文件及作弊开关。</string>
+    <string name="cheats_exported">作弊已导出。</string>
+</resources>

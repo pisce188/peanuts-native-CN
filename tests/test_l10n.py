@@ -3,6 +3,7 @@ l10n/patterns_test.tsv says, the copy the app reads (app/src/main/assets/l10n) m
 screens' text goes through dev.peanuts.app.Tr."""
 
 import io
+import re
 import sys
 import unittest
 from contextlib import redirect_stderr
@@ -43,6 +44,27 @@ class Catalog(unittest.TestCase):
         for source_text, target in catalog.exact.items():
             self.assertIsNone(catalog.translate(target), source_text)
             self.assertEqual(catalog.show(target), target)
+
+
+class AndroidResources(unittest.TestCase):
+    """The strings the app carries in res/values: Android picks values-zh-rCN when the phone's language is Chinese."""
+
+    def test_every_resource_has_its_chinese(self):
+        values = ROOT / 'app' / 'src' / 'main' / 'res' / 'values' / 'strings.xml'
+        chinese = ROOT / 'app' / 'src' / 'main' / 'res' / 'values-zh-rCN' / 'strings.xml'
+        en = resource_keys(values.read_text(encoding='utf-8'))
+        zh = resource_keys(chinese.read_text(encoding='utf-8'))
+        self.assertEqual(sorted(en), sorted(zh))
+        for key, text in chinese_strings(chinese.read_text(encoding='utf-8')).items():
+            self.assertTrue(any('\u4e00' <= c <= '\u9fff' for c in text), key)
+
+
+def resource_keys(xml):
+    return set(re.findall(r'<string name="([\w_]+)"', xml))
+
+
+def chinese_strings(xml):
+    return dict(re.findall(r'<string name="([\w_]+)">(.*?)</string>', xml, re.S))
 
 
 class Wiring(unittest.TestCase):
