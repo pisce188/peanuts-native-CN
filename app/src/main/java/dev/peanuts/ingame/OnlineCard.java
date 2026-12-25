@@ -1,5 +1,6 @@
 package dev.peanuts.ingame;
 
+import dev.peanuts.app.TrTextView;
 import android.app.Activity;
 import android.content.Context;
 import android.graphics.Typeface;
@@ -153,7 +154,7 @@ public final class OnlineCard {
     }
 
     private static TextView text(Context c, String s, float sp, int color, boolean medium) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(s);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp);
         t.setTextColor(color);

@@ -1,5 +1,7 @@
 package dev.peanuts.ingame;
 
+import dev.peanuts.app.Tr;
+import dev.peanuts.app.TrTextView;
 import android.app.AlertDialog;
 import android.content.Context;
 import android.graphics.Typeface;
@@ -208,7 +210,7 @@ public final class PlayersTab extends LinearLayout {
                 t.setAccessibilityLiveRegion(ACCESSIBILITY_LIVE_REGION_POLITE);
                 add(t);
             }
-            TextView n = new dev.peanuts.app.TrTextView(c);   // a note as SidePanel.note makes it (PanelPolish gives it the panel's note look)
+            TextView n = new TrTextView(c);   // a note as SidePanel.note makes it (PanelPolish gives it the panel's note look)
             n.setText(PlayersList.note(r));
             n.setTextSize(12);
             n.setTextColor(android.graphics.Color.LTGRAY);
@@ -308,8 +310,8 @@ public final class PlayersTab extends LinearLayout {
      * confirm presses what has the focus (on the field: the keyboard), back cancels; the keyboard's Go is Join
      */
     private void askCode(Context c) {
-        EditText in = new dev.peanuts.app.TrEditText(c);
-        in.setHint(dev.peanuts.app.Tr.t(LocalText.CODE_FIELD));
+        EditText in = new EditText(c);
+        in.setHint(Tr.t(LocalText.CODE_FIELD));
         in.setSingleLine(true);
         in.setImportantForAutofill(View.IMPORTANT_FOR_AUTOFILL_NO);   // a room code: no names or passwords offered over it
         in.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
@@ -405,7 +407,7 @@ public final class PlayersTab extends LinearLayout {
     // ---- Views in the panel's look (Look; ModsTab's rows) ----
 
     private TextView text(Context c, String s, float sp, int color, boolean medium) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(s);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp);
         t.setTextColor(color);

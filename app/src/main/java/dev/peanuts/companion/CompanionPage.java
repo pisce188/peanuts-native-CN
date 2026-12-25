@@ -1,5 +1,6 @@
 package dev.peanuts.companion;
 
+import dev.peanuts.app.TrTextView;
 import android.content.Context;
 import android.graphics.Bitmap;
 import android.graphics.Color;
@@ -324,7 +325,7 @@ final class CompanionPage {
     }
 
     private TextView text(String s, int sp, int color, Typeface face) {
-        TextView t = new dev.peanuts.app.TrTextView(getContext());
+        TextView t = new TrTextView(getContext());
         t.setText(s);
         t.setTextSize(sp);
         t.setTextColor(color);

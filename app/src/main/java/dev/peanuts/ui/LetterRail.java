@@ -1,5 +1,6 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.TrTextView;
 import android.content.Context;
 import android.graphics.Canvas;
 import android.graphics.Paint;
@@ -108,7 +109,7 @@ final class LetterRail extends View {
         TextView b;
         if (old instanceof TextView) b = (TextView) old;
         else {
-            b = new dev.peanuts.app.TrTextView(c);
+            b = new TrTextView(c);
             b.setTag(TAG + ".bubble");
             b.setGravity(Gravity.CENTER);
             b.setTypeface(PUi.face(800));

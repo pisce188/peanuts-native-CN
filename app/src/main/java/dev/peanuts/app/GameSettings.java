@@ -893,12 +893,12 @@ final class GameSettings {
     }
 
     private static void env(MainActivity a, Game g, Runnable done) {
-        EditText t = new dev.peanuts.app.TrEditText(a);
+        EditText t = new EditText(a);
         t.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         t.setMinLines(4);
         t.setTypeface(android.graphics.Typeface.MONOSPACE);
         t.setTextSize(13);
-        t.setHint(dev.peanuts.app.Tr.t("DM_WATCH_STALL=25"));
+        t.setHint(Tr.t("DM_WATCH_STALL=25"));
         t.setText(Prefs.gameEnv(a, g.titleId));
         dev.peanuts.ui.Sheet.Body box = new dev.peanuts.ui.Sheet.Body(a);
         box.text("KEY=VALUE lines for the host, one a line (# starts a comment). They come after env.txt and win over it, for " + g.name + " only.");

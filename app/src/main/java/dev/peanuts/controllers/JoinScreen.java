@@ -1,5 +1,6 @@
 package dev.peanuts.controllers;
 
+import dev.peanuts.app.TrTextView;
 import android.animation.ValueAnimator;
 import android.content.Context;
 import android.graphics.Typeface;
@@ -305,7 +306,7 @@ public final class JoinScreen extends FrameLayout {
     }
 
     private static TextView text(Context c, String s, float sp, int colour, boolean bold) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(s);
         t.setTextSize(sp);
         t.setTextColor(colour);

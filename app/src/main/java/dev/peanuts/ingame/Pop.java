@@ -1,5 +1,6 @@
 package dev.peanuts.ingame;
 
+import dev.peanuts.app.TrTextView;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
@@ -187,7 +188,7 @@ public final class Pop {
     }
 
     static TextView text(Context c, CharSequence s, float sp, int color) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(s);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp);
         t.setTextColor(color);

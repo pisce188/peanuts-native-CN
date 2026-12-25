@@ -1,5 +1,6 @@
 package dev.peanuts.ingame;
 
+import dev.peanuts.app.TrTextView;
 import android.content.Context;
 import android.graphics.Typeface;
 import android.graphics.drawable.Drawable;
@@ -89,7 +90,7 @@ public final class Row extends LinearLayout {
     }
 
     private TextView say(int sp, int color) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp * text);
         t.setTextColor(color);
         return t;

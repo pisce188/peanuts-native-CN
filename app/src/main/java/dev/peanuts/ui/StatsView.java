@@ -1,5 +1,6 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.TrTextView;
 import android.app.ActivityManager;
 import android.content.Context;
 import android.content.Intent;
@@ -367,7 +368,7 @@ public final class StatsView extends FrameLayout {
             PUi.add(gbox, graphNote, 3, PUi.wrap());
             gbox.setOnClickListener(v -> { Haptics.play(v, Haptics.Word.TICK); graph.toggle(); frameStats(); });
             gbox.setContentDescription("Frame-time graph. Tap to switch between Live and Last 30 s.");
-        } else graphNote = new dev.peanuts.app.TrTextView(c);   // not shown: the tick writes to a view that is not on the page
+        } else graphNote = new TrTextView(c);   // not shown: the tick writes to a view that is not on the page
 
         // the tiles: every one made, the shown ones (StatsConfig.tiles) laid out in rows of four at most, or two (Simple's 2 x 2)
         mGpu = new Meter(c); mCpu = new Meter(c); mSoc = new Meter(c); mBat = new Meter(c); mRam = new Meter(c);

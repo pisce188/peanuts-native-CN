@@ -1,5 +1,6 @@
 package dev.peanuts.amiibo;
 
+import dev.peanuts.app.Tr;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
@@ -162,9 +163,9 @@ public final class AmiiboPage {
     }
 
     private static EditText searchField(Activity a) {
-        EditText e = new dev.peanuts.app.TrEditText(a);
+        EditText e = new EditText(a);
         e.setSingleLine(true);
-        e.setHint(dev.peanuts.app.Tr.t("Search all amiibo"));
+        e.setHint(Tr.t("Search all amiibo"));
         e.setText(query);
         e.setTextSize(15);
         e.setTextColor(PUi.col(a, R.color.pn_text));

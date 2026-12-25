@@ -6,7 +6,7 @@ import android.util.AttributeSet;
 import android.widget.TextView;
 
 /**
- * A TextView whose text the phone's language shows (dev.peanuts.app.Tr): setText, setHint and setContentDescription hand
+ * A TextView whose text the phone's language shows (Tr): setText, setHint and setContentDescription hand
  * the words to Tr, and getText still answers the English that was set. The screens read a label back to find its row, its
  * icon or its section (SettingsPage.title, GamePage.title, SettingsSections.place), so what they get must stay English.
  */

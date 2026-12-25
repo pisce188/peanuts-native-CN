@@ -190,7 +190,7 @@ public final class GameActivity extends Activity implements SurfaceHolder.Callba
         InGamePanel.attach(this, root, panel);   // the game menu at the left (dev.peanuts.ingame.GameMenu) and its swipe in from the left edge
         // Paused (pause(): the in-game panel's Pause, or the screen coming back with pause-on-return on): the game is suspended until a tap, or A / Start on a gamepad.
         // Under the panel and its handle, so Stop stays reachable
-        pausedView = new dev.peanuts.app.TrTextView(this);
+        pausedView = new TrTextView(this);
         pausedView.setText("Paused\n\nTap to continue  (A or Start on a gamepad)");
         pausedView.setTextColor(Color.WHITE);
         pausedView.setTextSize(22);
@@ -227,7 +227,7 @@ public final class GameActivity extends Activity implements SurfaceHolder.Callba
      *  shadow on a faint dark pill with tight padding, so it reads over any scene; touches pass through to the controls */
     static final int OVERLAY_SP = 8;
     private TextView overlayText(int gravity, float alpha) {
-        TextView t = new dev.peanuts.app.TrTextView(this);
+        TextView t = new TrTextView(this);
         float dp = getResources().getDisplayMetrics().density;
         t.setTextColor(Color.WHITE);
         t.setShadowLayer(2, 0, 0, Color.BLACK);
@@ -417,7 +417,7 @@ public final class GameActivity extends Activity implements SurfaceHolder.Callba
         GpuDriver.Info drv = GpuDriver.selected(this, titleId());
         String st = Native.skipStatus();
         Native.note("skipped work: notice shown (" + pct + " % of draws; driver: " + (drv == null ? "system" : drv.label()) + ")");
-        TextView h = new dev.peanuts.app.TrTextView(this);
+        TextView h = new TrTextView(this);
         h.setText(SkipNotice.noMesh(st) ? SkipNotice.textNoMesh(pct) : SkipNotice.text(pct, drv == null ? null : drv.label()));
         h.setTextColor(Color.WHITE);
         h.setTextSize(13);
@@ -453,7 +453,7 @@ public final class GameActivity extends Activity implements SurfaceHolder.Callba
             warmQuiet = true;
         } else if (dev.peanuts.ui.WarmNotice.shown(n)) {
             if (warmView == null) {
-                warmView = new dev.peanuts.app.TrTextView(this);
+                warmView = new TrTextView(this);
                 warmView.setTextColor(Color.WHITE);
                 warmView.setTextSize(13);
                 float dp = getResources().getDisplayMetrics().density;
@@ -1872,7 +1872,7 @@ public final class GameActivity extends Activity implements SurfaceHolder.Callba
         int how = Prefs.panelPad(this);
         String pad = how == PadPanel.OPEN_OFF ? "" : how == PadPanel.OPEN_HOME ? "\nController: press Home" : how == PadPanel.OPEN_MINUS_PLUS ? "\nController: hold − and +"
                 : "\nController: press Home, or hold − and +";
-        TextView h = new dev.peanuts.app.TrTextView(this);
+        TextView h = new TrTextView(this);
         h.setText("Menu: swipe in from the right edge, or press Back" + pad);
         h.setTextColor(Color.WHITE);
         h.setTextSize(14);

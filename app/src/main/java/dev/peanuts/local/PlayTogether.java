@@ -242,7 +242,7 @@ public final class PlayTogether {
 
         LinearLayout code = PUi.card(a);   // P4: the code or the address
         code.addView(LocalPage.label(a, LocalText.CODE_FIELD));
-        EditText field = new dev.peanuts.app.TrEditText(a);
+        EditText field = new EditText(a);
         field.setSingleLine(true);
         field.setImportantForAutofill(View.IMPORTANT_FOR_AUTOFILL_NO);   // a room code: no names or passwords offered over it
         field.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);

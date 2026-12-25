@@ -1,5 +1,6 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.TrRadioButton;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
@@ -281,7 +282,7 @@ public final class DriverActivity extends Activity {
     /** A driver to pick: a radio, its name over its line, Remove beside a custom one */
     private LinearLayout choice(String title, CharSequence line, boolean on, DriverPort.Driver d, boolean useDefault) {
         LinearLayout r = row(title, line, v -> pick(d, useDefault));
-        RadioButton radio = new dev.peanuts.app.TrRadioButton(this);
+        RadioButton radio = new TrRadioButton(this);
         radio.setChecked(on);
         radio.setClickable(false);
         radio.setFocusable(false);

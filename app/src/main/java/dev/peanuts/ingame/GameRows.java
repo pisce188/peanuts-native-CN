@@ -1,5 +1,6 @@
 package dev.peanuts.ingame;
 
+import dev.peanuts.app.TrTextView;
 import android.content.Context;
 import android.graphics.Bitmap;
 import android.graphics.Outline;
@@ -84,7 +85,7 @@ public final class GameRows extends LinearLayout {
     public View footer() { return footer; }
 
     private static TextView text(Context c, float sp, int color, boolean bold) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp);
         t.setTextColor(color);
         t.setTypeface(bold ? Typeface.DEFAULT_BOLD : Typeface.DEFAULT);

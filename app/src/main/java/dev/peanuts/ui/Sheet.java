@@ -1,5 +1,7 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.Tr;
+import dev.peanuts.app.TrTextView;
 import android.app.AlertDialog;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -84,9 +86,9 @@ public class Sheet extends AlertDialog.Builder {
     /** A line that stays in sight under the scrolling content (the in-game dialogs' buttons) */
     public Sheet foot(View v) { foot = v; return this; }
 
-    @Override public Sheet setTitle(CharSequence t) { title = dev.peanuts.app.Tr.t(t); return this; }
+    @Override public Sheet setTitle(CharSequence t) { title = Tr.t(t); return this; }
     @Override public Sheet setTitle(int res) { return setTitle(getContext().getText(res)); }
-    @Override public Sheet setMessage(CharSequence m) { message = dev.peanuts.app.Tr.t(m); return this; }
+    @Override public Sheet setMessage(CharSequence m) { message = Tr.t(m); return this; }
     @Override public Sheet setMessage(int res) { return setMessage(getContext().getText(res)); }
     @Override public Sheet setView(View v) { view = v; return this; }
     @Override public Sheet setOnKeyListener(DialogInterface.OnKeyListener l) { keys = l; return this; }
@@ -199,7 +201,7 @@ public class Sheet extends AlertDialog.Builder {
     private static CharSequence[] translated(CharSequence[] items) {
         if (items == null) return null;
         CharSequence[] out = new CharSequence[items.length];
-        for (int i = 0; i < items.length; i++) out[i] = dev.peanuts.app.Tr.t(items[i]);
+        for (int i = 0; i < items.length; i++) out[i] = Tr.t(items[i]);
         return out;
     }
 
@@ -207,20 +209,20 @@ public class Sheet extends AlertDialog.Builder {
     public static void title(AlertDialog d, CharSequence t) {
         TextView[] p = PARTS.get(d);
         if (p != null && p[0] != null) p[0].setText(t);
-        d.setTitle(dev.peanuts.app.Tr.t(t));
+        d.setTitle(Tr.t(t));
     }
 
     /** A dialog's message changes while it shows */
     public static void message(AlertDialog d, CharSequence m) {
         TextView[] p = PARTS.get(d);
         if (p != null && p[1] != null) p[1].setText(m);
-        else d.setMessage(dev.peanuts.app.Tr.t(m));
+        else d.setMessage(Tr.t(m));
     }
 
     // ---- The panel's parts
 
     private static TextView titleView(Context c, CharSequence s, boolean list) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(s);
         t.setTextSize(20);
         t.setTypeface(PUi.face(700));
@@ -300,7 +302,7 @@ public class Sheet extends AlertDialog.Builder {
         for (int w : new int[] {AlertDialog.BUTTON_POSITIVE, AlertDialog.BUTTON_NEGATIVE, AlertDialog.BUTTON_NEUTRAL}) {
             Button b = d.getButton(w);
             if (b == null) continue;
-            b.setText(dev.peanuts.app.Tr.t(b.getText()));   // the buttons' words in the phone's language (Tr)
+            b.setText(Tr.t(b.getText()));   // the buttons' words in the phone's language (Tr)
             b.setMinHeight(dp(c, 48));
             b.setMinimumHeight(dp(c, 48));
             b.setPadding(dp(c, 8), 0, dp(c, 8), 0);

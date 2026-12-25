@@ -1,5 +1,6 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.Tr;
 import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.ActivityOptions;
@@ -84,7 +85,7 @@ public final class BuildLogUi {
                     text.setText(fm == null ? "The build log could not be made: " + sentence(fe) : "No build log of " + shown + " yet. A log is written from the next build on.");
                     share.setVisibility(View.GONE);
                     save.setVisibility(View.GONE);
-                    d.getButton(AlertDialog.BUTTON_NEGATIVE).setText(dev.peanuts.app.Tr.t("OK"));
+                    d.getButton(AlertDialog.BUTTON_NEGATIVE).setText(Tr.t("OK"));
                     return;
                 }
                 text.setText(contents(fm));

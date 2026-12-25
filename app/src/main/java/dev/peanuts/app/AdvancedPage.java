@@ -41,15 +41,15 @@ final class AdvancedPage {
         content.addView(Ui.header(a, Ui.back(a, v -> back.run()), "Advanced", name, reset));
         Ui.add(content, Ui.small(a, titleId == null ? "Every switch starts at Auto: nothing is written and the app decides. A change applies at the next start; a line in env.txt or Extra environment wins."
                 : "For " + name + " only; these win over Settings > Advanced. Auto writes nothing. A change applies at the next start."), 6);
-        EditText q = new dev.peanuts.app.TrEditText(a);
-        q.setHint(dev.peanuts.app.Tr.t("Search a name, a symptom or DM_..."));
+        EditText q = new EditText(a);
+        q.setHint(Tr.t("Search a name, a symptom or DM_..."));
         q.setTextSize(15);
         q.setSingleLine(true);
         q.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         Ui.add(content, q, 8);
         LinearLayout sw = new LinearLayout(a);
         sw.setOrientation(LinearLayout.HORIZONTAL);
-        Switch exp = new dev.peanuts.app.TrSwitch(a), dv = new dev.peanuts.app.TrSwitch(a);
+        Switch exp = new TrSwitch(a), dv = new TrSwitch(a);
         exp.setText("Experimental  ");
         dv.setText("Developer  ");
         exp.setChecked(experimental);
@@ -236,7 +236,7 @@ final class AdvancedPage {
 
     private static void edit(MainActivity a, AdvancedTable.Row r, String titleId, Ui.Setting s) {
         String cur = AdvancedSettings.own(a, r.name, titleId);
-        EditText t = new dev.peanuts.app.TrEditText(a);
+        EditText t = new EditText(a);
         t.setSingleLine(true);
         double[] range = r.range();
         t.setInputType(r.type.equals("number") ? InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_FLAG_DECIMAL : InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);

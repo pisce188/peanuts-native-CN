@@ -1,5 +1,7 @@
 package dev.peanuts.ingame;
 
+import dev.peanuts.app.Tr;
+import dev.peanuts.app.TrTextView;
 import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
@@ -238,7 +240,7 @@ public final class PeanutsTab extends LinearLayout {
         r[0] = k.open(ID + 7, "edit", says.get(), "Your note for this game. You see it when you come back.", "", () -> {
             android.widget.EditText e = new android.widget.EditText(a);
             e.setText(h.note());
-            e.setHint(dev.peanuts.app.Tr.t("Where do you want to go next?"));
+            e.setHint(Tr.t("Where do you want to go next?"));
             e.setTextColor(Look.TEXT);
             e.setHintTextColor(Look.QUIET);
             e.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
@@ -577,7 +579,7 @@ public final class PeanutsTab extends LinearLayout {
     }
 
     private static TextView text(Context c, float sp, int color, boolean bold) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp);
         t.setTextColor(color);
         t.setTypeface(bold ? Typeface.DEFAULT_BOLD : Typeface.DEFAULT);

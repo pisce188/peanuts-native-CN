@@ -1,5 +1,6 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.Tr;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
@@ -2104,8 +2105,8 @@ public final class Library {
     }
 
     private void findDialog() {
-        EditText e = new dev.peanuts.app.TrEditText(a);
-        e.setHint(dev.peanuts.app.Tr.t("A game's name"));
+        EditText e = new EditText(a);
+        e.setHint(Tr.t("A game's name"));
         e.setText(find);
         e.setSingleLine(true);
         e.setSelection(find.length());

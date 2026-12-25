@@ -58,23 +58,23 @@ final class LinkPlay {
         String id = g.titleId;
         dev.peanuts.ui.Sheet.Body box = new dev.peanuts.ui.Sheet.Body(a);
         box.text("Join a world hosted in Recompia on a PC. Enter the host's IPv4 address and, for Internet / Tailscale, its room code.");
-        EditText addr = new dev.peanuts.app.TrEditText(a);
+        EditText addr = new EditText(a);
         addr.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         addr.setSingleLine(true);
-        addr.setHint(dev.peanuts.app.Tr.t("Host IPv4 address (optional :port)"));
+        addr.setHint(Tr.t("Host IPv4 address (optional :port)"));
         addr.setText(get(a, "addr", id));
         box.group(addr);
 
-        CheckBox inet = new dev.peanuts.app.TrCheckBox(a);
+        CheckBox inet = new TrCheckBox(a);
         inet.setText("Internet / Tailscale");
         inet.setChecked(internet(a, id));
         box.group(inet);
         box.note("Use the same Internet setting as the PC host. A room code is required when this is on.");
-        EditText code = new dev.peanuts.app.TrEditText(a);
+        EditText code = new EditText(a);
         code.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         code.setSingleLine(true);
         code.setTypeface(android.graphics.Typeface.MONOSPACE);
-        code.setHint(dev.peanuts.app.Tr.t("Host room code: XXXX-XXXX-XXXX-XXXX"));
+        code.setHint(Tr.t("Host room code: XXXX-XXXX-XXXX-XXXX"));
         code.setText(room(a, id));
         code.setEnabled(inet.isChecked());
         inet.setOnCheckedChangeListener((v, on) -> { code.setEnabled(on); code.setError(null); addr.setError(null); });

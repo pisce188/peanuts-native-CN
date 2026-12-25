@@ -1,5 +1,9 @@
 package dev.peanuts.mods;
 
+import dev.peanuts.app.Tr;
+import dev.peanuts.app.TrButton;
+import dev.peanuts.app.TrSwitch;
+import dev.peanuts.app.TrTextView;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
@@ -224,8 +228,8 @@ public final class ModsTab {
             if (first != null) first.requestFocus();
         };
         if (cheats >= SEARCH_FROM) {
-            search = new dev.peanuts.app.TrEditText(a);
-            search.setHint(dev.peanuts.app.Tr.t("Search " + cheats + " cheats"));
+            search = new EditText(a);
+            search.setHint(Tr.t("Search " + cheats + " cheats"));
             search.setSingleLine(true);
             search.setTextSize(14);
             search.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
@@ -310,7 +314,7 @@ public final class ModsTab {
         LinearLayout line = new LinearLayout(c);
         line.setOrientation(LinearLayout.HORIZONTAL);
         line.setGravity(Gravity.CENTER_VERTICAL);
-        TextView name = new dev.peanuts.app.TrTextView(c);
+        TextView name = new TrTextView(c);
         name.setText(b.cheat.name);
         name.setTextSize(14);
         name.setTextColor(TEXT);
@@ -323,7 +327,7 @@ public final class ModsTab {
         cl.leftMargin = Math.round(6 * dp);
         line.addView(b.chip, cl);
         col.addView(line);
-        b.desc = new dev.peanuts.app.TrTextView(c);
+        b.desc = new TrTextView(c);
         b.desc.setTextSize(12);
         b.desc.setTextColor(Color.LTGRAY);
         b.desc.setVisibility(View.GONE);
@@ -331,7 +335,7 @@ public final class ModsTab {
         if (b.key != null && CheatValues.plain(b.cheat)) col.addView(valueBar(s, b));
         r.addView(col, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 
-        b.sw = new dev.peanuts.app.TrSwitch(c);
+        b.sw = new TrSwitch(c);
         b.sw.setFocusable(false);
         b.sw.setChecked(on);
         b.sw.setContentDescription(b.cheat.name);
@@ -531,7 +535,7 @@ public final class ModsTab {
         LinearLayout box = new LinearLayout(c);
         box.setOrientation(LinearLayout.VERTICAL);
         box.addView(bar);
-        b.mark = new dev.peanuts.app.TrTextView(c);   // the marker of a set number: the file's own beside it (Reset in the details brings it back)
+        b.mark = new TrTextView(c);   // the marker of a set number: the file's own beside it (Reset in the details brings it back)
         b.mark.setTextSize(11);
         b.mark.setTextColor(QUIET);
         b.mark.setMaxLines(1);
@@ -554,7 +558,7 @@ public final class ModsTab {
     /** A round − or + for touch (not focusable: the controller's left and right step the field) */
     private static TextView stepper(Context c, String sign, View.OnClickListener click) {
         float dp = c.getResources().getDisplayMetrics().density;
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(sign);
         t.setTextSize(18);
         t.setTextColor(TEXT);
@@ -641,8 +645,8 @@ public final class ModsTab {
         AlertDialog.Builder db = dialog(s.a);
         Context c = db.getContext();
         long max = CheatValues.max(b.cheat.valueWidth);
-        EditText e = new dev.peanuts.app.TrEditText(c);   // the field alone: Sheet puts it in its column, on the panel's edges
-        e.setHint(dev.peanuts.app.Tr.t("0 to " + max));   // no message line: in landscape the keyboard leaves room for the title, the field and the buttons only
+        EditText e = new EditText(c);   // the field alone: Sheet puts it in its column, on the panel's edges
+        e.setHint(Tr.t("0 to " + max));   // no message line: in landscape the keyboard leaves room for the title, the field and the buttons only
         e.setInputType(InputType.TYPE_CLASS_NUMBER);
         e.setImeOptions(EditorInfo.IME_ACTION_DONE | EditorInfo.IME_FLAG_NO_EXTRACT_UI | EditorInfo.IME_FLAG_NO_FULLSCREEN);
         e.setSingleLine(true);
@@ -692,7 +696,7 @@ public final class ModsTab {
         dev.peanuts.ui.Sheet.Body box = new dev.peanuts.ui.Sheet.Body(c);   // Sheet puts the scroll below on the panel's edges
         box.text(line(b));
         box.note("From " + b.source + "." + (b.group.isEmpty() ? "" : " In " + b.group + "."));
-        TextView code = new dev.peanuts.app.TrTextView(c);
+        TextView code = new TrTextView(c);
         code.setText(String.join("\n", changed(b) ? CheatValues.lines(b.cheat, b.number) : b.cheat.lines));   // with the number set in the tab
         code.setTypeface(Typeface.MONOSPACE);
         code.setTextSize(12);
@@ -749,7 +753,7 @@ public final class ModsTab {
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         lp.topMargin = Math.round(5 * dp);
         r.setLayoutParams(lp);
-        TextView name = new dev.peanuts.app.TrTextView(c);
+        TextView name = new TrTextView(c);
         name.setText(m.name);
         name.setTextSize(14);
         name.setTextColor(TEXT);
@@ -759,7 +763,7 @@ public final class ModsTab {
         TextView chip = chip(c, m.misplaced() ? "Not read" : m.hasCode() ? "Needs a build" : "Next start");   // as the Mods section's (ModsSection.modRow)
         if (m.hasCode()) { chip.setTextColor(0xFF2A1D0C); ((GradientDrawable) chip.getBackground()).setColor(YELLOW); }
         r.addView(chip);
-        Switch sw = new dev.peanuts.app.TrSwitch(c);
+        Switch sw = new TrSwitch(c);
         sw.setFocusable(false);
         sw.setChecked(m.enabled);
         sw.setThumbTintList(new ColorStateList(new int[][] {{android.R.attr.state_checked}, {}}, new int[] {YELLOW, 0xFFBDC1C6}));
@@ -800,19 +804,19 @@ public final class ModsTab {
         bar.setBackground(bg);
         LinearLayout col = new LinearLayout(c);
         col.setOrientation(LinearLayout.VERTICAL);
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText("Restart the game to apply");
         t.setTextSize(13);
         t.setTypeface(Typeface.DEFAULT_BOLD);
         t.setTextColor(0xFF2A1D0C);
         col.addView(t);
-        TextView n = new dev.peanuts.app.TrTextView(c);
+        TextView n = new TrTextView(c);
         n.setText("Save in the game first");
         n.setTextSize(12);
         n.setTextColor(0xFF2A1D0C);
         col.addView(n);
         bar.addView(col, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-        Button go = new dev.peanuts.app.TrButton(c);
+        Button go = new TrButton(c);
         go.setText("Restart");
         go.setAllCaps(false);
         go.setTextColor(YELLOW);
@@ -846,7 +850,7 @@ public final class ModsTab {
 
     private static TextView chip(Context c, String s) {
         float dp = c.getResources().getDisplayMetrics().density;
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(s);
         t.setTextSize(11);
         t.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
@@ -862,7 +866,7 @@ public final class ModsTab {
 
     /** A heading as SidePanel.head makes it (PanelPolish gives it the panel's heading look) */
     private static TextView head(Context c, String s) {
-        TextView h = new dev.peanuts.app.TrTextView(c);
+        TextView h = new TrTextView(c);
         h.setText(s);
         h.setTypeface(Typeface.DEFAULT_BOLD);
         h.setTextSize(15);
@@ -872,7 +876,7 @@ public final class ModsTab {
 
     /** A note as SidePanel.note makes it */
     private static TextView note(Context c, String s) {
-        TextView n = new dev.peanuts.app.TrTextView(c);
+        TextView n = new TrTextView(c);
         n.setText(s);
         n.setTextSize(12);
         n.setTextColor(Color.LTGRAY);
@@ -893,7 +897,7 @@ public final class ModsTab {
             TextView g = chip(c, x[0]);
             g.setTextColor(TEXT);
             l.addView(g);
-            TextView t = new dev.peanuts.app.TrTextView(c);
+            TextView t = new TrTextView(c);
             t.setText(x[1]);
             t.setTextSize(11);
             t.setTextColor(QUIET);

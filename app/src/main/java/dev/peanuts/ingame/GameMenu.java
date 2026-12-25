@@ -1,5 +1,6 @@
 package dev.peanuts.ingame;
 
+import dev.peanuts.app.TrTextView;
 import android.content.Context;
 import android.graphics.Bitmap;
 import android.graphics.Outline;
@@ -176,7 +177,7 @@ public final class GameMenu extends FrameLayout {
     }
 
     TextView label(Context c, float sp, int color, int style) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp * text);
         t.setTextColor(color);
         t.setTypeface(style == Typeface.BOLD ? Typeface.DEFAULT_BOLD : Typeface.DEFAULT);

@@ -28,7 +28,7 @@ final class StepSlider {
         });
         CheckBox def = null;
         if (dflt != null) {
-            def = new dev.peanuts.app.TrCheckBox(c);
+            def = new TrCheckBox(c);
             def.setText("Default (" + dflt + ")");
             def.setChecked(!own);
             slider.setAlpha(own ? 1f : 0.4f);

@@ -61,8 +61,12 @@ class Wiring(unittest.TestCase):
 
     def test_labels_are_the_tr_views(self):
         self.assertIn('extends TextView', source('app/TrTextView.java'))
-        for widget in ('Button', 'EditText', 'CheckBox', 'Switch', 'RadioButton'):
+        for widget in ('Button', 'CheckBox', 'Switch', 'RadioButton'):
             self.assertIn('extends %s' % widget, source('app/Tr%s.java' % widget))
+        # An EditText keeps what the player typed or named: its setText is not a label the screen set, and EditText.getText()
+        # answers an Editable, so there is no TrEditText.
+        self.assertFalse((APP / 'app/TrEditText.java').exists())
+        self.assertNotIn('TrEditText', '\n'.join(p.read_text(encoding='utf-8') for p in APP.rglob('*.java')))
 
     def test_views_keep_the_english_they_were_given(self):
         # The screens find a row, its icon and its section by the label's text (SettingsPage.title,

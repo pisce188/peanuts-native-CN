@@ -1,5 +1,6 @@
 package dev.peanuts.ingame;
 
+import dev.peanuts.app.TrTextView;
 import android.content.Context;
 import android.graphics.Typeface;
 import android.util.TypedValue;
@@ -37,7 +38,7 @@ public final class Cards {
         group.setOrientation(LinearLayout.VERTICAL);
         group.setTag(TAG);
         if (name != null) {
-            TextView h = new dev.peanuts.app.TrTextView(c);
+            TextView h = new TrTextView(c);
             h.setText(name);
             h.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12 * text);
             h.setTypeface(Typeface.DEFAULT_BOLD);
@@ -87,7 +88,7 @@ public final class Cards {
 
     /** Text in the card, as far in as the rows' names */
     public TextView note(CharSequence s) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(s);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12 * text);
         t.setTextColor(Look.QUIET);

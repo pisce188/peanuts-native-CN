@@ -1,5 +1,6 @@
 package dev.peanuts.ingame;
 
+import dev.peanuts.app.TrTextView;
 import android.content.Context;
 import android.graphics.Typeface;
 import android.graphics.drawable.Drawable;
@@ -130,7 +131,7 @@ public final class Rail {
         b.setContentDescription("Back");
         b.setOnClickListener(v -> back.run());
         head.addView(b, new LinearLayout.LayoutParams(Look.dp(c, 36), Look.dp(c, 32)));
-        title = new dev.peanuts.app.TrTextView(c);
+        title = new TrTextView(c);
         title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
         title.setTextColor(Look.TEXT);
         title.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
@@ -171,7 +172,7 @@ public final class Rail {
         foot.setGravity(Gravity.CENTER_VERTICAL);
         foot.setBackgroundColor(FOOT);
         foot.setPadding(Look.dp(c, 16), Look.dp(c, 5), Look.dp(c, 14), Look.dp(c, 5));
-        help = new dev.peanuts.app.TrTextView(c);
+        help = new TrTextView(c);
         help.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         help.setTextColor(0xFFD0D3D8);
         help.setLineSpacing(0, 1.1f);
@@ -285,7 +286,7 @@ public final class Rail {
         a.setGravity(Gravity.CENTER_VERTICAL);
         a.setPadding(Look.dp(c, 5), Look.dp(c, 4), Look.dp(c, 14), Look.dp(c, 4));
         a.setBackground(Look.round(Look.ROW, Look.dp(c, 999)));
-        TextView k = new dev.peanuts.app.TrTextView(c);
+        TextView k = new TrTextView(c);
         k.setText(key);
         k.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         k.setTypeface(Typeface.DEFAULT_BOLD);
@@ -297,7 +298,7 @@ public final class Rail {
         dot.setColor(Look.TEXT);
         k.setBackground(dot);
         a.addView(k, new LinearLayout.LayoutParams(Look.dp(c, 24), Look.dp(c, 24)));
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(label);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
         t.setTextColor(Look.TEXT);

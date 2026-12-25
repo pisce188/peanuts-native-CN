@@ -97,7 +97,7 @@ final class StorageUi {
             box.group(Ui.section(a, k.title + " \u00b7 " + StorageScan.bytes(StorageScan.total(e.getValue()))));
             box.note(k.about);
             for (StorageScan.Item it : e.getValue()) {
-                CheckBox cb = new dev.peanuts.app.TrCheckBox(a);
+                CheckBox cb = new TrCheckBox(a);
                 cb.setText(it.label + " · " + StorageScan.bytes(it.bytes));
                 cb.setChecked(k.preselected);
                 cb.setOnCheckedChangeListener((b, on) -> sum.run());

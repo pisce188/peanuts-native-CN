@@ -1,5 +1,6 @@
 package dev.peanuts.companion;
 
+import dev.peanuts.app.TrTextView;
 import android.app.Activity;
 import android.app.Dialog;
 import android.content.Context;
@@ -134,7 +135,7 @@ public final class ArrangeScreens extends Dialog {
     }
 
     private static TextView label(Context c, String s, int color, int bg) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(s);
         t.setTextColor(color);
         t.setTextSize(15);

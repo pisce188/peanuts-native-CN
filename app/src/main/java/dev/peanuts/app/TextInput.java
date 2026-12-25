@@ -106,7 +106,7 @@ final class TextInput {
         if (r == null || r.done || r.dialog != null || a == null || a.isFinishing() || a.isDestroyed()) return;
         int min = r.max > 0 ? Math.min(r.min, r.max) : r.min;
 
-        EditText field = new dev.peanuts.app.TrEditText(a);
+        EditText field = new EditText(a);
         field.setId(android.R.id.edit);
         field.setSingleLine(true);
         field.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
@@ -117,7 +117,7 @@ final class TextInput {
         if (r.max > 0 && text.length() > r.max) text = text.substring(0, r.max);
         field.setText(text);
         field.setSelection(field.getText().length());
-        if (!r.guide.isEmpty()) field.setHint(dev.peanuts.app.Tr.t(r.guide));
+        if (!r.guide.isEmpty()) field.setHint(Tr.t(r.guide));
         FrameLayout box = new FrameLayout(a);
         box.addView(field);
 

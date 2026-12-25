@@ -1,5 +1,6 @@
 package dev.peanuts.mods;
 
+import dev.peanuts.app.TrSwitch;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
@@ -647,7 +648,7 @@ public final class CheatsPage {
         chips(a, chips, b, c);
         col.addView(chips);
         row.addView(col, PUi.weight());
-        Switch sw = new dev.peanuts.app.TrSwitch(a);
+        Switch sw = new TrSwitch(a);
         sw.setChecked(can && m.on.contains(key));
         sw.setEnabled(can);
         sw.setFocusable(false);   // the row is the stop: A on it switches

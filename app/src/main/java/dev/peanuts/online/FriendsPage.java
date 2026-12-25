@@ -1,5 +1,6 @@
 package dev.peanuts.online;
 
+import dev.peanuts.app.Tr;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
@@ -252,11 +253,11 @@ final class FriendsPage {
 
     /** Add a friend: the friend's code (with or without its dashes), then the question before the request goes */
     private static void addFriend(Activity a, LinearLayout body, String uid, Runnable again) {
-        EditText f = new dev.peanuts.app.TrEditText(a);
+        EditText f = new EditText(a);
         f.setSingleLine(true);
         f.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         f.setImeOptions(EditorInfo.IME_ACTION_DONE);
-        f.setHint(dev.peanuts.app.Tr.t(NextendoText.FRIEND_CODE_HINT));
+        f.setHint(Tr.t(NextendoText.FRIEND_CODE_HINT));
         f.setContentDescription(NextendoText.FRIEND_CODE);
         LinearLayout box = new LinearLayout(a);
         box.setOrientation(LinearLayout.VERTICAL);

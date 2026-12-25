@@ -1,5 +1,8 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.TrButton;
+import dev.peanuts.app.TrSwitch;
+import dev.peanuts.app.TrTextView;
 import dev.peanuts.app.R;
 
 import android.app.Activity;
@@ -78,7 +81,7 @@ public final class PUi {
     // ---- Text ----
 
     public static TextView text(Context c, CharSequence s, float sp, int colorRes, int weight) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText(s);
         t.setTextSize(sp);
         t.setTextColor(col(c, colorRes));
@@ -428,7 +431,7 @@ public final class PUi {
      * PRIMARY banana yellow, TONAL the soft tint, SOFT an outline, DANGER red-orange on its tint, QUIET text only in the accent. Disabled ones fade
      */
     public static Button button(Context c, CharSequence s, Kind k, View.OnClickListener l) {
-        Button b = new dev.peanuts.app.TrButton(c) {
+        Button b = new TrButton(c) {
             @Override public void setEnabled(boolean on) { super.setEnabled(on); setAlpha(on ? 1f : 0.42f); }
         };
         b.setText(s);
@@ -591,7 +594,7 @@ public final class PUi {
         }
 
         public Setting toggle(Context c, boolean on, android.widget.CompoundButton.OnCheckedChangeListener l) {
-            toggle = new dev.peanuts.app.TrSwitch(c);
+            toggle = new TrSwitch(c);
             toggle.setChecked(on);
             toggle.setOnCheckedChangeListener(l);
             toggle.setFocusable(false);

@@ -1,5 +1,6 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.TrTextView;
 import android.animation.ValueAnimator;
 import android.content.Context;
 import android.graphics.Canvas;
@@ -47,7 +48,7 @@ final class CoverMarks {
      * state's mark keeping the top right. Its height is the mark's; an edge in the letter's colour on a letter cover, as the yellow marks have
      */
     static TextView newPill(Context c, int markDp, boolean edged) {
-        TextView t = new dev.peanuts.app.TrTextView(c);
+        TextView t = new TrTextView(c);
         t.setText("New");
         t.setAllCaps(false);
         t.setTextColor(PUi.col(c, R.color.pn_on_primary));

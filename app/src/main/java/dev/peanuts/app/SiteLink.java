@@ -385,7 +385,7 @@ final class SiteLink {
             forget(a, uid);   // the key of a code that was not approved goes
             if (stop[0]) return;
             String msg = err;
-            UI.post(() -> { state.setText(msg); d.getButton(AlertDialog.BUTTON_POSITIVE).setEnabled(false); d.getButton(AlertDialog.BUTTON_NEGATIVE).setText(dev.peanuts.app.Tr.t("Close")); });
+            UI.post(() -> { state.setText(msg); d.getButton(AlertDialog.BUTTON_POSITIVE).setEnabled(false); d.getButton(AlertDialog.BUTTON_NEGATIVE).setText(Tr.t("Close")); });
         }, "site-link-poll").start();
     }
 

@@ -697,7 +697,7 @@ final class TouchControls extends View implements dev.peanuts.companion.ArrangeS
 
     /** Words in the turbo row, the label of the field after them */
     private TextView words(String s, View of) {
-        TextView t = new dev.peanuts.app.TrTextView(getContext());
+        TextView t = new TrTextView(getContext());
         t.setText(s);
         t.setTextSize(16);
         t.setSingleLine(true);
@@ -975,7 +975,7 @@ final class TouchControls extends View implements dev.peanuts.companion.ArrangeS
     private void saveAsDialog() {
         android.widget.EditText name = new android.widget.EditText(getContext());
         name.setSingleLine();
-        name.setHint(dev.peanuts.app.Tr.t("For example Racing"));
+        name.setHint(Tr.t("For example Racing"));
         new dev.peanuts.ui.Sheet(getContext()).setTitle("Save this game's layout as").setView(name)
                 .setPositiveButton("Save", (d, w) -> {
                     Presets.Set s = presets();
