@@ -792,3 +792,57 @@ You get it because Beta updates is on in Settings, App.	你收到它是因为在
 Your amiibo and every one this game uses: what each does here, the game's data on it, and Import.	你的 amiibo 和该游戏用到的每一个：它们在这里的作用、上面的游戏数据，以及导入。
 Your own values stay: change any setting below.	你自己的值会保留：可在下面修改任意设置。
 Your play time, the newest log for a bug report, and the game's details.	你的游玩时间、用于问题反馈的最新日志，以及游戏详情。
+Apply files to	应用文件到
+Build with mods	带模组构建
+Counting its files…	正在统计文件…
+Not now	暂不
+Starting…	正在启动…
+A hook module: it changes the game's code while the game runs	钩子模块：在游戏运行时修改游戏的代码
+A mod is being deleted. Add this one when that is done.	有模组正在删除。删除完成后再添加这个。
+Add again	再次添加
+Added where the game cannot read it. Delete it and add the mod's download again	添加到了游戏无法读取的位置。删除它，然后重新添加该模组的下载文件
+Another game is being built with mods. Wait for it to finish.	另一个游戏正在带模组构建。请等待完成。
+Another mod is being installed. Add this one when it is done.	另一个模组正在安装。装完后再添加这个。
+Build the game first	请先构建游戏
+Cannot build with mods	无法带模组构建
+Cannot build with these mods	无法用这些模组构建
+Change order	更改顺序
+Changing	正在更改
+Code mods need a build of their own: until it is made, Play waits for it. The normal build is kept as it is.	代码模组需要单独构建：在构建完成前，“开始游戏”会等待它。普通构建保持不变。
+Convert	转换
+Converting	正在转换
+Converting with mod kit	正在用模组套件转换
+Could not change	无法更改
+Delete this mod?	删除这个模组？
+Deleting	正在删除
+Empty	空
+Files, cheats and code mods from this device	来自此设备的文件、作弊和代码模组
+Get mods	获取模组
+Install mod	安装模组
+Install mod…	安装模组…
+Installing a mod	正在安装模组
+Its files stay on this device. Its own code goes, it cannot run here.	它的文件留在本设备上。它自己的代码会被移除，因为它无法在这里运行。
+Mod kit	模组套件
+Move down	下移
+Move up	上移
+Needs a build	需要构建
+Next start	下次启动
+No mods installed	未安装模组
+Not changed	未更改
+Not made for this version of the game	不是为这个游戏版本制作的
+Not read	未读取
+Nothing to build	没什么可构建的
+Nothing was added.	没有添加任何内容。
+Order of the mods	模组顺序
+Ready. Play starts the game with its code mods.	就绪。“开始游戏”会带着代码模组启动游戏。
+Rebuild with mods	带模组重新构建
+Smooth Experience	流畅体验
+The change goes on the next time this page opens.	更改会在下次打开此页面时生效。
+The code mods that are on have no module (main, subsdk…) and no patch (.ips, .ips32 or .pchtxt) in them. Turn them off, or install them again.	已开启的代码模组既没有模块（main、subsdk…）也没有补丁（.ips、.ips32 或 .pchtxt）。请关闭它们，或重新安装。
+The files of this version could not be made.	无法生成此版本的文件。
+The mod stays as it was.	模组保持原样。
+The new order applies from the game's next start.	新的顺序从游戏下次启动开始生效。
+To version	到版本
+Until that is done, the mod stays as it is.	在那完成之前，模组保持原样。
+When two mods that are on have the same file, the one higher in the list wins.	两个已开启的模组有同一文件时，列表中靠上的生效。
+Waiting: starts when the	等待：以下完成后开始
