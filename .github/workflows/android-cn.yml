@@ -90,9 +90,9 @@ jobs:
       - name: The large tables
         run: python scripts/tables.py get
 
-      - name: The on-device packer (packer/android/build.sh)
+      - name: The on-device packer (the stage the APK packs)
         if: inputs.engine != 'fake'
-        run: zsh packer/android/build.sh /tmp/pnwork all
+        run: zsh scripts/ondevice-stage.sh /tmp/pnwork all
 
       - name: The release key
         env:
@@ -106,12 +106,24 @@ jobs:
             keytool -genkeypair -keystore "$store" -alias cn -keyalg RSA -keysize 2048 -validity 10950 \
               -storepass "$pass" -keypass "$pass" -dname 'CN=peanuts-native-CN, O=pisce188, C=CN'
             echo "::warning::CN_KEYSTORE_B64 is not set: this APK is signed with a key made for this run only, so the next build will not install over it. Add the key as the secret CN_KEYSTORE_B64 (base64 of cn.jks, alias cn, store and key password $pass)."
+            echo "cn_key_made=1" >> "$GITHUB_ENV"
           fi
           {
             echo "NX_SIGN_STORE=$store"
             echo "NX_SIGN_ALIAS=cn"
             echo "NX_SIGN_PASS=$pass"
           } >> "$GITHUB_ENV"
+
+      - name: The key this run made
+        if: env.cn_key_made == '1'
+        run: base64 -w0 "$RUNNER_TEMP/key/cn.jks" > cn-keystore.b64
+
+      - name: Upload the key this run made
+        if: env.cn_key_made == '1'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: cn-keystore
+          path: cn-keystore.b64
 
       - name: The APK
         env:
