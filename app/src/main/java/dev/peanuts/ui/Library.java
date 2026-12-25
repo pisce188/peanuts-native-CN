@@ -2104,8 +2104,8 @@ public final class Library {
     }
 
     private void findDialog() {
-        EditText e = new EditText(a);
-        e.setHint("A game's name");
+        EditText e = new dev.peanuts.app.TrEditText(a);
+        e.setHint(dev.peanuts.app.Tr.t("A game's name"));
         e.setText(find);
         e.setSingleLine(true);
         e.setSelection(find.length());

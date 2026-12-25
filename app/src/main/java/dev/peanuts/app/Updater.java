@@ -103,7 +103,8 @@ final class Updater {
     /** Whether this app checks at all: the release app, or a test app with an update.txt naming a repository or a URL */
     static boolean available(Context c) { return !sources(c).isEmpty(); }
 
-    static final String PEANUTS_REPO = "igawa6/peanuts-native";   // where the Peanuts app's releases are published
+    // This fork publishes its own releases (the Chinese build is signed with another key, so the upstream APKs would not install over it)
+    static final String PEANUTS_REPO = "pisce188/peanuts-native-CN";
 
     /** The sources this app asks, in order: UpdateCheck.SOURCES in the release app, those update.txt names in a test app (none without it) */
     static List<UpdateCheck.Source> sources(Context c) {

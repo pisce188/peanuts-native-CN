@@ -183,7 +183,7 @@ public final class HudSettings {
             boxes[s] = new CheckBox[all[s].length];
             for (int i = 0; i < all[s].length; i++) {
                 String key = all[s][i][0];
-                CheckBox b = boxes[s][i] = new CheckBox(c);
+                CheckBox b = boxes[s][i] = new dev.peanuts.app.TrCheckBox(c);
                 b.setText(all[s][i][1]);
                 b.setOnClickListener(v -> { line(c, key, b.isChecked()); sync[0].run(); });
                 LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
@@ -218,7 +218,7 @@ public final class HudSettings {
     static final int[] SIZES = {75, 100, 125, 150, 200};
 
     private static void size(Context c, LinearLayout box, SharedPreferences p) {
-        TextView label = new TextView(c);
+        TextView label = new dev.peanuts.app.TrTextView(c);
         SeekBar bar = new SeekBar(c);
         bar.setMax(SIZES.length - 1);
         int cur = p.getInt(Hud.SCALE, 100), at = 1;
@@ -250,7 +250,7 @@ public final class HudSettings {
         row.setFocusable(true);
         int pv = Math.round(10 * dp), ph = Math.round(24 * dp);
         row.setPadding(ph, pv, 0, pv);   // indented as the item switches under it
-        TextView name = new TextView(c), val = new TextView(c);
+        TextView name = new dev.peanuts.app.TrTextView(c), val = new dev.peanuts.app.TrTextView(c);
         for (TextView t : new TextView[] {name, val}) { t.setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, textPx); t.setSingleLine(true); }
         name.setTextColor(textColor);
         name.setText("Items");
@@ -272,7 +272,7 @@ public final class HudSettings {
      */
     private static void choice(Context c, LinearLayout box, String title, String[] names, String[] values, Cur cur, Pick pick, int id) {
         if (title != null) {
-            TextView t = new TextView(c);
+            TextView t = new dev.peanuts.app.TrTextView(c);
             t.setText(title);
             box.addView(t);
         }
@@ -280,7 +280,7 @@ public final class HudSettings {
         g.setOrientation(RadioGroup.HORIZONTAL);
         int at = Math.max(0, Arrays.asList(values).indexOf(cur.get()));
         for (int i = 0; i < names.length; i++) {
-            RadioButton b = new RadioButton(c);
+            RadioButton b = new dev.peanuts.app.TrRadioButton(c);
             b.setId(id + i);
             b.setText(names[i]);
             g.addView(b);

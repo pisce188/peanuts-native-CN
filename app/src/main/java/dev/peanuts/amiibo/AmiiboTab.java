@@ -76,9 +76,9 @@ public final class AmiiboTab {
         status.setPadding(p, Look.dp(a, 10), p, Look.dp(a, 10));
         box.addView(status, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
-        EditText search = new EditText(a);
+        EditText search = new dev.peanuts.app.TrEditText(a);
         search.setSingleLine(true);
-        search.setHint("Search all amiibo");
+        search.setHint(dev.peanuts.app.Tr.t("Search all amiibo"));
         search.setText(query);
         search.setTextSize(15);
         search.setTextColor(Look.TEXT);
@@ -118,7 +118,7 @@ public final class AmiiboTab {
         String[] words = {"Suggest one of mine", "Only light up this tab", "Place my last one at once"};
         int now = PeanutsPrefs.amiiboWhen(a);
         for (int i = 0; i < words.length; i++) {
-            RadioButton r = new RadioButton(a);
+            RadioButton r = new dev.peanuts.app.TrRadioButton(a);
             r.setId(View.generateViewId());
             r.setText(words[i]);
             r.setTextColor(Look.TEXT);
@@ -323,7 +323,7 @@ public final class AmiiboTab {
     }
 
     private static TextView text(Activity a, String s, float sp, int color, boolean bold) {
-        TextView t = new TextView(a);
+        TextView t = new dev.peanuts.app.TrTextView(a);
         t.setText(s);
         t.setTextSize(sp);
         t.setTextColor(color);

@@ -162,9 +162,9 @@ public final class AmiiboPage {
     }
 
     private static EditText searchField(Activity a) {
-        EditText e = new EditText(a);
+        EditText e = new dev.peanuts.app.TrEditText(a);
         e.setSingleLine(true);
-        e.setHint("Search all amiibo");
+        e.setHint(dev.peanuts.app.Tr.t("Search all amiibo"));
         e.setText(query);
         e.setTextSize(15);
         e.setTextColor(PUi.col(a, R.color.pn_text));

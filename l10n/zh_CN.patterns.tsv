@@ -1,0 +1,3 @@
+# Rules for text with parts that change: a full-match regular expression <TAB> its Chinese.
+# $1..$9 are the captured parts, each put through this dictionary in turn; $$ is a dollar sign.
+# l10n/patterns_test.tsv holds a sample English text and what it must show.

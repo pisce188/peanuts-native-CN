@@ -84,7 +84,7 @@ public final class GameRows extends LinearLayout {
     public View footer() { return footer; }
 
     private static TextView text(Context c, float sp, int color, boolean bold) {
-        TextView t = new TextView(c);
+        TextView t = new dev.peanuts.app.TrTextView(c);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp);
         t.setTextColor(color);
         t.setTypeface(bold ? Typeface.DEFAULT_BOLD : Typeface.DEFAULT);

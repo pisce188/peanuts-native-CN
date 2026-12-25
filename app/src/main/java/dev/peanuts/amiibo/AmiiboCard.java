@@ -224,7 +224,7 @@ final class AmiiboCard extends FrameLayout {
     }
 
     private TextView text(String s, float sp, int color, boolean bold) {
-        TextView t = new TextView(a);
+        TextView t = new dev.peanuts.app.TrTextView(a);
         t.setText(s);
         t.setTextSize(sp);
         t.setTextColor(color);

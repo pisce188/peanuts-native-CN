@@ -6,6 +6,7 @@ import android.app.Application;
 public final class NxApp extends Application {
     @Override public void onCreate() {
         super.onCreate();
+        Tr.init(this);   // the Chinese dictionary, when the phone's language is Chinese (dev.peanuts.app.Tr)
         PathUtil.app = this;   // a picked folder on an SD card or USB drive: its mount from StorageManager (PathUtil.listedMount)
         PickedNup.install(this);
         dev.peanuts.ui.AppScreens.install(this);   // the app's pages in other processes keep the second display's page (dev.peanuts.ui.AppScreens)

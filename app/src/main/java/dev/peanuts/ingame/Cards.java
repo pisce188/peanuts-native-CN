@@ -37,7 +37,7 @@ public final class Cards {
         group.setOrientation(LinearLayout.VERTICAL);
         group.setTag(TAG);
         if (name != null) {
-            TextView h = new TextView(c);
+            TextView h = new dev.peanuts.app.TrTextView(c);
             h.setText(name);
             h.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12 * text);
             h.setTypeface(Typeface.DEFAULT_BOLD);
@@ -87,7 +87,7 @@ public final class Cards {
 
     /** Text in the card, as far in as the rows' names */
     public TextView note(CharSequence s) {
-        TextView t = new TextView(c);
+        TextView t = new dev.peanuts.app.TrTextView(c);
         t.setText(s);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12 * text);
         t.setTextColor(Look.QUIET);

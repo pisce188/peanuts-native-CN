@@ -437,8 +437,8 @@ public final class KitsPage extends Activity {
         boolean focused = had != null && had.getParent() instanceof View && isIn(had, filters);
         filters.removeAllViews();
         if (searching) {
-            EditText e = new EditText(this);
-            e.setHint("Search for a game");
+            EditText e = new dev.peanuts.app.TrEditText(this);
+            e.setHint(dev.peanuts.app.Tr.t("Search for a game"));
             e.setSingleLine(true);
             e.setImeOptions(android.view.inputmethod.EditorInfo.IME_ACTION_SEARCH | android.view.inputmethod.EditorInfo.IME_FLAG_NO_EXTRACT_UI);   // held sideways: the keyboard below the list, not over it
             e.setText(find);

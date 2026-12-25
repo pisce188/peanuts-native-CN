@@ -108,7 +108,7 @@ final class LetterRail extends View {
         TextView b;
         if (old instanceof TextView) b = (TextView) old;
         else {
-            b = new TextView(c);
+            b = new dev.peanuts.app.TrTextView(c);
             b.setTag(TAG + ".bubble");
             b.setGravity(Gravity.CENTER);
             b.setTypeface(PUi.face(800));

@@ -69,7 +69,7 @@ public final class SectionUi {
             m.setAccessible(true);
             return (View) m.invoke(null, c, s);
         } catch (ReflectiveOperationException | RuntimeException e) {
-            TextView t = new TextView(c);
+            TextView t = new dev.peanuts.app.TrTextView(c);
             t.setText(s);
             t.setAllCaps(true);
             t.setLetterSpacing(0.08f);
@@ -107,7 +107,7 @@ public final class SectionUi {
             row.setPadding(dp(10), dp(8), dp(12), dp(8));
             row.setMinimumHeight(dp(60));
             row.setOnClickListener(l);
-            TextView tile = new TextView(c);
+            TextView tile = new dev.peanuts.app.TrTextView(c);
             tile.setText(emoji);
             tile.setGravity(Gravity.CENTER);
             tile.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
@@ -115,14 +115,14 @@ public final class SectionUi {
             LinearLayout col = new LinearLayout(c);
             col.setOrientation(LinearLayout.VERTICAL);
             col.setPadding(dp(14), 0, dp(8), 0);
-            TextView t = new TextView(c);
+            TextView t = new dev.peanuts.app.TrTextView(c);
             t.setText(title);
             t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
             t.setTypeface(android.graphics.Typeface.create(android.graphics.Typeface.SANS_SERIF, 600, false));
             t.setSingleLine(true);
             t.setEllipsize(TextUtils.TruncateAt.END);
             col.addView(t);
-            TextView v = new TextView(c);
+            TextView v = new dev.peanuts.app.TrTextView(c);
             v.setText(value);
             v.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
             v.setMaxLines(2);
@@ -130,8 +130,8 @@ public final class SectionUi {
             v.setVisibility(value == null || value.length() == 0 ? View.GONE : View.VISIBLE);
             col.addView(v);
             row.addView(col, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-            if (toggle) { Switch sw = new Switch(c); sw.setChecked(on); sw.setOnCheckedChangeListener(tl); row.addView(sw); }
-            else if (l != null) { TextView ch = new TextView(c); ch.setText("›"); ch.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20); row.addView(ch); }
+            if (toggle) { Switch sw = new dev.peanuts.app.TrSwitch(c); sw.setChecked(on); sw.setOnCheckedChangeListener(tl); row.addView(sw); }
+            else if (l != null) { TextView ch = new dev.peanuts.app.TrTextView(c); ch.setText("›"); ch.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20); row.addView(ch); }
             return row;
         }
     }
@@ -144,7 +144,7 @@ public final class SectionUi {
             m.setAccessible(true);
             return (View) m.invoke(null, c, label, k, l);
         } catch (ReflectiveOperationException | RuntimeException e) {
-            Button b = new Button(c);
+            Button b = new dev.peanuts.app.TrButton(c);
             b.setText(label);
             b.setAllCaps(false);
             b.setOnClickListener(l);

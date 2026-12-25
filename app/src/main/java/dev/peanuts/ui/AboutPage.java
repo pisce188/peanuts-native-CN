@@ -213,8 +213,8 @@ final class AboutPage {
         glass.setImageDrawable(PUi.icon(a, R.drawable.ic_search, R.color.pn_accent));
         glass.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         f.addView(glass, new LinearLayout.LayoutParams(PUi.dp(a, 22), PUi.dp(a, 22)));
-        EditText e = new EditText(a);
-        e.setHint("Name, short name or title ID");
+        EditText e = new dev.peanuts.app.TrEditText(a);
+        e.setHint(dev.peanuts.app.Tr.t("Name, short name or title ID"));
         e.setText(query);
         e.setSelection(query.length());
         e.setSingleLine(true);

@@ -305,7 +305,7 @@ public final class JoinScreen extends FrameLayout {
     }
 
     private static TextView text(Context c, String s, float sp, int colour, boolean bold) {
-        TextView t = new TextView(c);
+        TextView t = new dev.peanuts.app.TrTextView(c);
         t.setText(s);
         t.setTextSize(sp);
         t.setTextColor(colour);

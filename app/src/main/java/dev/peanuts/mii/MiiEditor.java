@@ -909,7 +909,7 @@ public final class MiiEditor extends Activity {
     }
 
     private void rename() {
-        EditText e = new EditText(this);
+        EditText e = new dev.peanuts.app.TrEditText(this);
         e.setText(m.name);
         e.setSingleLine(true);
         e.setFilters(new InputFilter[] {new InputFilter.LengthFilter(MiiStore.NAME_MAX)});

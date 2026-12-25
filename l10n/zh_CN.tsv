@@ -1,0 +1,325 @@
+# Simplified Chinese for the app's English text: English <TAB> Chinese.
+# tools/l10n/sync.py copies this into app/src/main/assets/l10n/, where Tr.init reads it.
+# A text that is not here (or matched by a rule in zh_CN.patterns.tsv) shows in English.
+1  Pick dump	1  选择 dump
+2  Prepare	2  准备
+3  Play	3  开始游戏
+A .nup file, or an NSP Box .nsp file	一个 .nup 文件，或 NSP Box 的 .nsp 文件
+A .nup or .nsp file (used where it is)	一个 .nup 或 .nsp 文件（就地使用）
+A command from another app was ignored (Settings › ADB control is off)	已忽略来自其他应用的命令（设置 › ADB 控制 已关闭）
+A daily check: a notice when a report gets a reply, a review or a fix	每天检查一次：报告收到回复、审核或修复时通知
+A dump folder (copied into the app: a folder needs All files access to be read where it is)	一个 dump 文件夹（会复制进应用：直接读取文件夹需要“所有文件访问权限”）
+A folder (with base/, and updates/ if any)	一个文件夹（含 base/，如有 updates/ 也一并选）
+A game's own settings (tap its tile) override these.	游戏自己的设置（点它的卡片）会覆盖这里的设置。
+A row's name, a word of what it does or its value. Advanced's switches are found too.	一行的名称、功能描述里的词或它的值。高级里的开关也能搜到。
+ADB control (debug)	ADB 控制（调试）
+About	关于
+Account	账号
+Add folder	添加文件夹
+Add game	添加游戏
+Add game: your dump is…	添加游戏：你的 dump 是…
+Add to home screen	添加到主屏幕
+Add your game	添加你的游戏
+Added	已添加
+Advanced	高级
+Advanced and testing	高级与测试
+Advanced, tester settings, adb and Developer view	高级、测试者设置、adb 与开发者视图
+Allow All files access	允许所有文件访问
+Allow file access	允许文件访问
+App	应用
+App update	应用更新
+Arrange screens	排列屏幕
+Automatic	自动
+Automatic: the game follows the phone's rotation, portrait too	自动：游戏跟随手机旋转，竖屏也可以
+Back	返回
+Back up saves	备份存档
+Based on nxnative by seedds. LSFG from Eden (GPL-3.0). ZeroFG by hy300leosquizz and the ZeroFG contributors (Apache-2.0).	基于 seedds 的 nxnative。LSFG 来自 Eden（GPL-3.0）。ZeroFG 由 hy300leosquizz 与 ZeroFG 贡献者制作（Apache-2.0）。
+Beta updates	测试版更新
+Both screens, the companion, a TV, rotation, keeping the screen on	双屏、副屏伴侣、电视、旋转、保持屏幕常亮
+Bottom screen	下屏
+Build folder	构建文件夹
+Build kits	构建套件
+Build not finished	构建未完成
+Build unfinished	构建未完成
+Builds	构建
+Buttons, touch and controller	按键、触摸与手柄
+Buttons, touch controls and the controller	按键、屏幕触控与手柄
+CRT filter	CRT 滤镜
+CRT filter on the bottom screen	下屏 CRT 滤镜
+Cancel	取消
+Cannot use this NSP	无法使用这个 NSP
+Cannot use this file	无法使用这个文件
+Change driver	更换驱动
+Changelog	更新日志
+Check for updates	检查更新
+Checking…	正在检查…
+Checks	检查
+Checks for this device, the log, and answers to common questions.	此设备的各项检查、日志以及常见问题解答。
+Checks, log and answers	检查、日志与解答
+Choose driver	选择驱动
+Clock	时钟
+Close	关闭
+Companion	伴侣
+Companion beside the game	游戏旁的伴侣
+Companion on a TV	电视上的伴侣
+Companion, TV and rotation	伴侣、电视与旋转
+Companions	伴侣
+Console	主机
+Console language	主机语言
+Console mode	主机模式
+Continue preparing	继续准备
+Controller: in-game panel	手柄：游戏内面板
+Controllers	手柄
+Controls	操作
+Copy details	复制详情
+Copy into the app	复制进应用
+Default	默认
+Delete	删除
+Delete save data	删除存档数据
+Delete the copy	删除副本
+Delete the copy?	删除副本？
+Details	详情
+Details copied	已复制详情
+Developer	开发者
+Developer view	开发者视图
+Display	显示
+Docked	底座模式
+Don't show for this game version again	此游戏版本不再显示
+Done	完成
+Driver	驱动
+Driver, picture and speed	驱动、画面与速度
+Dynamic resolution	动态分辨率
+Export pack…	导出包…
+Extras	附加
+FAQ	常见问题
+FSR sharpness	FSR 锐度
+Feel	手感
+Firmware	固件
+Fix the save folder	修复存档文件夹
+Fix the saves folder	修复存档文件夹
+Folders	文件夹
+Folders, builds and space	文件夹、构建与空间
+For every game. A game's own settings come first.	适用于所有游戏。游戏自己的设置优先。
+For testing and for adb. Leave these as they are unless you were asked to change one.	用于测试和 adb。除非有人让你改，否则请保持原样。
+For your games	用于你的游戏
+Frame generation	帧生成
+Frame generation options	帧生成选项
+Frame rate	帧率
+Frame rate cap	帧率上限
+Free up space	释放空间
+Frontend folder	前端文件夹
+Frontend pictures	前端图片
+GPU driver	GPU 驱动
+GPU driver, picture and speed	GPU 驱动、画面与速度
+Game defaults	游戏默认值
+Game file gone	游戏文件已不存在
+Game files	游戏文件
+Game folder	游戏文件夹
+Game resolution	游戏分辨率
+Game's save folder gone	游戏的存档文件夹已不存在
+Game, update and DLC folders, builds, space and play time	游戏、更新与 DLC 文件夹，构建、空间与游玩时间
+Games	游戏
+Games added	已添加游戏
+Games in this app:	本应用中的游戏：
+Games without a companion	没有伴侣的游戏
+Graphics	图形
+Graphics driver notice	图形驱动提示
+Graphics self-test	图形自检
+Handheld	掌机模式
+Haptics	触感
+Help	帮助
+Hidden: a game with Resolution choices shows just those	隐藏：有“分辨率”选项的游戏只显示那些选项
+Hide details	收起详情
+Home	主页
+Home view	主页视图
+Home view, theme, haptics, motion, sounds, pop-ups, the in-game panel, updates, Smooth Experience and other apps' sound	主页视图、主题、触感、动效、音效、弹窗、游戏内面板、更新、Smooth Experience 以及其他应用的声音
+How the app looks and feels, its pop-ups, its in-game panel, and its updates.	应用的外观与手感、弹窗、游戏内面板以及更新。
+Ignore PCs	忽略 PC
+Import pack…	导入包…
+Import save	导入存档
+In game	游戏中
+In-game panel	游戏内面板
+Keep both	都保留
+Keep the screen on while preparing	准备时保持屏幕常亮
+Keys	密钥
+Keys and firmware	密钥与固件
+Keys, firmware and the clock	密钥、固件与时钟
+Keys, firmware, language and the clock	密钥、固件、语言与时钟
+LSFG is ported from Eden (GPL-3.0-or-later) and uses your own Lossless.dll, which is never part of the app. ZeroFG by hy300leosquizz and the ZeroFG contributors (Apache-2.0).	LSFG 移植自 Eden（GPL-3.0-or-later），使用你自己的 Lossless.dll，该文件从不随应用分发。ZeroFG 由 hy300leosquizz 与 ZeroFG 贡献者制作（Apache-2.0）。
+Landscape	横屏
+Landscape (fixed): the game window keeps one landscape side and never flips	横屏（固定）：游戏窗口固定在一侧横屏方向，不会翻转
+Landscape: the game window stays horizontal on a phone	横屏：手机上游戏窗口保持水平
+Language	语言
+Learn shaders while playing	游玩时学习着色器
+Library	游戏库
+Load NSP / XCI directly	直接加载 NSP / XCI
+Look	外观
+Look, feel and updates	外观、手感与更新
+Lossless.dll installed	已安装 Lossless.dll
+Match main screen brightness	与主屏亮度一致
+Miis	Mii
+Missing	缺失
+Mod kits	模组套件
+Mods tab	模组页签
+More	更多
+Motion	动效
+My reports	我的报告
+Needs	需要
+No build	没有构建
+No game added	尚未添加游戏
+No log of this game yet.	这个游戏还没有日志。
+No log yet.	还没有日志。
+No pack for the Switch 2 Edition yet	Switch 2 Edition 还没有可用的包
+No pack for this game	这个游戏还没有可用的包
+Not built yet	尚未构建
+Not in this build	此构建不含此功能
+Nothing matches. Try another word, or a word of what the setting does.	没有匹配项。换个词试试，或输入这项设置的功能描述中的词。
+OK	确定
+Off	关
+On	开
+On-screen controller	屏幕控制器
+Only while charging	仅充电时
+Open settings	打开设置
+Open the in-game panel with a controller	用手柄打开游戏内面板
+Overlay	悬浮信息
+Overnight	整夜
+Pack	包
+Peanuts Native is a fork of Banana Native by moceure (GPL-3.0), which is based on nxnative by seedds. Companions run on the Eden Duo runtime. LSFG from Eden (GPL-3.0). ZeroFG by hy300leosquizz and the ZeroFG contributors (Apache-2.0).	Peanuts Native 是 moceure 的 Banana Native（GPL-3.0）的衍生版本，后者基于 seedds 的 nxnative。伴侣运行在 Eden Duo 运行时上。LSFG 来自 Eden（GPL-3.0）。ZeroFG 由 hy300leosquizz 与 ZeroFG 贡献者制作（Apache-2.0）。
+Performance and picture	性能与画面
+Pick Lossless.dll	选择 Lossless.dll
+Pick a pack folder	选择一个包文件夹
+Pick it again	重新选择
+Pick pack folder	选择包文件夹
+Pick the pack folder (android-pack, with pack.tsv)	选择包文件夹（android-pack，含 pack.tsv）
+Pick the pack folder (the one with pack.tsv and shaders/)	选择包文件夹（含 pack.tsv 和 shaders/ 的那个）
+Pick your dump folder (with base/, and updates/ if any)	选择你的 dump 文件夹（含 base/，如有 updates/ 也一并选）
+Pick your dump folder, the one with base/ (and updates/), or your game's .nup or .nsp file.	选择你的 dump 文件夹（含 base/ 和 updates/），或游戏对应的 .nup / .nsp 文件。
+Pick your game's .nup or .nsp file	选择你游戏的 .nup 或 .nsp 文件
+Picture	画面
+Place in games	在游戏中的位置
+Play anyway	仍然开始
+Play time	游玩时间
+Play with other apps' sound	与其他应用的声音同时播放
+Play without mods	不带模组开始
+Play without mods?	不带模组开始？
+Played	已游玩
+Playing	正在游玩
+Pop-up size	弹窗大小
+Pop-up sound	弹窗声音
+Pop-up time	弹窗停留时间
+Pop-ups	弹窗
+Pop-ups at once	弹窗数量
+Prepare	准备
+Prepare again	重新准备
+Prepare shaders	准备着色器
+Preparing	正在准备
+Preparing graphics notice	准备图形提示
+Preparing…	正在准备…
+Questions and answers	常见问题
+Questions and logs	问题与日志
+Quick menu button	快捷菜单按钮
+Readiness check	就绪检查
+Readiness check, self-test, log and answers	就绪检查、自检、日志与解答
+Reading the game files…	正在读取游戏文件…
+Ready	就绪
+Ready · game code update paused	就绪 · 游戏代码更新已暂停
+Ready · game code update waits	就绪 · 游戏代码等待更新
+Ready · shader update starting	就绪 · 着色器更新即将开始
+Ready · shader update waits for the other game's preparing	就绪 · 着色器更新等待另一个游戏的准备
+Ready · shaders need one update	就绪 · 着色器需要一次更新
+Ready · update	就绪 · 需更新
+Ready · updating game code	就绪 · 正在更新游戏代码
+Ready · updating shaders	就绪 · 正在更新着色器
+Remove	移除
+Remove from list	从列表移除
+Remove only	仅移除
+Replace	替换
+Report how it runs…	反馈运行情况…
+Report updates	报告更新
+Rescan	重新扫描
+Resolution	分辨率
+Resolution scale	分辨率缩放
+Restore saves	恢复存档
+Reverse	反向
+Reverse landscape (fixed): the game window keeps the other landscape side and never flips	反向横屏（固定）：游戏窗口固定在另一侧横屏方向，不会翻转
+Save folder gone	存档文件夹已不存在
+Save folder overlaps game	存档文件夹与游戏文件夹重叠
+Save folder overlaps game files	存档文件夹与游戏文件重叠
+Saves folder	存档文件夹
+Saves folder out of reach	存档文件夹不可访问
+Screen rotation	屏幕旋转
+Screens	屏幕
+Search every setting	搜索所有设置
+Search every switch; each starts at Auto	搜索所有开关；每项默认都是“自动”
+Search settings	搜索设置
+Second screen	副屏
+Send log	发送日志
+Settings	设置
+Settings (X)	设置（X）
+Shaders missing	缺少着色器
+Shaders need one update	着色器需要一次更新
+Shaders needed	需要着色器
+Shaders up to date: nothing to translate.	着色器已是最新：无需翻译。
+Share log	分享日志
+Share log…	分享日志…
+Show details	显示详情
+Showing the rows made for testing: Advanced resolution, Upscaler and Dynamic resolution	正在显示为测试准备的行：高级分辨率、超分与动态分辨率
+Sounds	声音
+Space	空间
+Speed	速度
+Start anyway	仍然开始
+Start screen	启动画面
+Stats	统计
+Storage	存储
+Swap screens	交换屏幕
+System	系统
+TV	电视
+TV and monitors	电视与显示器
+Tester settings	测试者设置
+Testing	测试
+The app needs All files access to read your game dump. Allow it, then come back.	应用需要“所有文件访问权限”才能读取你的游戏 dump。请允许后返回。
+The app, credits and licenses	应用、致谢与许可
+The app, its games, credits, licenses and Peanuts cracked	应用、游戏、致谢、许可与 Peanuts cracked
+The app, the games in it and the people who made it.	应用、其中的游戏以及制作它的人。
+The build with mods is not ready	带模组的构建尚未就绪
+The companion beside the game, a TV, rotation, keeping the screen on	游戏旁的伴侣、电视、旋转、保持屏幕常亮
+The game will not build	该游戏无法构建
+The game's cover	游戏封面
+The game's own	游戏自己的设置
+The pack cannot start this game	该包无法启动这个游戏
+The pack has no shaders for this app version.	该包没有适用于此应用版本的着色器。
+The pack is for another update of this game. Prepare again rewrites the game's code (a few minutes; shaders are kept).	该包是为这个游戏的另一个更新版本准备的。“重新准备”会重写游戏代码（需几分钟，着色器会保留）。
+Theme	主题
+There is no log of a game run yet. Play the game, then send the report.	还没有游戏运行日志。先运行游戏，再发送报告。
+This app version needs new shaders. Prepare shaders translates them from your dump (the game's code is kept).	此应用版本需要新的着色器。“准备着色器”会从你的 dump 翻译它们（游戏代码保持不变）。
+This game has no build that fits, and these game files cannot be built from here. Pick a build on the game page under Folders.	该游戏没有合适的构建，且这些游戏文件无法在此构建。请在游戏页面的“文件夹”里选择一个构建。
+This game has no pack that can be used yet.	该游戏还没有可用的包。
+This game has no pack that can be used. the game page › Folders picks one.	该游戏没有可用的包。可在游戏页面 › 文件夹 中选择一个。
+Time of day	时间
+Touch	触控
+Try again	重试
+Turn ADB control on?	打开 ADB 控制？
+Turn on	打开
+Turnip recommended	推荐 Turnip
+Untested game version	未测试的游戏版本
+Untested: it may not start or may crash. Play asks first.	未测试：可能无法启动或崩溃。开始游戏前会先询问。
+Update and DLC folder	更新与 DLC 文件夹
+Updates	更新
+Upscaler	超分
+Use fast cores	使用快速核心
+Users	用户
+Users, Miis and amiibo	用户、Mii 与 amiibo
+What each screen shows, where the companion goes, and when the screen stays on.	每块屏幕显示什么、伴侣放在哪里，以及何时保持屏幕常亮。
+What games find on a console of their own: its keys, its firmware, its language and its clock.	游戏看到的主机环境：密钥、固件、语言与时钟。
+Where the app finds your games, the space they take and the time you played.	应用在哪里找到你的游戏、它们占用的空间，以及你玩过的时间。
+While building	构建期间
+Who plays, and the Miis and amiibo games can use.	谁在玩，以及游戏可用的 Mii 与 amiibo。
+Why?	为什么？
+Without them the game draws nothing.	没有它们游戏什么也画不出来。
+You're about to play with the system GPU driver. We recommend Turnip for better game compatibility and stability.	你即将使用系统 GPU 驱动开始游戏。我们推荐 Turnip，兼容性和稳定性更好。
+ZeroFG is built in and needs no file.	ZeroFG 已内置，无需文件。
+amiibo pictures	amiibo 图片
+no record	无记录
+no usable pack	没有可用的包
+not set	未设置
+your original dump, the pack and your saves	你的原始 dump、包和存档

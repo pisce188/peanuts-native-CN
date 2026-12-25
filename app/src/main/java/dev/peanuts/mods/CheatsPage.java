@@ -647,7 +647,7 @@ public final class CheatsPage {
         chips(a, chips, b, c);
         col.addView(chips);
         row.addView(col, PUi.weight());
-        Switch sw = new Switch(a);
+        Switch sw = new dev.peanuts.app.TrSwitch(a);
         sw.setChecked(can && m.on.contains(key));
         sw.setEnabled(can);
         sw.setFocusable(false);   // the row is the stop: A on it switches

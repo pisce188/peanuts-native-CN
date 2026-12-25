@@ -324,7 +324,7 @@ final class CompanionPage {
     }
 
     private TextView text(String s, int sp, int color, Typeface face) {
-        TextView t = new TextView(getContext());
+        TextView t = new dev.peanuts.app.TrTextView(getContext());
         t.setText(s);
         t.setTextSize(sp);
         t.setTextColor(color);

@@ -374,7 +374,7 @@ public final class ModsSection {
             r.addView(chip, Math.max(0, r.getChildCount() - 1), cp);
         }
         if (row instanceof LinearLayout) {
-            TextView bin = new TextView(a);
+            TextView bin = new dev.peanuts.app.TrTextView(a);
             bin.setText("🗑");
             bin.setTextSize(17);
             bin.setGravity(Gravity.CENTER);

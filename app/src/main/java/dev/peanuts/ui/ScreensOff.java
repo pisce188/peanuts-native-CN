@@ -70,7 +70,7 @@ public final class ScreensOff {
         FrameLayout root = new FrameLayout(d.getContext());
         root.setBackgroundColor(Color.BLACK);
         if (hint) {   // said once, then gone: nothing stays lit
-            TextView t = new TextView(d.getContext());
+            TextView t = new dev.peanuts.app.TrTextView(d.getContext());
             t.setText("The build goes on. Tap a screen to bring it back.");
             t.setTextColor(0xFF8A8A8A);
             t.setTextSize(16);

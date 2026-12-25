@@ -89,7 +89,7 @@ public final class Row extends LinearLayout {
     }
 
     private TextView say(int sp, int color) {
-        TextView t = new TextView(c);
+        TextView t = new dev.peanuts.app.TrTextView(c);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp * text);
         t.setTextColor(color);
         return t;

@@ -311,7 +311,7 @@ final class AccountPage {
         r.setMinimumHeight(PUi.dp(c, 38));
         r.setPadding(PUi.dp(c, 14), PUi.dp(c, 2), PUi.dp(c, 8), PUi.dp(c, 2));
         r.addView(PUi.text(c, label, 15, R.color.pn_text, 600), PUi.weight());
-        Switch s = new Switch(c);
+        Switch s = new dev.peanuts.app.TrSwitch(c);
         s.setChecked(on);
         s.setClickable(false);   // the line takes the press
         s.setFocusable(false);

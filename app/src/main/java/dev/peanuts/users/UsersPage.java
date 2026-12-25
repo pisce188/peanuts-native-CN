@@ -440,13 +440,13 @@ public final class UsersPage {
      * question at the first host or join while the user is still called "Player" (P6, "Your name in rooms", Save; dev.peanuts.local.PlayTogether)
      */
     public static AlertDialog nameDialog(Activity a, String title, String initial, String line, String ok, java.util.function.Consumer<String> done) {
-        EditText f = new EditText(a);
+        EditText f = new dev.peanuts.app.TrEditText(a);
         f.setSingleLine(true);
         f.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_WORDS);
         f.setImeOptions(EditorInfo.IME_ACTION_DONE);
         f.setText(initial);
         f.setSelection(f.getText().length());
-        f.setHint("Name");
+        f.setHint(dev.peanuts.app.Tr.t("Name"));
         f.setContentDescription("Name");
         dev.peanuts.ui.Sheet.Body box = new dev.peanuts.ui.Sheet.Body(a);
         TextView label = PUi.section(a, "Name");

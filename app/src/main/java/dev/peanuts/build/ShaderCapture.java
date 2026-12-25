@@ -62,7 +62,7 @@ public final class ShaderCapture {
         box.setBackgroundColor(0xff101714);
         box.setClickable(true);
         box.addView(new ProgressBar(a));
-        TextView text = new TextView(a);
+        TextView text = new dev.peanuts.app.TrTextView(a);
         text.setText("Finishing graphics setup\n\nThis step finishes automatically.");
         text.setGravity(Gravity.CENTER);
         text.setTextColor(Color.WHITE);
@@ -70,7 +70,7 @@ public final class ShaderCapture {
         int pad = Math.round(24 * a.getResources().getDisplayMetrics().density);
         text.setPadding(pad, pad, pad, pad);
         box.addView(text);
-        Button cancel = new Button(a);
+        Button cancel = new dev.peanuts.app.TrButton(a);
         cancel.setText("Cancel");
         cancel.setOnClickListener(v -> cancel(a));
         box.addView(cancel, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT));

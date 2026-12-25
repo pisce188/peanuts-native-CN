@@ -410,7 +410,7 @@ public final class SettingsPage {
                 return f;
             }
         }
-        TextView tile = new TextView(a);
+        TextView tile = new dev.peanuts.app.TrTextView(a);
         tile.setLayoutParams(new LinearLayout.LayoutParams(size, size));
         tile.setBackground(ThemeParts.surface(a, ThemeParts.Part.TILE, PUi.col(a, R.color.pn_tint), PUi.dp(a, 11), 0, 0));
         tile.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
@@ -1160,7 +1160,7 @@ public final class SettingsPage {
         if (search != null && search.isShowing()) return;
         Sheet.Body box = new Sheet.Body(a);
         android.widget.EditText q = new android.widget.EditText(a);
-        q.setHint("Search every setting");
+        q.setHint(dev.peanuts.app.Tr.t("Search every setting"));
         q.setTextSize(15);
         q.setSingleLine(true);
         q.setInputType(android.text.InputType.TYPE_CLASS_TEXT | android.text.InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
