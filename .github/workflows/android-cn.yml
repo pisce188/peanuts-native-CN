@@ -1,0 +1,151 @@
+# Peanuts Native 中文版（this fork's) APK: the release app (dev.nxnative.android.peanuts) built from this branch, with the Chinese text of l10n/ and the
+# launcher's own updater pointing at this repository's releases. Built on a GitHub-hosted Linux runner: packer/android/build.sh makes the on-device packer's
+# native side (python, capstone, lz4, the translator, SPIRV-Tools) with the NDK, then gradle builds the APK as app/README.md "Build the APK" says.
+# The release key is the CN_KEYSTORE_B64 secret (base64 of a JKS, alias "cn", store and key password "peanuts-cn-keystore"); without it a key is made for the
+# run only, so the next build will not install over it. The build is made with -PnxRelease=true: without the upstream's private prewarm seeds the
+# generator makes the (empty) seed a non-release build would (app/build.gradle's genProfiles).
+name: android-cn
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'versionName (X.Y.Z.W; W is this fork''s build number, above the upstream X.Y.Z)'
+        default: '0.2.3.1'
+      engine:
+        description: 'on-device packer: native (packer/android/build.sh) or fake (placeholder packs, UI work only)'
+        type: choice
+        options: [native, fake]
+        default: native
+      publish:
+        description: 'Create the GitHub release v<version> with the APK (the app''s own update check reads it)'
+        type: boolean
+        default: false
+  push:
+    branches: ['zh-*']
+
+permissions:
+  contents: write   # publish: gh release create
+
+concurrency:
+  group: android-cn-${{ github.ref }}
+  cancel-in-progress: false   # a cancelled build wastes the packer stage it already made
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  apk:
+    name: APK (中文版)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      # Actions are pinned to commit SHAs (the tag in the comment), as in the other workflows.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.14'
+
+      - name: The build tools (JDK 17, zsh, ninja, cmake)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends openjdk-17-jdk-headless zsh ninja-build cmake
+          echo "JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64" >> "$GITHUB_ENV"
+          # packer/android/build.sh checks its downloads with macOS's shasum -a 256
+          sudo tee /usr/local/bin/shasum > /dev/null <<'EOF'
+          #!/bin/sh
+          [ "$1" = "-a" ] && shift 2
+          exec sha256sum "$@"
+          EOF
+          sudo chmod +x /usr/local/bin/shasum
+          shasum -a 256 /dev/null
+
+      - name: The packages the packer's tools import
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install capstone==5.0.9 lz4==4.4.5 fonttools==4.67.0
+          python -m pip install zbic==1.0.1.post1 || echo "::warning::zbic has no wheel for this Python: the APK's packer carries libzbicdec.so instead, the tools do not need the package"
+
+      - name: Android SDK (NDK 28.2.13676358, cmake 3.22.1, platform 36, build-tools 36)
+        run: |
+          sdkmanager="$(command -v sdkmanager || echo "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager")"
+          echo "sdkmanager: $sdkmanager"
+          yes | "$sdkmanager" --licenses > /dev/null || true
+          "$sdkmanager" --install "ndk;28.2.13676358" "cmake;3.22.1" "platforms;android-36" "build-tools;36.0.0" > /dev/null
+          test -d "$ANDROID_HOME/ndk/28.2.13676358/toolchains/llvm/prebuilt"
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/28.2.13676358" >> "$GITHUB_ENV"
+
+      - name: Rust's Android target and the .NET 10 SDK
+        run: |
+          rustup target add aarch64-linux-android
+          curl -sSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh
+          bash /tmp/dotnet-install.sh --channel 10.0 --install-dir "$HOME/.dotnet" > /dev/null
+          echo "$HOME/.dotnet" >> "$GITHUB_PATH"
+          "$HOME/.dotnet/dotnet" --version
+
+      # the large tables (shader_map.tsv and the like) a game keeps out of its folder: fetched by blob id from this repository's history
+      - name: The large tables
+        run: python scripts/tables.py get
+
+      - name: The on-device packer (packer/android/build.sh)
+        if: inputs.engine != 'fake'
+        run: zsh packer/android/build.sh /tmp/pnwork all
+
+      - name: The release key
+        env:
+          CN_KEYSTORE_B64: ${{ secrets.CN_KEYSTORE_B64 }}
+        run: |
+          store="$RUNNER_TEMP/key/cn.jks"; pass='peanuts-cn-keystore'
+          mkdir -p "$(dirname "$store")"
+          if [ -n "$CN_KEYSTORE_B64" ]; then
+            printf '%s' "$CN_KEYSTORE_B64" | base64 -d > "$store"
+          else
+            keytool -genkeypair -keystore "$store" -alias cn -keyalg RSA -keysize 2048 -validity 10950 \
+              -storepass "$pass" -keypass "$pass" -dname 'CN=peanuts-native-CN, O=pisce188, C=CN'
+            echo "::warning::CN_KEYSTORE_B64 is not set: this APK is signed with a key made for this run only, so the next build will not install over it. Add the key as the secret CN_KEYSTORE_B64 (base64 of cn.jks, alias cn, store and key password $pass)."
+          fi
+          {
+            echo "NX_SIGN_STORE=$store"
+            echo "NX_SIGN_ALIAS=cn"
+            echo "NX_SIGN_PASS=$pass"
+          } >> "$GITHUB_ENV"
+
+      - name: The APK
+        env:
+          VERSION: ${{ inputs.version || '0.2.3.1' }}
+          ENGINE: ${{ inputs.engine || 'native' }}
+        run: |
+          args=(-PnxApp=peanuts -PnxRelease=true "-PnxVersion=$VERSION" "-PnxPackEngine=$ENGINE")
+          if [ "$ENGINE" != fake ]; then args+=(-PnxPackStage=/tmp/pnwork/stage); fi
+          cd app
+          ./gradlew --no-daemon --stacktrace "${args[@]}" apk
+          ls -la out
+
+      - name: Name the APK as the releases name it
+        env:
+          VERSION: ${{ inputs.version || '0.2.3.1' }}
+        run: cp "app/out/peanuts-native-$VERSION.apk" "PeanutsNative-$VERSION.apk"
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: PeanutsNative-${{ inputs.version || '0.2.3.1' }}.apk
+          path: PeanutsNative-*.apk
+          if-no-files-found: error
+
+      - name: Publish the release
+        if: inputs.publish == true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version || '0.2.3.1' }}
+        run: |
+          tag="v$VERSION"
+          if gh release view "$tag" > /dev/null 2>&1; then
+            gh release upload "$tag" "PeanutsNative-$VERSION.apk" --clobber
+          else
+            gh release create "$tag" "PeanutsNative-$VERSION.apk" --prerelease \
+              --title "Peanuts Native 中文版 $VERSION" \
+              --notes "Peanuts Native 中文版的 $VERSION：界面简体中文（跟随手机语言），其余与上游 $VERSION 相同。"
+          fi
