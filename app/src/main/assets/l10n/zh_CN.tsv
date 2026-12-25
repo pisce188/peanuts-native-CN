@@ -846,3 +846,21 @@ To version	到版本
 Until that is done, the mod stays as it is.	在那完成之前，模组保持原样。
 When two mods that are on have the same file, the one higher in the list wins.	两个已开启的模组有同一文件时，列表中靠上的生效。
 Waiting: starts when the	等待：以下完成后开始
+Add your keys first in Settings › Console, then build.	请先在“设置 › 主机”里添加密钥，然后构建。
+Allow file access: dump folders need it, .nup files do not. Opens Android's settings	允许文件访问：转储文件夹需要它，.nup 文件不需要。会打开 Android 的设置
+Another game is building now, so	另一个游戏正在构建，所以
+Build log and title ID	构建日志和 Title ID
+Checking your built games:	正在检查你已构建的游戏：
+Dump folders need it, .nup files do not.	转储文件夹需要它，.nup 文件不需要。
+Every .pnk build kit is verified against bundled root keys and signed delegation and revocation lists before installation. Outdated or revoked signatures are refused.	每个 .pnk 构建套件在安装前都会用内置的根密钥以及已签名的委派与吊销列表进行校验。过期或已吊销的签名会被拒绝。
+In your library,	在你的库中，
+No game matches “	没有游戏匹配“
+No game's name has “	没有游戏的名字包含“
+No games found in	未在以下位置找到游戏：
+Pack, folders and shortcut	包、文件夹和快捷方式
+Peanuts cracked	Peanuts 已破解
+Queued,	排队中，
+The build of	构建：
+This file is update	此文件是更新
+Try this if	在以下情况可试
+Turn off	关闭
