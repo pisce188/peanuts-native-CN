@@ -46,6 +46,30 @@ class Catalog(unittest.TestCase):
             self.assertEqual(catalog.show(target), target)
 
 
+class Imports(unittest.TestCase):
+    """No phone compiles this repository's Java here: these keep the Tr views resolvable, which is what a build failed on."""
+
+    NAMES = ('Tr', 'TrTextView', 'TrButton', 'TrCheckBox', 'TrSwitch', 'TrRadioButton')
+
+    def test_every_file_that_names_a_tr_class_imports_it(self):
+        for path in sorted((ROOT / 'app' / 'src' / 'main' / 'java').rglob('*.java')):
+            text = path.read_text(encoding='utf-8')
+            package = re.search(r'^package ([\w.]+);', text, re.M).group(1)
+            for name in self.NAMES:
+                if not re.search(r'\b%s\b' % name, text):
+                    continue
+                if package == 'dev.peanuts.app':
+                    continue
+                self.assertIn('import dev.peanuts.app.%s;' % name, text, '%s names %s' % (path, name))
+
+    def test_the_tr_classes_are_named_without_their_package(self):
+        # AdvancedPage holds a static field named dev, so a qualified dev.peanuts.app.Tr there named the boolean.
+        for path in sorted((ROOT / 'app' / 'src' / 'main' / 'java').rglob('*.java')):
+            lines = [l for l in path.read_text(encoding='utf-8').splitlines() if not l.startswith('import ')]
+            for line in lines:
+                self.assertNotIn('dev.peanuts.app.Tr', line, '%s: %s' % (path, line.strip()))
+
+
 class Rules(unittest.TestCase):
     """The rules l10n/zh_CN.patterns.tsv holds: text the screens build with a part that changes."""
 
