@@ -46,6 +46,21 @@ class Catalog(unittest.TestCase):
             self.assertEqual(catalog.show(target), target)
 
 
+class Rules(unittest.TestCase):
+    """The rules l10n/zh_CN.patterns.tsv holds: text the screens build with a part that changes."""
+
+    def test_rules_are_tested(self):
+        rows = [r for r in catalog_dict.read_tests(l10n_sync.TESTS)]
+        self.assertGreater(len(rows), 10, 'every rule has a sample in l10n/patterns_test.tsv')
+        catalog = catalog_dict.read_catalog(l10n_sync.EXACT, l10n_sync.PATTERNS)
+        for _, source, expected in rows:
+            self.assertEqual(catalog.show(source), expected, source)
+
+    def test_a_dollar_in_a_replacement(self):
+        rule = catalog_dict.Rule('Cost: (.+)', '费用：$$$1', re.compile('Cost: (.+)'))
+        self.assertEqual(rule.apply('Cost: 5', None), '费用：$5')
+
+
 class AndroidResources(unittest.TestCase):
     """The strings the app carries in res/values: Android picks values-zh-rCN when the phone's language is Chinese."""
 

@@ -1,1 +1,16 @@
 # English <TAB> what it must show (tools/l10n/sync.py --check runs these)
+Checking 3 games…	正在检查 3 个游戏…
+Checking 1 game…	正在检查 1 个游戏…
+Checking Super Mario Odyssey…	正在检查 Super Mario Odyssey…
+Peanuts cracked: 1,234	Peanuts 已破解：1,234
+Building, 42 %	正在构建，42 %
+It builds after Super Mario Odyssey.	它会在 Super Mario Odyssey 完成后构建。
+Default: /storage/emulated/0/Peanut Roms	默认：/storage/emulated/0/Peanut Roms
+Try this if the game crashes at boot.	如果 the game crashes at boot 就试试这个。
+Added by you: some_mod.zip	由你添加：some_mod.zip
+Copied into the app: Super Mario Odyssey	已复制到应用内：Super Mario Odyssey
+Lossless.dll not installed: no such file	Lossless.dll 未安装：no such file
+No app can open https://example.org/x	没有应用可以打开 https://example.org/x
+That folder is not on this phone's storage (content://x).	该文件夹不在此手机的存储中（content://x）。
+3 found	找到 3 个
+Build with update v65536	带上更新 v65536 构建

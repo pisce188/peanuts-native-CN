@@ -68,7 +68,7 @@ class Catalog:
 
 def _expand(replacement: str, match: "re.Match[str]", translate) -> str:
     def repl(m: "re.Match[str]") -> str:
-        if m.group(2) is not None:
+        if m.group(1) is None:
             return "$"
         number = int(m.group(1))
         if number == 0:
@@ -89,7 +89,7 @@ def _check_rule(source: str, replacement: str, path: Path, line: int) -> Pattern
     if not source:
         raise CatalogError("%s:%d: empty rule" % (path, line))
     try:
-        compiled = re.compile(source)
+        compiled = re.compile(source, re.S)   # Tr compiles a rule with Pattern.DOTALL
     except re.error as exc:
         raise CatalogError("%s:%d: invalid rule %r: %s" % (path, line, source, exc)) from exc
     groups = compiled.groups

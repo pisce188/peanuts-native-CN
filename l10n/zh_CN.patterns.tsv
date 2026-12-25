@@ -1,3 +1,18 @@
 # Rules for text with parts that change: a full-match regular expression <TAB> its Chinese.
 # $1..$9 are the captured parts, each put through this dictionary in turn; $$ is a dollar sign.
 # l10n/patterns_test.tsv holds a sample English text and what it must show.
+Checking (\d+) games…	正在检查 $1 个游戏…
+Checking (\d+) game…	正在检查 $1 个游戏…
+Checking (.+)…	正在检查 $1…
+Peanuts cracked: (\d[\d,]*)	Peanuts 已破解：$1
+Building, (\d+) %	正在构建，$1 %
+It builds after (.+)\.	它会在 $1 完成后构建。
+Default: (.+)	默认：$1
+Try this if (.+)\.	如果 $1 就试试这个。
+Added by you: (.+)	由你添加：$1
+Copied into the app: (.+)	已复制到应用内：$1
+Lossless\.dll not installed: (.+)	Lossless.dll 未安装：$1
+No app can open (.+)	没有应用可以打开 $1
+That folder is not on this phone's storage \((.*?)\)\.	该文件夹不在此手机的存储中（$1）。
+(\d+) found	找到 $1 个
+Build with update (.+)	带上更新 $1 构建
