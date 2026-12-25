@@ -323,3 +323,472 @@ no record	无记录
 no usable pack	没有可用的包
 not set	未设置
 your original dump, the pack and your saves	你的原始 dump、包和存档
+Version	版本
+Later	稍后
+Update	更新
+Play	开始游戏
+Build	构建
+Building	正在构建
+Save	保存
+Mods & Cheats	模组与作弊
+Open	打开
+Open Builds	打开“构建”
+Choose	选择
+Clear	清除
+Continue	继续
+Custom	自定义
+Game owned	已拥有该游戏
+Game page	游戏页面
+Left	左
+Mods	模组
+Performance	性能
+Build needed	需要构建
+Hide	隐藏
+Saves	存档
+Show	显示
+Step	步骤
+Build all	全部构建
+Build kit	构建套件
+Change	更改
+Cheats	作弊
+Choose another	另选一个
+Downloading	正在下载
+Experimental	实验性
+Get kit	获取套件
+Go on anyway	仍然继续
+Kit available	有可用套件
+Link Play	联机游玩
+None found	未找到
+Open the game page	打开游戏页面
+Rebuild	重新构建
+Remove from queue	移出队列
+Rumble	振动
+Time	时间
+Try anyway	仍然尝试
+What's new	新内容
+Button mapping	按键映射
+Find	查找
+Game options	游戏选项
+Hold 60 fps	保持 60 fps
+Motion clarity	动态清晰度
+Motion sensitivity	体感灵敏度
+Not installed	未安装
+Paused	已暂停
+Recommended	推荐
+Resume	继续
+Retry	重试
+Shader update available	有可用的着色器更新
+Share build log	分享构建日志
+Window	窗口
+Working	正在处理
+Wrong version	版本不对
+3D scene	3D 场景
+Areas	区域
+Background pipelines	后台管线
+Base	基础
+Build stopped	构建已停止
+Checking	正在检查
+Copy to another user	复制给另一个用户
+Extra environment	额外环境变量
+File gone	文件已不存在
+Full vegetation	完整植被
+Game language	游戏语言
+Go on	继续
+Import .pnk kit	导入 .pnk 套件
+Import again	重新导入
+It builds when the games before it are done.	它会在前面的游戏完成后开始构建。
+No base game found. Only an update or DLC is in the folder.	未找到基础游戏。文件夹里只有更新或 DLC。
+Pause	暂停
+Play now	立即开始
+Remove from the queue?	移出队列？
+Screens off	息屏
+Share	分享
+Sharpness	锐度
+Sort	排序
+Steady	稳定
+Stop the build?	停止构建？
+Update kit	更新套件
+Update shaders	更新着色器
+Use a kit file…	使用套件文件…
+View	查看
+What you need	你需要准备
+16:9 (as shipped)	16:9（出厂设置）
+A fix is ready	有可用修复
+A game's name	游戏名称
+Add a DLC folder	添加 DLC 文件夹
+Add a folder	添加文件夹
+Add keys	添加密钥
+Add support for this game from a .pnk kit file without updating or restarting the app.	从 .pnk 套件文件为这个游戏添加支持，无需更新或重启应用。
+Add to queue	加入队列
+Add your firmware first in Settings › Console, then build.	请先在 设置 › 主机 中添加固件，然后构建。
+Advanced switches	高级开关
+Allow	允许
+Aspect ratio	宽高比
+Build anyway	仍然构建
+Build with it	用它构建
+Build…	构建…
+Built	已构建
+Check again	再次检查
+Checking for updates	正在检查更新
+Choose firmware	选择固件
+Choose firmware…	选择固件…
+Classic render passes	经典渲染通道
+Confirm the installation there. Nothing is installed without your yes.	请在那边确认安装。没有你的同意不会安装任何东西。
+Controller layout	手柄布局
+Default location	默认位置
+Destination	目标位置
+Dismiss	忽略
+Dump folder	dump 文件夹
+Files	文件
+Fill the screen	填满屏幕
+Find a game	查找游戏
+Found	已找到
+Found:	已找到：
+Full game speed	游戏全速
+GPU timing	GPU 计时
+Hidden layers off	隐藏图层关闭
+Import a .pnk kit	导入 .pnk 套件
+Import again with DLC	重新导入（含 DLC）
+Instanced draws	实例化绘制
+It goes on in the background and with the screens off.	它会在后台、息屏时继续进行。
+Its file is no longer where it was found.	它的文件已不在原来的位置。
+Left out by you	由你排除
+Less than a minute left	剩余不到一分钟
+Looking in	查找位置
+Made by	制作
+Makes again what no longer fits this app version, and updates the dual-screen companion.	重新生成不再适配此应用版本的部分，并更新双屏伴侣。
+Needed once, before the first build	首次构建前需要一次
+Needs Prepare again: patches the game's code (Storage › Prepare again)	需要“重新准备”：为游戏代码打补丁（存储 › 重新准备）
+New in	新增
+No base game found	未找到基础游戏
+No longer where it was found	已不在原来的位置
+On this device	在此设备上
+Open Settings › Library › Storage to free some space.	打开 设置 › 游戏库 › 存储 以释放一些空间。
+Open release page	打开发布页面
+Optional	可选
+Pause on return	返回时暂停
+Per segment	按分段
+Per submission	按提交
+Pick	选择
+Pick another	另选
+Plaintext NSP	明文 NSP
+Queued	已排队
+RAM saver	内存节省
+Rebuild now	立即重新构建
+Rebuild, import again	重新构建并重新导入
+Rebuild…	重新构建…
+Recommended for this phone	推荐用于此手机
+Reset to defaults	恢复默认
+Search	搜索
+Search the games	搜索游戏
+Show the companion	显示伴侣
+Softer	更柔和
+Supported	支持的
+System driver	系统驱动
+Temporal sharpness	时域锐度
+The base game runs, and what the DLC adds is drawn without them. Import again with DLC makes them later.	基础游戏可以运行，DLC 新增的内容会在没有它们时绘制。之后可用“重新导入（含 DLC）”补齐。
+The build stopped.	构建已停止。
+The log could not be shared from here. Settings › Help › Share log sends it.	无法从这里分享日志。可用 设置 › 帮助 › 分享日志 发送。
+This builds	本次将构建
+This release has no notes.	此版本没有更新说明。
+Try anyway?	仍然尝试？
+Untested	未测试
+Update…	更新…
+Versions	版本
+What is downloaded is kept, also when you close the app.	下载的内容会保留，即使关闭应用也不会丢失。
+You have	你有
+You have the newest version	已是最新版本
+Your game files and saves do not change.	你的游戏文件和存档不会改变。
+Your game files and saves stay as they are.	你的游戏文件和存档保持原样。
+1 found	找到 1 个
+1 game is in the build queue.	队列中有 1 个游戏。
+1 supported game matches	有 1 个支持的游戏匹配
+A beta: it becomes a full release after about a day.	测试版：大约一天后会转为正式版。
+A dump folder: the build uses it as it is.	dump 文件夹：构建会直接就地使用它。
+A name or part of one in any order, a short name like SMO or BotW, a title ID, or the name of your file with its version.	名称或其任意顺序的部分、诸如 SMO 或 BotW 的简称、Title ID，或你文件带版本的名字。
+A pack made on a computer or exported from another phone, instead of building here.	在电脑上制作或从另一台手机导出的包，代替在本机构建。
+A page made for this game on the second screen while it plays: a map, stats, items.	游戏运行时在副屏上为该游戏显示的页面：地图、统计、道具。
+A pre-release: it becomes a full release after about a day without problems, and until then it may still have a fault.	预发布：大约一天无问题后会转为正式版，在此之前仍可能有问题。
+A short pop-in, not a stutter	短暂卡入，而非卡顿
+About a minute left	剩余约一分钟
+Add a file…	添加文件…
+Add a game folder first in Settings › Library	请先在 设置 › 游戏库 中添加游戏文件夹
+Add another	再添加一个
+Add folder…	添加文件夹…
+Add keys…	添加密钥…
+Add the DLC on the game page's DLC card.	在游戏页面的 DLC 卡片中添加 DLC。
+Advanced: window and 3D scene apart	高级：窗口与 3D 场景分开
+All grass and foliage	全部草地与植被
+All versions	所有版本
+Allow build kit downloads	允许下载构建套件
+Also known as	又称
+Android asks you	系统会询问你
+Android asks you now	系统现在会询问你
+Android places the threads	由系统安排线程位置
+App default:	应用默认：
+Ask again	再次询问
+Back from the background: paused until a tap	从后台返回：暂停直到点击
+Back from the background: runs at once	从后台返回：立即运行
+Back up, restore and import	备份、恢复与导入
+Beta	测试版
+Beta updates is off, so the next update is a full release.	测试版更新已关闭，所以下次更新是正式版。
+Between	之间
+Build 1 game?	构建这 1 个游戏？
+Build all that need it	构建所有需要构建的
+Build anyway?	仍然构建？
+Build destination	构建目标位置
+Build needed, the build kit changed	需要构建：构建套件已变更
+Build still works, but it may run out of space part way.	构建仍可继续，但中途可能空间不足。
+Build uses the versions found next to this file.	构建使用此文件旁边的版本。
+Build with update	带上更新构建
+Building now: Builds shows how far it is.	正在构建：可在“构建”中查看进度。
+Builds shows how far it is.	可在“构建”中查看进度。
+Builds the game from this plaintext NSP as it is, with no copy. Keep the file where it is.	直接从这个明文 NSP 构建游戏，不复制文件。请把文件留在原处。
+Built on	构建于
+Built with an unsigned build kit: needs a signed kit	使用未签名构建套件构建：需要已签名套件
+Built without LSFG.	未包含 LSFG 构建。
+Built without ZeroFG.	未包含 ZeroFG 构建。
+Busy threads off the small cores	繁忙线程不放到小核
+Cheat files	作弊文件
+Cheats and mods you added from this device. A cheat works at once in the game, a mod from its next start.	你在此设备上添加的作弊和模组。作弊在游戏中立即生效，模组从下次启动开始生效。
+Checking your games.	正在检查你的游戏。
+Clear the search	清除搜索
+Close matches	相近匹配
+Contributors	贡献者
+Credits	致谢
+Custom setup (window and 3D scene set apart)	自定义设置（窗口与 3D 场景分开）
+DLC files next to it are read too.	旁边有 DLC 文件也会一并读取。
+DLC for this game was found. Tap Import again with DLC to add it.	找到了该游戏的 DLC。点“重新导入（含 DLC）”即可添加。
+Delete and import	删除并导入
+Delete download	删除下载
+Delete the old file first…	先删除旧文件…
+Delete the old game file first?	先删除旧游戏文件？
+Details says why. Open the game page to check the files, or dump the game again.	“详情”里说明了原因。打开游戏页面检查文件，或重新 dump 游戏。
+Display:	显示：
+Download	下载
+Download again	重新下载
+Download and install	下载并安装
+Download now	立即下载
+Downloaded and checked	已下载并校验
+Downloads	下载
+Draws every layer	绘制所有图层
+Drops to 30 when 60 does not hold	60 不稳时降到 30
+Dynamic rendering	动态渲染
+Each step, the queue and what stopped.	每个步骤、队列以及停止原因。
+Every game is built and up to date with this app version.	所有游戏都已构建并与当前应用版本保持最新。
+Everyone on GitHub	GitHub 上的所有人
+Everything about playing this game over the internet: online play with Nextendo, who plays, and why it may be off.	关于通过互联网玩这个游戏的一切：用 Nextendo 联机、谁在玩，以及为何可能被关闭。
+Faster	更快
+Fill the screen (the game draws for this screen's shape; from the next start)	填满屏幕（游戏按此屏幕形状绘制；下次启动生效）
+Find:	查找：
+Firmware is needed before building.	构建前需要固件。
+For testing and troubleshooting.	用于测试与排查。
+For testing and troubleshooting. Each switch starts at Auto.	用于测试与排查。每个开关默认“自动”。
+For testing. Every switch at Auto	用于测试。每个开关都是“自动”
+For this game only. Default follows Settings.	仅此游戏。默认跟随设置。
+Found by its short name	按简称找到
+Found by its title ID	按 Title ID 找到
+Free up some space, then tap Retry.	释放一些空间，然后点“重试”。
+From the same folder	来自同一文件夹
+Game default (its own dynamic resolution)	游戏默认（其自身动态分辨率）
+Game:	游戏：
+Games, builds, saves, mods and settings stay. The app closes, and the next start is the new version.	游戏、构建、存档、模组和设置都会保留。应用会关闭，下次启动即为新版本。
+Go on anyway: build	仍然继续：构建
+Goes in:	会放入：
+Handing it to Android	正在交给系统安装
+Hide Advanced	隐藏高级
+How far the phone's gyro turns the aim; from the next start	手机陀螺仪转动准星的幅度；下次启动生效
+How the game is drawn and how fast it runs. What is not set here follows Settings.	游戏如何绘制以及运行多快。这里没设的跟随设置。
+If the app or the network closes, the download goes on from here next time. The file is checked before Android gets it.	如果应用或网络中断，下次会从这里继续下载。文件在交给系统安装前会校验。
+Import again takes the DLC found now.	重新导入会采用现在找到的 DLC。
+Import again?	重新导入？
+Import again…	重新导入…
+Import pack is working on	导入包正在处理
+Import pack, home screen shortcut	导入包、主屏幕快捷方式
+Imports the game files again first	先重新导入游戏文件
+In this app	在本应用中
+In your library	在你的游戏库中
+Install the companion too	同时安装伴侣
+Installs after the build	构建后安装
+It goes on with the screens off and when you leave the app.	息屏和离开应用时也会继续。
+It uses your original NSP and is quick when little changed.	它使用你的原始 NSP，改动少时很快。
+It was built with an unsigned build kit, which the app no longer uses. Rebuild it with its signed kit. Nothing was deleted.	它是用未签名的构建套件构建的，应用已不再使用这种方式。请用已签名的套件重新构建。没有删除任何东西。
+Its files show here once it is built.	构建完成后，它的文件会显示在这里。
+Its first build is slower: it looks at every shader.	首次构建较慢：它要分析每个着色器。
+Keep Ready, Build needed and Not supported yet apart	区分“就绪”、“需要构建”和“尚不支持”
+Keeps its place	保持原位
+Keyboard	键盘
+Keys and firmware are added once for every game. A missing font can crash some games at boot.	密钥和固件只需添加一次，适用于所有游戏。缺少字体可能让某些游戏启动时崩溃。
+Keys and firmware are needed before building.	构建前需要密钥和固件。
+Keys are needed before building.	构建前需要密钥。
+Kit and companion	套件与伴侣
+Kit available for	有可用套件：
+Last played	上次游玩
+Last played on	上次游玩于
+Last played today	今天玩过
+Last played yesterday	昨天玩过
+Left out:	已排除：
+Less CPU a pass on Qualcomm's driver	在 Qualcomm 驱动上每通道占用更少 CPU
+Less grass and foliage, less GPU work	更少草地与植被，减少 GPU 负载
+Letter	字母
+Licenses	许可
+Low disk space	磁盘空间不足
+Made from your game files before	之前从你的游戏文件生成
+Made when first drawn: may stutter	首次绘制时生成：可能卡顿
+Make default	设为默认
+Makes the game from your files: the base, its update and DLC, where it goes and how long it takes.	从你的文件构建游戏：基础游戏、更新和 DLC、放到哪里以及需要多久。
+Manage	管理
+Menus and text follow the window. Sizes marked about are estimates. The 3D pictures are made from your game files when the game is prepared.	菜单和文字跟随窗口。标记为“大约”的尺寸是估计值。3D 图像在准备游戏时由你的游戏文件生成。
+More ways	更多方式
+NSP or XCI	NSP 或 XCI
+NSP or XCI, read directly	NSP 或 XCI，直接读取
+Name, short name or title ID	名称、简称或 Title ID
+Needs Prepare again: makes this 3D scene size from your game files (Storage › Prepare again)	需要“重新准备”：从你的游戏文件生成此 3D 场景尺寸（存储 › 重新准备）
+Never drops to 30; less even under 60	从不降到 30；不足 60 时更平稳
+New kit for	新套件：
+Newest change,	最新改动，
+Next	下一个
+Next to this file	此文件旁边
+No DLC goes in, as you chose.	按你的选择，不加入 DLC。
+No DLC was found for this game.	未找到该游戏的 DLC。
+No app can open	没有应用可以打开
+No browser to open	没有浏览器可打开
+No game this app includes has that title ID. The list holds every game it builds.	本应用包含的游戏里没有这个 Title ID。列表里有它构建的每个游戏。
+No rumble	无振动
+No update	无更新
+No update and DLC folder is set. Tap Add a DLC folder, then import the game again.	未设置更新和 DLC 文件夹。点“添加 DLC 文件夹”，然后重新导入游戏。
+No update goes in, as you chose. Choose has the ones found.	按你的选择，不加入更新。点“选择”可看到找到的更新。
+No update was found for this game. The base builds on its own.	未找到该游戏的更新。基础游戏可单独构建。
+None for this game yet	此游戏暂无
+Normal speed when the frame rate drops	帧率下降时恢复正常速度
+Not built yet.	尚未构建。
+Not enough free space	可用空间不足
+Not in your library.	不在你的游戏库中。
+One draw per mesh	每个网格一次绘制
+Open Android settings	打开系统设置
+Open storage	打开存储
+Open that page	打开该页面
+Open the game from Home to resume it.	从主页打开游戏即可继续。
+Open the game from Home to try it anyway.	从主页打开游戏即可尝试。
+Open the game page and tap Import again.	打开游戏页面并点“重新导入”。
+Open the game page to pick the file again.	打开游戏页面重新选择文件。
+Overview	概览
+Pack:	包：
+Patch	补丁
+Paused: the phone is too hot	已暂停：手机过热
+Pick a file…	选择文件…
+Pick the file	选择文件
+Pick the file again first	请先重新选择文件
+Picked by you	由你选择
+Play keeps working with the build it has until the new one is done.	新构建完成前，“开始游戏”仍使用现有构建。
+Play starts the Switch 2 Edition (its own pack). Same save as the Switch game.	“开始游戏”启动 Switch 2 Edition（使用它自己的包）。与 Switch 版共用存档。
+Play starts the Switch game. Turn on for the Switch 2 Edition; the save is shared.	“开始游戏”启动 Switch 版。为 Switch 2 Edition 打开此项；存档共用。
+Plays your own Switch games natively on this device.	在本机原生运行你自己的 Switch 游戏。
+Reading	正在读取
+Reading the DLC you picked	正在读取你选择的 DLC
+Reading the update you picked	正在读取你选择的更新
+Reading the update you picked: its version decides what the build makes, so Build waits	正在读取你选择的更新：它的版本决定构建内容，所以构建在等待
+Reading…	正在读取…
+Recommended puts them back.	“推荐”会把它们恢复。
+Recommended:	推荐：
+Remove from queue takes it out; its files do not change.	“移出队列”只是移出队列，其文件不变。
+Repeated meshes drawn as one	重复网格合并绘制
+Rumble off	关闭振动
+Rumble on	开启振动
+Rumble, buttons and motion for this game. What is not set here follows Settings.	此游戏的振动、按键和体感。这里没设的跟随设置。
+Screen shape	屏幕形状
+Screen shape (the picture fills the window; applies at the next start)	屏幕形状（画面填满窗口；下次启动生效）
+Set the game folder first in Settings › Library	请先在 设置 › 游戏库 中设置游戏文件夹
+Shader update	着色器更新
+Shader update available. Optional	有着色器更新可用。可选
+Share log sends what happened, so it can be looked into.	“分享日志”会发送运行情况，便于排查。
+Share log, title ID and folders	分享日志、Title ID 和文件夹
+Sharper	更锐利
+Show Advanced,	显示高级，
+Show it	显示它
+Show them	显示它们
+Signed build kits	已签名的构建套件
+Signed kit	已签名套件
+Skip	跳过
+Skip this version	跳过此版本
+Skips layers drawn over later	跳过之后才绘制的图层
+Slower	更慢
+Slows down with the frame rate	随帧率降低而变慢
+Starts the game with what is set on this page.	用本页的设置启动游戏。
+Starts the game's Switch 2 Edition with what is set on this page.	用本页的设置启动游戏的 Switch 2 Edition。
+Stop build	停止构建
+Supported, slower first build	支持，首次构建较慢
+Tap Resume to go on from where it stopped.	点“继续”从停止处接着进行。
+Tap Retry to build again.	点“重试”重新构建。
+Texture data in a file: needs GBs free	纹理数据存于文件：需要数 GB 空间
+Texture data in compressed RAM	纹理数据存于压缩内存
+Thanks to everyone who tested a game on their device and wrote what they saw.	感谢所有在设备上测试游戏并记录所见的人。
+The 3D scene as a scale of the window's upscaler output, before the upscaler takes it to the window: lower is faster and softer. Menus and text stay sharp.	3D 场景相对于窗口超分输出的比例，在超分到窗口之前：越低越快越柔和。菜单和文字保持清晰。
+The 3D scene as a share of the picture, set through the game's own settings: higher is sharper and slower, menus and text stay sharp.	3D 场景在画面中的占比，通过游戏自己的设置调整：越高越清晰越慢，菜单和文字保持清晰。
+The app asks GitHub for a newer version.	应用会向 GitHub 查询新版本。
+The base game and update	基础游戏与更新
+The base game, title ID	基础游戏、Title ID
+The build goes on if you leave the app.	离开应用后构建仍会继续。
+The build kit changed	构建套件已变更
+The build stopped. Builds says why and what helps.	构建已停止。“构建”中有原因和解决办法。
+The build stopped. Resume in Builds goes on from there.	构建已停止。在“构建”中点“继续”可接着进行。
+The build uses this plaintext NSP in place.	构建直接使用这个明文 NSP。
+The changelog comes from GitHub and is kept after that. Connect, then try again.	更新日志来自 GitHub，之后会保留。请联网后重试。
+The companion did not install	伴侣未安装
+The controller, or the phone without one	手柄，或不用手柄的手机
+The download is checked once more.	下载会再校验一次。
+The files chosen here go into its build.	这里选择的文件会进入构建。
+The game is built again with it, which keeps what did not change. You can go back at any time.	用它重新构建游戏，未变的部分会保留。你可以随时回退。
+The game stopped	游戏已停止
+The game stopped while starting	游戏在启动过程中停止
+The game will follow global settings. Extra environment lines are kept.	游戏将跟随全局设置。额外环境变量行会保留。
+The game's files, its pack, its folders and its shortcut.	游戏的文件、包、文件夹和快捷方式。
+The game's own switches and its language. Most apply from the next start.	游戏自己的开关和语言。多数在下次启动生效。
+The game's saves: back one up, bring one back, or give it to another user.	游戏的存档：备份、恢复，或交给另一个用户。
+The in-game panel changes the frame rate cap, Hold 60 fps, Full game speed and frame generation while the game runs.	游戏内面板可在游戏运行时更改帧率上限、保持 60 fps、游戏全速和帧生成。
+The in-game panel changes the upscaler and the window while the game runs; the rest applies at the next start.	游戏内面板可在游戏运行时更改超分和窗口；其余在下次启动生效。
+The last build stopped	上次构建已停止
+The last build was stopped	上次构建被停止
+The list of games is not in this build.	此构建不含游戏列表。
+The newest found	找到的最新版本
+The newest update found in your folders.	在你的文件夹中找到的最新更新。
+The notes could not be shown. They are on the release page.	无法显示更新说明。它们在该发布页面上。
+The notes of this version are on its release page.	此版本的更新说明在它的发布页面上。
+The second screen's page made for this game, and what that screen shows while it runs.	为这个游戏制作的副屏页面，以及运行时副屏显示的内容。
+The settings you changed for this game that have a recommendation for this phone take it again. Your other settings stay.	你为此游戏修改过、且本手机有推荐值的设置会再次采用推荐值。其他设置保留。
+The update page could not be shown. The newest version is on the project's releases page.	无法显示更新页面。最新版本在项目的发布页面上。
+The update you picked.	你选择的更新。
+Then the firmware, then Build	然后固件，再构建
+These apply at the next start.	这些在下次启动生效。
+They build one after the other.	它们会依次构建。
+They stay on this device. Nothing is uploaded.	它们留在本设备上。不会上传任何内容。
+This app version builds	此应用版本会构建
+This app version does not include this game.	此应用版本不包含这个游戏。
+This device has no browser.	此设备没有浏览器。
+This file is the base game.	此文件是基础游戏。
+This file is the base game. This app builds it.	此文件是基础游戏。本应用会构建它。
+This folder is not there now (an SD card that is out, say). Its games come back when it is.	该文件夹现在不在（比如 SD 卡被取出）。插回后游戏会回来。
+This title ID is a DLC of it	这个 Title ID 是它的 DLC
+This title ID is its update	这个 Title ID 是它的更新
+Title IDs	Title ID
+To try it anyway, open the game page and tap Build anyway. Or choose the version it recommends on its Update card.	若要仍然尝试，打开游戏页面并点“仍然构建”。或在“更新”卡片上选择它推荐的版本。
+Try a short name or the title ID on your file.	试试简称或你文件上的 Title ID。
+Turned on by	由谁开启
+Unsigned build kit, not checked by the project	未签名的构建套件，项目未校验
+Update kit (rebuild)	更新套件（重新构建）
+Updating makes this game's shaders again on the phone, which can take a long time for a big game: keep the phone charging.	更新会在手机上重新生成该游戏的着色器，大游戏可能耗时很久：请保持充电。
+Use a kit file	使用套件文件
+Use recommended	使用推荐
+Used as it is	按原样使用
+View:	查看：
+Website	网站
+What is in the folder?	文件夹里有什么？
+What the game's GPU timestamps measure: per segment lets its dynamic resolution see the real GPU time	游戏 GPU 时间戳测的是什么：按分段可让其动态分辨率看到真实 GPU 时间
+What's new in the build kit.	构建套件的新内容。
+Where and how	位置与方式
+With a dual-screen companion	带双屏伴侣
+You can leave this page. The download goes on while the app is open.	你可以离开此页面。应用打开期间下载会继续。
+You get it because Beta updates is on in Settings, App.	你收到它是因为在 设置 › 应用 中开启了测试版更新。
+Your amiibo and every one this game uses: what each does here, the game's data on it, and Import.	你的 amiibo 和该游戏用到的每一个：它们在这里的作用、上面的游戏数据，以及导入。
+Your own values stay: change any setting below.	你自己的值会保留：可在下面修改任意设置。
+Your play time, the newest log for a bug report, and the game's details.	你的游玩时间、用于问题反馈的最新日志，以及游戏详情。
