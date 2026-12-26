@@ -3,7 +3,7 @@
 <!-- Written by scripts/games_catalog.py from release/games.tsv, release/release-titles.txt and the profiles. Edit release/games.tsv,
 not this page. -->
 
-Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a game appears in the Eden Duo Companions catalog, and Brought by the community members who brought a game to Peanuts Native. Updates are shown as version numbers or numeric update IDs.
+Peanuts Native 0.2.3 includes 281 games. The Companion column shows whether a game appears in the Eden Duo Companions catalog, and Brought by the community members who brought a game to Peanuts Native. Updates are shown as version numbers or numeric update IDs.
 
 > [!NOTE]
 > Game profiles and build kits are now managed in [peanuts-kits](https://github.com/davdxpx/peanuts-kits#supported-games). See that repository for the full searchable list, kit versions, updates, and kit-in-progress tracking.
@@ -11,22 +11,40 @@ Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a ga
 | Game | Title ID | Game update | Companion | Brought by |
 |---|---|---|---|---|
 | 13 Sentinels: Aegis Rim | `01003FC01670C000` | 1.10 | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
+| 13 Sentinels: Aegis Rim (Asia) | `01008D7016438000` | 1.00 | No |  |
+| 13 Sentinels: Aegis Rim (Japan) | `010045C014650000` | 1.00 | No |  |
+| 80's OVERDRIVE | `01006B1011B9E000` | 1.1.0 | No |  |
+| Absolum | `0100A83022A22000` | 1.1.1, 1.1.2 | No |  |
+| Ace Attorney Investigations Collection | `010005501E68C000` | 1.0.0.2 | No |  |
 | Advance Wars 1+2: Re-Boot Camp | `0100300012F2A000` | 1.0.0 | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
+| AI: THE SOMNIUM FILES | `010089B00D09C000` | 1.0.1 | No |  |
 | AI: THE SOMNIUM FILES - nirvanA Initiative | `0100713016CCC000` | 1.0.2 | No |  |
 | Animal Crossing: New Horizons | `01006F8002326000` | 3.0.3 | Yes |  |
+| ANIMAL WELL | `010020D01AD24000` | 1.0.10 | No |  |
 | AO Tennis 2 | `010047000E9AA000` | 1.7.0 | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | ASTLIBRA Revision | `0100F8D01A06E000` | 1.1.0 | No | <a href="https://github.com/ydorb-design"><img src="https://img.shields.io/badge/ydorb--design-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ydorb-design"></a> |
 | Astral Chain | `01007300020FA000` | 1.0.1 | No |  |
+| Atelier Ryza 2: Lost Legends & the Secret Fairy DX (Asia) | `01005E9023A14000` | 1.1.0 | No |  |
+| Atelier Ryza: Ever Darkness & the Secret Hideout DX | `0100199023B2E000` | 1.2.0 | No |  |
+| Atelier Ryza: Ever Darkness & the Secret Hideout DX (Asia) | `01003B7023A12000` | 1.2.0 | No |  |
+| Baba Is You | `01002CD00A51C000` | 1.0.12 | No |  |
+| Balatro | `0100CD801CE5E000` | 1.1.3 | No |  |
 | BALL x PIT | `010086A022444000` | 1.293, 1.308 | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
+| Bastion | `010038600B27E000` | 1.0.0 | No |  |
 | Batman: Arkham Asylum | `0100E870163CA000` | 1.0.0 | No | <a href="https://github.com/murizada1"><img src="https://img.shields.io/badge/murizada1-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="murizada1"></a> |
+| Batman: Arkham City | `01003F00163CE000` | 1.0.1 | No |  |
 | Batman: Arkham Knight | `0100ACD0163D0000` | 1.0.5 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | Battle Brothers | `0100C5000F294000` | 1.14.0 | No | <a href="https://github.com/marojiro"><img src="https://img.shields.io/badge/marojiro-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marojiro"></a> |
 | Bayonetta | `010076F0049A2000` | 1.1 | No |  |
 | Bayonetta 2 | `01007960049A0000` | 1.2 | No |  |
 | Bayonetta 3 | `01004A4010FEA000` | 1.2.0 | No |  |
+| Big Brain Academy: Brain vs. Brain | `0100620012D6E000` | 1.2.0 | No |  |
 | BioShock Infinite: The Complete Edition | `0100D560102C8000` | 1.0.1 | No |  |
+| Blasphemous | `0100698009C6E000` | 1.0.8 | No |  |
+| Blasphemous 2 | `010040801A4C8000` | 1.0.8 | No |  |
 | Bluey: The Videogame | `01008C2019598000` | 1.0.13 | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
 | Borderlands 3 Ultimate Edition | `01009970122E4000` | 1.0.3 | No |  |
+| Brain Memory Training Academy | `0100F5D01DA3A000` | 1.0.0 | No |  |
 | Broforce | `010060A00B53C000` | 1.1.3167 | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | Brotato | `01002EF01A316000` | 1.1.14.5a | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | Burnout Paradise Remastered | `0100DBF01000A000` | 1.0.0 | No | <a href="https://github.com/murizada1"><img src="https://img.shields.io/badge/murizada1-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="murizada1"></a> |
@@ -34,21 +52,30 @@ Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a ga
 | Captain Tsubasa 2: World Fighters | `01009720213B0000` | 1.0.6 | No |  |
 | Captain Tsubasa: Rise of New Champions | `0100EAE010560000` | 1048576 | No |  |
 | Castlevania: Belmont's Curse | `0100BA4026E94000` | 1.1.0 | Yes |  |
+| Catherine: Full Body | `0100BF00112C0000` | 1.0.1a | No |  |
+| Celeste | `01002B30028F6000` | 1.3.0.0, 1.4.1.1 | No |  |
 | Chained Echoes | `0100C510166F0000` | 1.41 | Yes |  |
+| Contra: Operation Galuga | `0100CF401A98E000` | 1.0.2 | No |  |
 | Crash Bandicoot 4: It's About Time | `010073401175E000` | 1.2 | No | <a href="https://github.com/aaron4567891-prog"><img src="https://img.shields.io/badge/aaron4567891--prog-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="aaron4567891-prog"></a> |
 | Crash Bandicoot N. Sane Trilogy | `0100D1B006744000` | 1.0.0 | No | <a href="https://github.com/Sed-El"><img src="https://img.shields.io/badge/Sed--El-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Sed-El"></a> |
 | Crash Team Racing Nitro-Fueled | `0100F9F00C696000` | 1.0.15 | Yes |  |
 | CRISIS CORE –FINAL FANTASY VII– REUNION | `01004BC0166CC000` | 1.0.0 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | Cult of the Lamb | `01002E7016C46000` | 1.5.28 | Yes | <a href="https://github.com/bryan-era24"><img src="https://img.shields.io/badge/bryan--era24-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="bryan-era24"></a> |
+| Cuphead | `0100A5C00D162000` | 1.3.7 | No |  |
+| DARK SOULS: REMASTERED | `01004AB00A260000` | 1.0.3 | No |  |
 | DAVE THE DIVER | `010097F018538000` | 1.0.6.1267 | Yes |  |
 | Dead Cells | `0100646009FBE000` | 1.25.0 | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | DEAD OR ALIVE Xtreme 3 Scarlet | `01009CC00C97C000` | 1.0.6 | No | <a href="https://github.com/marojiro"><img src="https://img.shields.io/badge/marojiro-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marojiro"></a> |
 | Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 | `0100AD80208A8000` | 1.80 | No |  |
+| Devil May Cry 3 Special Edition | `01007B600D5BC000` | 1.0.0, 1.0.1 | No |  |
 | Diablo III: Eternal Collection | `01001B300B9BE000` | 2.7.7.92380 | Yes |  |
+| Digimon Story Cyber Sleuth: Complete Edition | `010014E00DB56000` | 1.0.3 | No |  |
 | Digimon Story Time Stranger | `010062E01FE0C000` | 1.2.2 | Yes | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
+| Disco Elysium - The Final Cut | `01006C5015E84000` | v851968 | No |  |
 | Dispatch | `01008BA02525A000` | 1.0.19657 | No | <a href="https://github.com/delusional-png"><img src="https://img.shields.io/badge/delusional--png-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="delusional-png"></a> |
 | Donkey Kong Country Returns HD | `01009D901BC56000` | 1.1.0 | No | <a href="https://github.com/aaron4567891-prog"><img src="https://img.shields.io/badge/aaron4567891--prog-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="aaron4567891-prog"></a> |
 | Donkey Kong Country: Tropical Freeze | `0100C1F0051B6000` | 1.0.2 | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
+| DOOM Eternal | `0100B1A00D8CE000` | 1.15 | No |  |
 | Doraemon Story of Seasons | `010073700E412000` | 1.1.0 | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
 | Doraemon Story of Seasons: Friends of the Great Kingdom | `01009B50139A8000` | 1.3.0 | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
 | Double Dragon Revive | `01006AE02236C000` | 1.0.0, N1.10 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
@@ -60,31 +87,41 @@ Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a ga
 | DRAGON QUEST VII Reimagined | `0100A9D01C446000` | 1.0.0, 1.1.0, 1.2.0 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | DRAGON QUEST XI S | `01006C300E9F0000` | 1.0.4 | Yes |  |
 | DreadOut 2 | `010032B01C6F2000` | 0.7 | No | <a href="https://github.com/ridhanwara"><img src="https://img.shields.io/badge/ridhanwara-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ridhanwara"></a> |
+| Dying Light Platinum Edition | `01008C8012920000` | 1.0.5 | No |  |
 | EA Sports FC 27 | `0100C49025D3E000` | 1.8d.6523, 1.8d.f570, 1.8f.2caf | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | Europa | `0100C8E01DD16000` | 1.4.0 | No |  |
 | FANTASIAN Neo Dimension | `01001BB01E8E2000` | 1.0.0, 1.0.2 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | FANTASY LIFE i: The Girl Who Steals Time | `0100755017EE0000` | 1.5.0, 2.2.0 | Yes | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | FINAL FANTASY (Pixel Remaster) | `01000EA014150000` | 1.2.0 | Yes | <a href="https://github.com/shamonj03"><img src="https://img.shields.io/badge/shamonj03-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="shamonj03"></a> |
+| FINAL FANTASY CRYSTAL CHRONICLES Remastered Edition | `0100CE4010AAC000` | 1.0.3 | No |  |
 | FINAL FANTASY RESONANCE | `0100606026F12000` | 1.0.1 | Yes |  |
 | FINAL FANTASY RESONANCE (Asian release) | `0100B8A026F14000` | 1.0.1 | No | <a href="https://github.com/joonhyuk"><img src="https://img.shields.io/badge/joonhyuk-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="joonhyuk"></a> |
 | FINAL FANTASY TACTICS - The Ivalice Chronicles | `010038B015560000` | 1.2.0, 1.4.0, 1.5.0 | No |  |
+| FINAL FANTASY X/X-2 HD Remaster | `0100BC300CB48000` | 1.0.0 | No |  |
 | FINAL FANTASY XII THE ZODIAC AGE | `0100EB100AB42000` | 1.1.0 | No | <a href="https://github.com/shamonj03"><img src="https://img.shields.io/badge/shamonj03-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="shamonj03"></a> |
 | Fire Emblem Engage | `0100A6301214E000` | 2.0.0 | Yes |  |
 | Fire Emblem: Three Houses | `010055D009F78000` | 1.2.0 | Yes |  |
+| Ghost Trick: Phantom Detective | `010029B018432000` | 1.0.0 | No |  |
+| Good Job! | `0100B0500FE4E000` | 1.0.0 | No |  |
 | GrimGrimoire OnceMore | `0100189018E56000` | 1.0.0 | No | <a href="https://github.com/ydorb-design"><img src="https://img.shields.io/badge/ydorb--design-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ydorb-design"></a> |
 | Hades | `0100535012974000` | 1.0.38233 | No |  |
 | Hades II | `0100A00019DE0000` | 0.0.126424, 1.0.141667 | Yes |  |
 | Hogwarts Legacy | `0100F7E00C70E000` | 1.0.5 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | Hollow Knight | `0100633007D48000` | 1.5.12620 | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | Hollow Knight: Silksong | `010013C00E930000` | 1.0.30000, 1.0.30000b, 1.1.33182 | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
+| Hotline Miami | `0100D0E00E51E001` | 2.03 | No |  |
+| Hotline Miami 2: Wrong Number | `0100D0E00E51E002` | 2.03 | No |  |
 | Hyrule Warriors: Age of Calamity | `01002B00111A2000` | 1.3.0, 1.4.1 | No |  |
+| Hyrule Warriors: Definitive Edition | `0100AE00096EA000` | 1.0.1 | No |  |
 | Iconoclasts | `0100BC60099FE000` | 1.15p | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | INAZUMA ELEVEN: Victory Road | `0100B36008F90000` | 7.0.0 | No |  |
 | Inscryption | `010027F017B12000` | 1.41.2 | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | INSIDE | `0100D2D009028000` | 1.0.0, 1.0.3 | No | <a href="https://github.com/trustworthytroi"><img src="https://img.shields.io/badge/trustworthytroi-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="trustworthytroi"></a> |
 | Is This Seat Taken? | `0100B1F023E08000` | 1.0.1 | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
+| Japanese Rural Life Adventure | `0100ECB027316000` | 1.2.0 | No |  |
 | K-Pop Rising - Dream to Shine | `0100C9302832C000` | 1.0.6962 | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
 | Katamari Damacy REROLL | `0100D7000C2C6000` | 1.2 | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
+| Kingdom Hearts Birth by Sleep Final Mix | `010090C022978004` | 1.0.0 | No |  |
 | Kingdom Hearts Final Mix | `010090C022978001` | 1.0.0 | No |  |
 | Kingdom Hearts II Final Mix | `010090C022978003` | 1.0.0 | No |  |
 | Kirby and the Forgotten Land | `01004D300C5AE000` | 1.1.0 | Yes | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
@@ -96,7 +133,9 @@ Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a ga
 | Luigi's Mansion 3 | `0100DCA0064A6000` | 1.4.0 | No |  |
 | Mario & Luigi: Brothership | `01006D0017F7A000` | 1.0.1 | Yes | <a href="https://github.com/aaron4567891-prog"><img src="https://img.shields.io/badge/aaron4567891--prog-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="aaron4567891-prog"></a> |
 | Mario + Rabbids Kingdom Battle | `010067300059A000` | 1.9.589692 | No | <a href="https://github.com/jhuerta27"><img src="https://img.shields.io/badge/jhuerta27-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="jhuerta27"></a> |
+| Mario + Rabbids® Sparks of Hope | `0100317013770000` | 1.6.2225577 | No |  |
 | Mario Kart 8 Deluxe | `0100152000022000` | 4.0.0, 4.0.1 | Yes | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
+| Mario Party Superstars | `01006FE013472000` | 1.1.1 | No |  |
 | Mario Tennis Aces | `0100BDE00862A000` | 3.1.0 | No | <a href="https://github.com/virizar"><img src="https://img.shields.io/badge/virizar-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="virizar"></a> |
 | Mario vs. Donkey Kong | `0100B99019412000` | 1.0.0, 1.0.1 | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a><br><a href="https://github.com/Kyss007"><img src="https://img.shields.io/badge/Kyss007-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Kyss007"></a> |
 | Master Detective Archives: RAIN CODE | `0100149019460000` | 1.4.0 | No |  |
@@ -111,12 +150,16 @@ Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a ga
 | Monster Hunter Rise | `0100B04011742000` | 16.0.2 | No | <a href="https://github.com/bombastompa"><img src="https://img.shields.io/badge/bombastompa-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="bombastompa"></a><br><a href="https://github.com/stiben7"><img src="https://img.shields.io/badge/stiben7-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="stiben7"></a> |
 | Monster Hunter Stories 2: Wings of Ruin | `0100E21011446000` | 1.5.2, 1.6.1 | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | Monster Sanctuary | `0100A0F00DA68000` | 2.1.0 | Yes |  |
+| Monster Train 2 | `010051701FB46000` | 1.1.1 | No |  |
 | MotoGP 25 | `01006C7021024000` | 1.0.4 | No | <a href="https://github.com/ridhanwara"><img src="https://img.shields.io/badge/ridhanwara-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ridhanwara"></a> |
 | My Time at Sandrock | `0100B63016916000` | 1.4.2.0 | Yes |  |
 | NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS | `01005A20190A6000` | 1.70 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS (US release) | `0100D2D0190A4000` | 1.70 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | NBA 2K26 | `0100CBF022E18000` | 1.03, 1.10 | No |  |
+| Need For Speed™ Hot Pursuit Remastered | `010029B0118E8000` | 1.0.3 | No |  |
+| NEO: The World Ends with You | `010043B013C5C000` | 1.03 | No |  |
 | New Pokémon Snap | `0100F4300BF2C000` | v0 | No | <a href="https://github.com/ssv0225"><img src="https://img.shields.io/badge/ssv0225-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ssv0225"></a> |
+| NieR:Automata The End of YoRHa Edition | `010056B015FE8000` | 1.0.2, 1.0.3 | No |  |
 | NieR:Automata The End of YoRHa Edition (Asian release) | `0100B8E016F76000` | 1.0.3 | No |  |
 | No More Heroes 3 | `01007C600EB42000` | 1.1.1 | No |  |
 | OCTOPATH TRAVELER | `010057D006492000` | 1.0.5 | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
@@ -129,10 +172,13 @@ Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a ga
 | Ori and the Blind Forest: Definitive Edition | `010061D00DB74000` | 1.0.2 | No | <a href="https://github.com/ltkien0105"><img src="https://img.shields.io/badge/ltkien0105-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ltkien0105"></a> |
 | Ori and the Will of the Wisps | `01008DD013200000` | 1.2.1 | No |  |
 | Outer Wilds | `01003DC0144B6000` | 1.1.14, 1.1.15.1027 | No | <a href="https://github.com/murizada1"><img src="https://img.shields.io/badge/murizada1-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="murizada1"></a> |
+| Paper Mario: The Origami King | `0100A3900C3E2000` | 1.0.1 | No |  |
 | Paper Mario: The Thousand-Year Door | `0100ECD018EBE000` | 1.0.1 | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
+| Patrick's Parabox | `0100E44016C22000` | 1.0.1 | No |  |
 | Pepper Grinder | `0100B98019068000` | 1.0.4 | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | Persona 4 Golden | `010062B01525C000` | 1.0.2 | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | Persona 5 Royal | `01005CA01580E000` | 1.0.2 | Yes |  |
+| Persona 5 Royal (Asia) | `01004B10157F2000` | 1.0.2 | No |  |
 | PICROSS S | `0100BA0003EEA000` | 1.6.2 | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
 | PICROSS S GENESIS & Master System edition | `010089701567A000` | 1.1.0 | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
 | PICROSS S2 | `0100C9600A88E000` | 1.5.3 | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
@@ -143,6 +189,7 @@ Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a ga
 | PICROSS S7 | `01009B2016104000` | 1.2.0 | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
 | PICROSS S8 | `01002CE017D26000` | 1.0.0 | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
 | PICROSS S9 | `010021A0197BA000` | 1.0.0 | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| Pikmin 4 | `0100B7C00933A000` | 1.1.1, 2.0.0 | No |  |
 | Pokémon Brilliant Diamond | `0100000011D90000` | 1.3.0 | Yes |  |
 | Pokémon Legends: Arceus | `01001F5010DFA000` | 1.1.1 | Yes |  |
 | Pokémon Legends: Z-A | `0100F43008C44000` | 2.0.2 | Yes |  |
@@ -154,16 +201,31 @@ Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a ga
 | Pokémon Violet | `01008F6008C5E000` | 4.0.0 | No |  |
 | Pokémon: Let's Go, Eevee! | `0100187003A36000` | 1.0.2 | No | <a href="https://github.com/fireworksordie"><img src="https://img.shields.io/badge/fireworksordie-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="fireworksordie"></a> |
 | Pokémon: Let's Go, Pikachu! | `010003F003A34000` | 1.0.2 | No | <a href="https://github.com/fireworksordie"><img src="https://img.shields.io/badge/fireworksordie-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="fireworksordie"></a> |
+| Portal | `01007BB017812000` | 1.0.3 | No |  |
+| Portal 2 | `0100ABD01785C000` | 1.0.3 | No |  |
+| Prince of Persia: The Lost Crown | `0100210019428000` | 1.4.2 | No |  |
 | Professor Layton and the New World of Steam | `01007E301AA90000` | 1.0.1 | No |  |
+| Raging Loop | `010020400E1C2000` | 1.0.0 | No |  |
 | Red Dead Redemption | `01007820196A6000` | 1.0.7 | No |  |
 | Resident Evil 4 | `010099A00BC1E000` | 131072 | Yes |  |
 | Resident Evil 6 | `01002A000CD48000` | 2.0.0 | No | <a href="https://github.com/aldotms89"><img src="https://img.shields.io/badge/aldotms89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="aldotms89"></a> |
+| Return of the Obra Dinn | `010032E00E6E2000` | 1.0.1 | No |  |
 | Rhythm Heaven Groove | `0100D9F01D474000` | 1.0.0 | No | <a href="https://github.com/Coolaaron88"><img src="https://img.shields.io/badge/Coolaaron88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Coolaaron88"></a> |
+| ROMANCE OF THE THREE KINGDOMS 8 REMAKE | `0100C2A01A730000` | 1.1.3 | No |  |
+| Romance of the Three Kingdoms XIV with Power Up Kit (KR) | `01006C5012DCE000` | 1.0.8 | No |  |
 | Sea of Stars | `01008C0016544000` | 1.0.45861, 2.0.59001, 3.0.60151 | Yes | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | SHIN MEGAMI TENSEI V: Vengeance | `010069C01AB82000` | 1.0.3 | No |  |
+| Silver Pines | `0100D5B026844000` | 1.0.0 | No |  |
 | SONIC X SHADOW GENERATIONS | `01005EA01C0FC000` | 1.1.0 | No |  |
+| Spiritfarer | `0100BD400DC52000` | 1.14 | No |  |
+| SpongeBob SquarePants: Titans of the Tide | `0100A0902789A000` | 1.4.0 | No |  |
 | SPY×ANYA: Operation Memories | `010089B01AB44000` | 1.0.1 | No | <a href="https://github.com/nomnomab"><img src="https://img.shields.io/badge/nomnomab-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="nomnomab"></a> |
 | Star Ocean The Second Story R | `010065301A2E0000` | 1.1.0 | Yes |  |
+| Stardew Valley | `0100E65002BB8000` | 1.6.15.13 | No |  |
+| SteamWorld Dig | `01009320084A4000` | 1.12.0 | No |  |
+| SteamWorld Dig 2 | `0100CA9002322000` | 4.1.1 | No |  |
+| SteamWorld Heist II | `010089C01E9CA000` | 1.5.1 | No |  |
+| SteamWorld Heist: Ultimate Edition | `010016100A186000` | 2.2.1 | No |  |
 | STEINS;GATE RE:BOOT | `01008BC024FDE000` | 1.0.3, 1.0.4 | No | <a href="https://github.com/skyhong2002"><img src="https://img.shields.io/badge/skyhong2002-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="skyhong2002"></a> |
 | Steven Universe: Save the Light | `010008C00B2F2000` | 1.0.2 | No | <a href="https://github.com/JosiahHumphrey"><img src="https://img.shields.io/badge/JosiahHumphrey-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="JosiahHumphrey"></a> |
 | Steven Universe: Unleash the Light | `0100599012F08000` | 4.0.2 | No | <a href="https://github.com/JosiahHumphrey"><img src="https://img.shields.io/badge/JosiahHumphrey-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="JosiahHumphrey"></a> |
@@ -171,14 +233,27 @@ Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a ga
 | Story of Seasons: Friends of Mineral Town | `0100ED400EEC2000` | 1.0.5 | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
 | STORY OF SEASONS: Grand Bazaar | `0100DAE01E4C8000` | v655360 | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | Stray | `010075101EF84000` | 1.0.0 | No | <a href="https://github.com/dnyan007"><img src="https://img.shields.io/badge/dnyan007-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="dnyan007"></a> |
+| Streets of Rage 4 | `0100EC9010258000` | 1.0.9 | No |  |
+| Subnautica | `0100429011144000` | 1.23.83358 | No |  |
+| Subnautica: Below Zero | `010014C011146000` | 1.23.55063 | No |  |
+| Suikoden I&II HD Remaster | `01004BD017080000` | 1.0.3 | No |  |
 | Super Mario 3D World + Bowser's Fury | `010028600EBDA000` | 1.2.2 | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | Super Mario Bros. Wonder | `010015100B514000` | 1.2.0, 1.2.1 | Yes |  |
+| Super Mario Galaxy | `010099C022B96000` | 1.3.1 | No |  |
+| Super Mario Galaxy 2 | `0100FD8022DAA000` | 1.4.0 | No |  |
 | Super Mario Odyssey | `0100000000010000` | 1.3.0, 1.4.1 | Yes |  |
+| Super Mario Party Jamboree | `0100965017338000` | 2.3.0 | No |  |
 | Super Mario RPG | `0100BC0018138000` | 1.0.1 | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
+| Super Monkey Ball Banana Rumble | `010031F019294000` | 2.20 | No |  |
+| SUPER ROBOT WARS Y | `010063301BD50000` | 1.4.1 | No |  |
 | Super Smash Bros. Ultimate | `01006A800016E000` | 13.0.5 | No | <a href="https://github.com/bryan-era24"><img src="https://img.shields.io/badge/bryan--era24-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="bryan-era24"></a> |
+| Taiko Risshiden V DX | `0100346017304000` | 1.1.1 | No |  |
 | Tales of Eternia Remastered | `010006E0230AC000` | 2.1.0 | No |  |
+| Team Sonic Racing | `010092B0091D0000` | 1.0.3 | No |  |
+| Teenage Mutant Ninja Turtles: Shredder's Revenge | `0100BB8017F24000` | 1.0.0 | No |  |
 | Tetris Effect: Connected | `0100DE501433A000` | 2.0.2.2 | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | The Binding of Isaac: Afterbirth+ | `010021C000B6A000` | 1.7.9b | Yes |  |
+| The Great Ace Attorney Chronicles | `010036E00FB20000` | 1.0.0 | No |  |
 | THE HOUSE OF THE DEAD 2: Remake | `01007A3024D10000` | 1.0.0, 1.0.2 | No | <a href="https://github.com/Sed-El"><img src="https://img.shields.io/badge/Sed--El-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Sed-El"></a> |
 | THE HOUSE OF THE DEAD: Remake | `010088401495E000` | 1.0.0, 1.1.0 | No | <a href="https://github.com/Sed-El"><img src="https://img.shields.io/badge/Sed--El-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Sed-El"></a> |
 | The Hundred Line -Last Defense Academy- | `010093C0215B4000` | 1.2.1 | No | <a href="https://github.com/buinghia98"><img src="https://img.shields.io/badge/buinghia98-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="buinghia98"></a> |
@@ -189,19 +264,28 @@ Peanuts Native 0.2.3 includes 197 games. The Companion column shows whether a ga
 | The Legend of Zelda: Link's Awakening | `01006BB00C6F0000` | 1.1.0 | Yes |  |
 | The Legend of Zelda: Skyward Sword HD | `01002DA013484000` | 1.0.1 | Yes |  |
 | The Legend of Zelda: Tears of the Kingdom | `0100F2C0115B6000` | 1.4.3 | Yes |  |
+| The Stretchers | `0100AA400A238000` | 1.0.0 | No |  |
+| The Walking Dead: The Complete First Season | `010029200B6AA000` | 1.0.1 | No |  |
 | The Witcher 3: Wild Hunt — Complete Edition | `01003D100E9C6000` | 4.04b | No |  |
 | Tiebreak: Official Game of the ATP and WTA | `010008301AA96000` | 1.5.0 | No |  |
 | Tomodachi Life: Living the Dream | `010051F0207B2000` | 1.0.4 | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a><br><a href="https://github.com/davdxpx"><img src="https://img.shields.io/badge/davdxpx-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="davdxpx"></a> |
+| Tools Up! Ultimate Edition | `010075001CDAA000` | 1.0.1 | No |  |
 | Trails in the Sky 1st Chapter | `01002C9022770000` | 1.0.7, 1.0.8 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
+| Trails in the Sky 1st Chapter (Asia) | `01001E9023920000` | 1.0.6.1 | No |  |
 | Trails in the Sky 2nd Chapter | `01007A2027548000` | 1.0.3 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
+| Trails in the Sky 2nd Chapter (Asia) | `0100E8B028B54000` | 1.0.3a | No |  |
 | TRIANGLE STRATEGY | `0100CC80140F8000` | 1.1.1 | No | <a href="https://github.com/zelkibuilds"><img src="https://img.shields.io/badge/zelkibuilds-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zelkibuilds"></a> |
 | TUNIC | `0100DA801624E000` | 1.0.3 | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | Unicorn Overlord | `010069401ADB8000` | 1.05 | No |  |
+| Unicorn Overlord (Asia) | `010054B01AD92000` | 1.05 | No |  |
 | Untitled Goose Game | `010082400BCC6000` | 458752 | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | Viewfinder | `0100F9D023176000` | 1.0.0 | No | <a href="https://github.com/dnyan007"><img src="https://img.shields.io/badge/dnyan007-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="dnyan007"></a> |
+| Village in the Shade | `0100254027E50000` | 1.3.1 | No |  |
 | WarioWare: Get It Together! | `0100563010E0C000` | 1.0.0 | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | We Love Katamari REROLL + Royal Reverie | `010089D018D18000` | 1.0.2, 1.0.3 | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
+| Well Dweller | `0100217023F6C000` | 1.0.0 | No |  |
 | Xenoblade Chronicles 2 | `0100E95004038000` | 2.1.0 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
+| Xenoblade Chronicles 2 (Japan) | `0100F3400332C000` | 3.0.1 | No |  |
 | Xenoblade Chronicles 3 | `010074F013262000` | 2.2.1 | Yes | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | Xenoblade Chronicles X: Definitive Edition | `0100453019AA8000` | 1.0.2 | Yes |  |
 | Xenoblade Chronicles: Definitive Edition | `0100FF500E34A000` | 1.1.2 | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
