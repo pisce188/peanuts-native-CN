@@ -64,7 +64,7 @@ public final class KitRows {
             KitShelf.Item k = kit == null ? null : KitShelf.kitOf(c, dev.peanuts.build.PnkFeedClient.entryFor(c, titleId), titleId, name, t);
             if (k != null && k.state == KitShelf.State.NONE && Upstream.profiles().containsKey(titleId)) k.state = KitShelf.State.DONE;
             post(k, KitShelf.companionOf(c, null, titleId, name, t));   // what is installed at once; the catalog may take the network
-            Map<String, List<CompanionPort.Item>> all = KitShelf.catalog(false);
+            Map<String, List<CompanionPort.Item>> all = KitShelf.catalog(c, false);
             post(k, KitShelf.companionOf(c, all == null ? null : all.get(titleId), titleId, name, t));
         }, "kit-rows").start();
     }

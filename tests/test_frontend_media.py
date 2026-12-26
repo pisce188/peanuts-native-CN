@@ -58,7 +58,7 @@ class Wiring(unittest.TestCase):
         lib = read(JAVA / 'ui/Library.java')
         scan = lib[lib.index('private void scan()'):lib.index('private void staleCheck()')]
         self.assertLess(scan.index('LibraryScanner.icon(a, x)'), scan.index('GamePictures.sync(a, t, list);'))
-        self.assertLess(scan.index('GamePictures.sync(a, t, list);'), scan.index('CompanionPort.fetch()'))   # not behind the network
+        self.assertLess(scan.index('GamePictures.sync(a, t, list);'), scan.index('CompanionPort.fetch(a)'))   # not behind the network
 
     def test_a_stand_in_is_never_kept_beside_a_nup(self):
         self.assertIn('NupIcon.keep(t.base.file, GamePictures.gameIcon(c, t.titleId))', read(JAVA / 'ui/LibraryScanner.java'))

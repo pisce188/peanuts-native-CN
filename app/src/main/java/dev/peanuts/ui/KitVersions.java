@@ -81,7 +81,7 @@ final class KitVersions {
             KitShelf.Item now;
             List<Entry> l;
             if (was.companion) {
-                java.util.Map<String, List<CompanionPort.Item>> all = KitShelf.catalog(false);
+                java.util.Map<String, List<CompanionPort.Item>> all = KitShelf.catalog(c, false);
                 List<CompanionPort.Item> releases = all == null ? null : all.get(was.titleId);
                 now = KitShelf.companionOf(c, releases, was.titleId, was.name, t);
                 l = companions(c, now, releases);

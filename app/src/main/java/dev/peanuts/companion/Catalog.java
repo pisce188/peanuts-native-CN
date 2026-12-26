@@ -1,5 +1,7 @@
 package dev.peanuts.companion;
 
+import android.content.Context;
+
 import org.json.JSONArray;
 import org.json.JSONObject;
 
@@ -28,6 +30,8 @@ public final class Catalog {
     public static final String NAMES = "https://raw.githubusercontent.com/igawa6/eden-duo-companions/main/catalog.json";
     private static final Pattern ASSET = CompanionFile.ASSET;   // one rule for the catalog's asset names and a picked file's name
     private static final Pattern SHA256_DIGEST = Pattern.compile("sha256:([0-9A-Fa-f]{64})");
+    private static final String CN_TABLE = "companions_cn";   // res/raw/companions_cn.json: the Chinese companion table (dev.peanuts CND fork)
+    private static final Pattern VERSION = CompanionFile.VERSION;
 
     /** One release of one title's companion. sha256/sha256Url: see Installer.verify - at most one of them is set, both null means no digest was published anywhere */
     public static final class Item {
@@ -42,14 +46,16 @@ public final class Catalog {
     private Catalog() {}
 
     /** Every title with a companion, newest release only, newest first; network, call off the main thread. Kept for existing callers; see fetchVersions() for the history */
-    public static List<Item> fetch() throws IOException {
+    public static List<Item> fetch(Context ctx) throws IOException {
         List<Item> out = new ArrayList<>();
-        for (List<Item> versions : fetchVersions().values()) if (!versions.isEmpty()) out.add(versions.get(0));
+        for (List<Item> versions : fetchVersions(ctx).values()) if (!versions.isEmpty()) out.add(versions.get(0));
         return out;
     }
 
-    /** Every release of every title with a companion, newest first per title (dev.peanuts.ui.CompanionVersions' version history); network, call off the main thread */
-    public static Map<String, List<Item>> fetchVersions() throws IOException {
+    /** Every release of every title with a companion, newest first per title (dev.peanuts.ui.CompanionVersions' version history); network, call off the main thread.
+     * A TitleID in the Chinese table (res/raw/companions_cn.json) takes its Chinese branch here and ignores the upstream releases for that title */
+    public static Map<String, List<Item>> fetchVersions(Context ctx) throws IOException {
+        Map<String, List<Item>> cn = cnPackages(ctx);
         Map<String, String> names = new HashMap<>();
         try {
             JSONArray a = new JSONArray(get(NAMES));
@@ -70,6 +76,7 @@ public final class Catalog {
                     Matcher m = ASSET.matcher(as.optString("name"));
                     if (!m.matches()) continue;
                     String title = m.group(1).toUpperCase(Locale.ROOT);
+                    if (cn.containsKey(title)) continue;   // the Chinese branch replaces the English releases for this title
                     String pkg = m.group(2) != null ? m.group(2) : "DualScreen-" + title;
                     String ver = m.group(3) != null ? m.group(3) : r.optString("tag_name").replaceAll(".*-(\\d[\\d.]*)$", "$1");
                     if (!ver.matches("[0-9A-Za-z.\\-]{1,32}") || ver.contains("..")) continue;   // the version names a folder (Installer.versionDir): nothing but a plain version string
@@ -84,9 +91,51 @@ public final class Catalog {
                 }
             }
         } catch (org.json.JSONException e) { throw new IOException("releases: " + e.getMessage()); }
+        catch (IOException e) {
+            if (cn.isEmpty()) throw e;   // the Chinese table is local: the titles it lists stay reachable offline
+            android.util.Log.w(Companion.TAG, "catalog releases: " + e);
+        }
+        for (Map.Entry<String, List<Item>> e : cn.entrySet()) out.computeIfAbsent(e.getKey(), k -> new ArrayList<>()).addAll(e.getValue());
         for (List<Item> versions : out.values()) {
             versions.sort((a, b) -> compareVersions(b.version, a.version));   // newest first, independent of release listing order
         }
+        return out;
+    }
+
+    /** The Chinese companion table (res/raw/companions_cn.json): every TitleID in a record's regions → that region's Chinese package, newest first. Empty when the table is missing or unreadable. */
+    public static Map<String, List<Item>> cnPackages(Context ctx) {
+        Map<String, List<Item>> out = new LinkedHashMap<>();
+        if (ctx == null) return out;
+        try {
+            int id = ctx.getResources().getIdentifier(CN_TABLE, "raw", ctx.getPackageName());
+            if (id == 0) return out;
+            String text;
+            try (InputStream in = ctx.getResources().openRawResource(id)) {
+                ByteArrayOutputStream b = new ByteArrayOutputStream();
+                byte[] buf = new byte[4096]; int n;
+                while ((n = in.read(buf)) > 0) b.write(buf, 0, n);
+                text = b.toString("UTF-8");
+            }
+            JSONArray a = new JSONObject(text).optJSONArray("packages");
+            if (a == null) return out;
+            for (int i = 0; i < a.length(); i++) {
+                JSONObject o = a.getJSONObject(i);
+                String pkg = o.optString("package", ""), ver = o.optString("version", ""), name = o.optString("name", "");
+                String date = o.optString("date", ""), notes = o.optString("notes", "");
+                JSONArray regions = o.optJSONArray("regions");
+                // the same rules the releases are held to: a plain package/version string, a sha256 to verify against, an https download link
+                if (regions == null || !pkg.matches("[A-Za-z0-9]+") || !VERSION.matcher(ver).matches() || ver.contains("..")) continue;
+                for (int j = 0; j < regions.length(); j++) {
+                    JSONObject r = regions.getJSONObject(j);
+                    String title = r.optString("titleId", "").toUpperCase(Locale.ROOT), url = r.optString("url", "");
+                    String sha = r.optString("sha256", "").toLowerCase(Locale.ROOT);
+                    if (!title.matches("[0-9A-F]{16}") || !sha.matches("[0-9a-f]{64}") || !url.startsWith("https://")) continue;
+                    out.computeIfAbsent(title, k -> new ArrayList<>()).add(new Item(title, pkg, ver, url, "companions-cn", r.optLong("size"),
+                            name.isEmpty() ? title : name, date, notes, sha, null));
+                }
+            }
+        } catch (Exception e) { android.util.Log.w(Companion.TAG, "companions_cn: " + e); }
+        for (List<Item> versions : out.values()) versions.sort((a, b) -> compareVersions(b.version, a.version));
         return out;
     }
 

@@ -36,7 +36,7 @@ final class CompanionCmd {
             try {
                 if (path != null) { file(c, path, id, confirm, res); finished.run(); return; }
                 List<CtlPort.Row> rows = CtlPort.rows(c);   // reads packs: off the main thread
-                if (act.equals("list")) list(rows, id, res);
+                if (act.equals("list")) list(c, rows, id, res);
                 else one(c, act, row(rows, id), res);
             } catch (Request.Bad e) {
                 res.fail(e.code, e.getMessage());
@@ -72,9 +72,9 @@ final class CompanionCmd {
         return null;
     }
 
-    private static void list(List<CtlPort.Row> rows, String only, Result res) throws IOException, Request.Bad {
+    private static void list(Context c, List<CtlPort.Row> rows, String only, Result res) throws IOException, Request.Bad {
         if (only != null) row(rows, only);
-        List<Catalog.Item> items = Catalog.fetch();
+        List<Catalog.Item> items = Catalog.fetch(c);
         List<Map<String, Object>> out = new ArrayList<>();
         for (CtlPort.Row x : rows) {
             if (x.titleId == null || only != null && !x.titleId.equalsIgnoreCase(only)) continue;
@@ -105,7 +105,7 @@ final class CompanionCmd {
             res.ok("Removed " + pkg + (have == null ? "" : " " + have) + ". The game and its saves stay.").put("package", pkg).put("removed", have);
             return;
         }
-        Catalog.Item it = find(Catalog.fetch(), x.titleId);
+        Catalog.Item it = find(Catalog.fetch(c), x.titleId);
         if (it == null) throw new Request.Bad("no_companion", "The catalog has no companion for " + x.name + ".");
         if (act.equals("update") && pkg == null) throw new Request.Bad("not_installed", x.name + " has no companion installed: use do=install.");
         if (it.version.equals(have)) {

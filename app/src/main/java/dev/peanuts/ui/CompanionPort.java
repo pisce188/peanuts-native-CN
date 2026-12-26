@@ -39,13 +39,13 @@ final class CompanionPort {
     }
 
     /** Catalog.fetch(): every title with a companion, newest first per title (network: off the main thread); empty with an error logged */
-    static List<Item> fetch() {
+    static List<Item> fetch(Context c) {
         List<Item> out = new ArrayList<>();
         try {
             Class<?> k = Class.forName(CATALOG);
-            Method m = k.getDeclaredMethod("fetch"); m.setAccessible(true);
+            Method m = k.getDeclaredMethod("fetch", Context.class); m.setAccessible(true);
             Class<?> ik = Class.forName(CATALOG + "$Item");
-            for (Object it : (List<?>) m.invoke(null)) out.add(item(ik, it));
+            for (Object it : (List<?>) m.invoke(null, c)) out.add(item(ik, it));
         } catch (Throwable t) { Log.w("peanuts", "catalog: " + cause(t)); }
         return out;
     }
@@ -53,13 +53,13 @@ final class CompanionPort {
     /** Catalog.fetchVersions(): every release of every title with a companion, newest first per title (network: off the main thread); empty with an error
      * logged. errorOut[0] gets the failure's message (offline, GitHub down, a parse error, …) so a caller like CompanionVersions can show "Catalog
      * unavailable: …" instead of the misleading "No companion in the catalog" an empty-but-unexplained map gives. errorOut[0] stays null on success. */
-    static Map<String, List<Item>> fetchVersions(String[] errorOut) {
+    static Map<String, List<Item>> fetchVersions(Context c, String[] errorOut) {
         Map<String, List<Item>> out = new HashMap<>();
         try {
             Class<?> k = Class.forName(CATALOG);
-            Method m = k.getDeclaredMethod("fetchVersions"); m.setAccessible(true);
+            Method m = k.getDeclaredMethod("fetchVersions", Context.class); m.setAccessible(true);
             Class<?> ik = Class.forName(CATALOG + "$Item");
-            Map<?, ?> raw = (Map<?, ?>) m.invoke(null);
+            Map<?, ?> raw = (Map<?, ?>) m.invoke(null, c);
             for (Map.Entry<?, ?> e : raw.entrySet()) {
                 List<Item> versions = new ArrayList<>();
                 for (Object it : (List<?>) e.getValue()) versions.add(item(ik, it));

@@ -288,7 +288,7 @@ public final class KitsPage extends Activity {
         new Thread(() -> {
             boolean ok;
             String why = null;
-            if (companions) ok = KitShelf.catalog(true) != null;
+            if (companions) ok = KitShelf.catalog(c, true) != null;
             else {
                 PnkFeedClient.FeedSnapshot s = PnkFeedClient.syncFeedManual(c, null);
                 ok = s.signatureVerified && s.error == null;
@@ -405,7 +405,7 @@ public final class KitsPage extends Activity {
             List<KitShelf.Item> l;
             boolean net = true;
             if (companions) {
-                java.util.Map<String, List<CompanionPort.Item>> all = KitShelf.catalog(false);
+                java.util.Map<String, List<CompanionPort.Item>> all = KitShelf.catalog(c, false);
                 net = all != null;
                 l = KitShelf.companions(c, all);
             } else l = KitShelf.kits(c);

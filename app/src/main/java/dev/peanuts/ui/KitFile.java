@@ -385,7 +385,7 @@ final class KitFile {
             if (another(id, name)) return;
             step(2);
             String sha = PnkStore.sha256File(f);
-            java.util.Map<String, List<CompanionPort.Item>> all = KitShelf.catalog(false);
+            java.util.Map<String, List<CompanionPort.Item>> all = KitShelf.catalog(app, false);
             List<CompanionPort.Item> releases = all == null ? null : all.get(id);
             CompanionPort.Item same = null;
             if (releases != null) for (CompanionPort.Item r : releases) if (sha.equalsIgnoreCase(r.sha256)) same = r;

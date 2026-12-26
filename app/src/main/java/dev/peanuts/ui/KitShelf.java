@@ -161,10 +161,10 @@ final class KitShelf {
     static long catalogAt() { return catalogAt; }
 
     /** The catalog's releases by title ID: the ones fetched before, or fetched now; null when it cannot be reached and none were */
-    static synchronized Map<String, List<CompanionPort.Item>> catalog(boolean again) {
+    static synchronized Map<String, List<CompanionPort.Item>> catalog(Context c, boolean again) {
         if (catalog != null && !again) return catalog;
         String[] err = new String[1];
-        Map<String, List<CompanionPort.Item>> now = CompanionPort.fetchVersions(err);
+        Map<String, List<CompanionPort.Item>> now = CompanionPort.fetchVersions(c, err);
         if (err[0] == null) { catalog = now; catalogAt = System.currentTimeMillis(); }
         return err[0] == null || !again ? catalog : null;
     }
@@ -173,7 +173,7 @@ final class KitShelf {
     static State companion(String have, boolean unverified, String newest, boolean built, boolean mine, java.util.function.BooleanSupplier runs) {
         if (have != null) {
             if (unverified) return newest != null ? State.SIGNED : State.FILE;
-            if (newest != null && dev.peanuts.companion.Catalog.compareVersions(newest, have) > 0) return runs.getAsBoolean() ? State.RUNNING : State.UPDATE;
+            if (newest != null && !newest.equals(have) && dev.peanuts.companion.Catalog.compareVersions(newest, have) >= 0) return runs.getAsBoolean() ? State.RUNNING : State.UPDATE;
             return State.DONE;
         }
         return newest == null ? State.NONE : built ? State.GET : mine ? State.UNBUILT : State.ADD;

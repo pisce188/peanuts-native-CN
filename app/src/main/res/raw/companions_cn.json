@@ -1,0 +1,184 @@
+{
+  "updated": "2026-12-27",
+  "source": "https://github.com/pisce188/peanuts-native-companion-releases-CN",
+  "note": "Chinese dual-screen companion table. One record per game: package/version plus a regions list, one entry per regional TitleID with that region's own .dsmod.zip (same content, manifest title_id repacked by scripts/companion_repack.py). A TitleID listed here uses the Chinese branch (its version is compared against this record only); a TitleID not listed uses the English upstream catalog. url must be a direct .dsmod.zip link with sha256.",
+  "packages": [
+    {
+      "name": "集合啦！动物森友会",
+      "package": "AnimalCrossingNH",
+      "version": "1.0.2",
+      "date": "2026-12-26",
+      "notes": "from gabrie/Peanuts-Native-Companion-Animal-Crossing-CN (upstream 1.0.1 package repacked with the repo's manifest/package.json)",
+      "regions": [
+        {
+          "titleId": "01006F8002326000",
+          "size": 1557294,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/01006F8002326000-AnimalCrossingNH-1.0.2.dsmod.zip",
+          "sha256": "e2564d7e42b74d7816c159d3bdd76ab3d97b38f8348233dbe1c649058b2fd3f8"
+        }
+      ]
+    },
+    {
+      "name": "塞尔达传说 旷野之息",
+      "package": "BreathOfTheWild",
+      "version": "1.1.1-official-lite-cn2",
+      "date": "2026-12-26",
+      "notes": "game versions 1.9.0 / 1.6.0; from gabrie/Peanuts-Native-Companion-Breath-of-the-Wild-CN",
+      "regions": [
+        {
+          "titleId": "01007EF00011E000",
+          "size": 4785623,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/01007EF00011E000-BreathOfTheWild-1.1.1-official-lite-cn2.dsmod.zip",
+          "sha256": "95567a1a16c6a58313d379c674cbee49b91659bd879f392b95a3936ddeeda42e"
+        }
+      ]
+    },
+    {
+      "name": "塞尔达传说 智慧再现",
+      "package": "EchoesOfWisdom",
+      "version": "1.0.3-official-lite",
+      "date": "2026-12-26",
+      "notes": "game version 1.1.0; from gabrie/Peanuts-Native-Companion-Echoes-of-Wisdom-CN",
+      "regions": [
+        {
+          "titleId": "01008CF01BAAC000",
+          "size": 1598339,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/01008CF01BAAC000-EchoesOfWisdom-1.0.3-official-lite.dsmod.zip",
+          "sha256": "49fea69dc351a4a5fead705aa227ea032585f95b162329928de9b5cde7693a04"
+        }
+      ]
+    },
+    {
+      "name": "勇者斗恶龙XI S",
+      "package": "DragonQuestXIS",
+      "version": "1.0.2",
+      "date": "2026-12-26",
+      "notes": "partial localization only; game version 1.0.3; from gabrie/Peanuts-Native-Companion-DQ11S-CN",
+      "regions": [
+        {
+          "titleId": "01006C300E9F0000",
+          "size": 479693,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/01006C300E9F0000-DragonQuestXIS-1.0.2.dsmod.zip",
+          "sha256": "d132234fdbb9e6f2ffbfed7ea0b9b3158a2aca704243ddae754c8cda54d566bd"
+        }
+      ]
+    },
+    {
+      "name": "勇者斗恶龙 创世小玩家2（港版）",
+      "package": "DragonQuestBuilders2",
+      "version": "1.0.3",
+      "date": "2026-12-26",
+      "notes": "game version 1.7.3 (HK); from gabrie/Peanuts-Native-Companion-DQB2-CN",
+      "regions": [
+        {
+          "titleId": "01001C500E72E000",
+          "size": 8406702,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/01001C500E72E000-DragonQuestBuilders2-1.0.3.dsmod.zip",
+          "sha256": "1f1dfcae95c18c99aa83fb436e5b0154a5cb3a12f2e0b089f30da880b014c44f"
+        }
+      ]
+    },
+    {
+      "name": "最终幻想 共鸣 / FINAL FANTASY RESONANCE（亚版）",
+      "package": "FinalFantasyResonance",
+      "version": "1.0.20",
+      "date": "2026-12-26",
+      "notes": "game version 1.0.1 (Asia / HK Chinese); built from gabrie/Peanuts-Native-Companion-FF-Resonance-CN, guest load-plan still from the upstream international package; not yet verified on device. The 0100B8A026F14000 asset was renamed to FinalFantasyResonance before this table; 0100606026F12000 is the same package repacked (title_id and module paths only) and keeps the Asia build_ids, so the host refuses a build the module does not list - verify it on that region's game build",
+      "regions": [
+        {
+          "titleId": "0100B8A026F14000",
+          "size": 670501,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/0100B8A026F14000-FinalFantasyResonance-1.0.20.dsmod.zip",
+          "sha256": "208b4ccbe9e1d2ca19de078c2ce052a9da442f58b3fd15d5e061f56c44768127"
+        },
+        {
+          "titleId": "0100606026F12000",
+          "size": 670710,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/0100606026F12000-FinalFantasyResonance-1.0.20.dsmod.zip",
+          "sha256": "974d3ffdc3914c68727bf41377bb8b8d1d8bbac4804cce43802d71ee0ff8e152"
+        }
+      ]
+    },
+    {
+      "name": "星之卡比 探索发现",
+      "package": "KirbyAndTheForgottenLand",
+      "version": "1.0.4",
+      "date": "2026-12-26",
+      "notes": "game version 1.1.0; from gabrie/Peanuts-Native-Companion-Kirby-FL-CN; package min_runtime=22",
+      "regions": [
+        {
+          "titleId": "01004D300C5AE000",
+          "size": 676151,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/01004D300C5AE000-KirbyAndTheForgottenLand-1.0.4.dsmod.zip",
+          "sha256": "1374988f5caac9575dbf487854d40dc003332eab901e1057195cd97827232e31"
+        }
+      ]
+    },
+    {
+      "name": "超级马力欧兄弟 惊奇",
+      "package": "SuperMarioWonderDS",
+      "version": "1.2.1-cn-liteplus",
+      "date": "2026-12-26",
+      "notes": "game version 1.2.1; from gabrie/Peanuts-Native-Companion-Mario-Wonder-CN",
+      "regions": [
+        {
+          "titleId": "010015100B514000",
+          "size": 458071,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/010015100B514000-SuperMarioWonderDS-1.2.1-cn-liteplus.dsmod.zip",
+          "sha256": "f9d5138cc4df3078420136a7fbf9ba2f3e635c3096febacbcf077e35db2f2a9a"
+        }
+      ]
+    },
+    {
+      "name": "女神异闻录5 皇家版（亚洲版）",
+      "package": "Persona5RoyalDS",
+      "version": "1.1.1-official-lite-asia3-cn6",
+      "date": "2026-12-26",
+      "notes": "game version 1.0.2 (Asia); from gabrie/Peanuts-Native-Companion-P5R-CN; 01005CA01580E000 is the same package repacked (manifest/package.json/load-plan title_id and module paths only), so it keeps the Asia build_ids in dualscreen/manifest.json - the host refuses a module whose build_ids do not list the running build (mod_module.cpp), so verify it on that region's game build",
+      "regions": [
+        {
+          "titleId": "01004B10157F2000",
+          "size": 2122591,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/01004B10157F2000-Persona5RoyalDS-1.1.1-official-lite-asia3-cn6.dsmod.zip",
+          "sha256": "6e9a29e26e4d81c3858f59ea4c149291d9e7ace9d3ece0bc498594df397b2585"
+        },
+        {
+          "titleId": "01005CA01580E000",
+          "size": 2214712,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/01005CA01580E000-Persona5RoyalDS-1.1.1-official-lite-asia3-cn6.dsmod.zip",
+          "sha256": "81e557487edf8228756f5d56b35d6a262fd35d21937aad72b6377b49e9a7422c"
+        }
+      ]
+    },
+    {
+      "name": "宝可梦传说 阿尔宙斯",
+      "package": "PokemonLegendsArceus",
+      "version": "1.0.4",
+      "date": "2026-12-26",
+      "notes": "game version 1.1.1; from gabrie/Peanuts-Native-Companion-Pokemon-Arceus-CN",
+      "regions": [
+        {
+          "titleId": "01001F5010DFA000",
+          "size": 845837,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/01001F5010DFA000-PokemonLegendsArceus-1.0.4.dsmod.zip",
+          "sha256": "8998ac07fa7d33ea830ce51c8afb39f4b6607e391016d30d9eff37e4b6c34ff0"
+        }
+      ]
+    },
+    {
+      "name": "塞尔达传说 王国之泪",
+      "package": "TearsOfTheKingdom",
+      "version": "1.0.1-official-lite-cn3",
+      "date": "2026-12-26",
+      "notes": "game version 1.4.3; from gabrie/Peanuts-Native-Companion-Tears-of-the-Kingdom-Wild-CN",
+      "regions": [
+        {
+          "titleId": "0100F2C0115B6000",
+          "size": 31469907,
+          "url": "https://github.com/pisce188/peanuts-native-companion-releases-CN/releases/download/v1.0.0/0100F2C0115B6000-TearsOfTheKingdom-1.0.1-official-lite-cn3.dsmod.zip",
+          "sha256": "fdbe14baacefc1c5e63448f0e53ccff8c9e55ed589f42c0f0e697937987140c0"
+        }
+      ]
+    }
+  ]
+}
