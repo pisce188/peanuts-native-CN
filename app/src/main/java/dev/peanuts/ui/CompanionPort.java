@@ -66,9 +66,9 @@ final class CompanionPort {
                 out.put(e.getKey().toString().toUpperCase(Locale.ROOT), versions);
             }
         } catch (Throwable t) {
-            Throwable c = cause(t);
-            Log.w("peanuts", "catalog versions: " + c);
-            if (errorOut != null && errorOut.length > 0) errorOut[0] = c.getMessage() == null ? c.toString() : c.getMessage();
+            Throwable failure = cause(t);
+            Log.w("peanuts", "catalog versions: " + failure);
+            if (errorOut != null && errorOut.length > 0) errorOut[0] = failure.getMessage() == null ? failure.toString() : failure.getMessage();
         }
         return out;
     }
