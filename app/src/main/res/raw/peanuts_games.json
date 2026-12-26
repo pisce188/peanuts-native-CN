@@ -692,7 +692,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100CD801CE5E000/game.tsv",
-      "note": "games/0100CD801CE5E000/README.md"
+      "note": "games/0100CD801CE5E000/README.md",
+      "name_zh": "小丑牌"
     },
     {
       "title_id": "010086A022444000",
@@ -762,7 +763,8 @@
       ],
       "aka": [],
       "profile": "games/0100E870163CA000/game.tsv",
-      "note": "games/0100E870163CA000/README.md"
+      "note": "games/0100E870163CA000/README.md",
+      "name_zh": "蝙蝠侠：阿卡姆疯人院"
     },
     {
       "title_id": "01003F00163CE000",
@@ -782,7 +784,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/01003F00163CE000/game.tsv",
-      "note": "games/01003F00163CE000/README.md"
+      "note": "games/01003F00163CE000/README.md",
+      "name_zh": "蝙蝠侠：阿卡姆之城"
     },
     {
       "title_id": "0100ACD0163D0000",
@@ -804,7 +807,8 @@
       ],
       "aka": [],
       "profile": "games/0100ACD0163D0000/game.tsv",
-      "note": "games/0100ACD0163D0000/README.md"
+      "note": "games/0100ACD0163D0000/README.md",
+      "name_zh": "蝙蝠侠：阿卡姆骑士"
     },
     {
       "title_id": "0100C5000F294000",
@@ -973,7 +977,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/010040801A4C8000/game.tsv",
-      "note": "games/010040801A4C8000/README.md"
+      "note": "games/010040801A4C8000/README.md",
+      "name_zh": "神之亵渎2"
     },
     {
       "title_id": "01008C2019598000",
@@ -1016,7 +1021,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/01009970122E4000/game.tsv",
-      "note": "games/01009970122E4000/README.md"
+      "note": "games/01009970122E4000/README.md",
+      "name_zh": "无主之地3 终极版"
     },
     {
       "title_id": "0100F5D01DA3A000",
@@ -1036,7 +1042,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100F5D01DA3A000/game.tsv",
-      "note": "games/0100F5D01DA3A000/README.md"
+      "note": "games/0100F5D01DA3A000/README.md",
+      "name_zh": "大脑记忆训练学院"
     },
     {
       "title_id": "010060A00B53C000",
@@ -1081,7 +1088,8 @@
       ],
       "aka": [],
       "profile": "games/01002EF01A316000/game.tsv",
-      "note": "games/01002EF01A316000/README.md"
+      "note": "games/01002EF01A316000/README.md",
+      "name_zh": "土豆兄弟"
     },
     {
       "title_id": "0100DBF01000A000",
@@ -1126,7 +1134,8 @@
       ],
       "aka": [],
       "profile": "games/01009BF0072D4000/game.tsv",
-      "note": "games/01009BF0072D4000/README.md"
+      "note": "games/01009BF0072D4000/README.md",
+      "name_zh": "奇诺比奥队长 寻宝之旅"
     },
     {
       "title_id": "01009720213B0000",
@@ -1188,7 +1197,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100BA4026E94000/game.tsv",
-      "note": "games/0100BA4026E94000/README.md"
+      "note": "games/0100BA4026E94000/README.md",
+      "name_zh": "恶魔城：贝尔蒙特的诅咒"
     },
     {
       "title_id": "0100BF00112C0000",
@@ -1255,7 +1265,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100C510166F0000/game.tsv",
-      "note": "games/0100C510166F0000/README.md"
+      "note": "games/0100C510166F0000/README.md",
+      "name_zh": "锁链回声"
     },
     {
       "title_id": "0100CF401A98E000",
@@ -1275,7 +1286,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100CF401A98E000/game.tsv",
-      "note": "games/0100CF401A98E000/README.md"
+      "note": "games/0100CF401A98E000/README.md",
+      "name_zh": "魂斗罗：加卢加行动"
     },
     {
       "title_id": "010073401175E000",
@@ -1297,7 +1309,8 @@
       ],
       "aka": [],
       "profile": "games/010073401175E000/game.tsv",
-      "note": "games/010073401175E000/README.md"
+      "note": "games/010073401175E000/README.md",
+      "name_zh": "古惑狼4：时机已到"
     },
     {
       "title_id": "0100D1B006744000",
@@ -1428,7 +1441,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/01004AB00A260000/game.tsv",
-      "note": "games/01004AB00A260000/README.md"
+      "note": "games/01004AB00A260000/README.md",
+      "name_zh": "黑暗之魂 重制版"
     },
     {
       "title_id": "010097F018538000",
@@ -1541,7 +1555,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/01007B600D5BC000/game.tsv",
-      "note": "games/01007B600D5BC000/README.md"
+      "note": "games/01007B600D5BC000/README.md",
+      "name_zh": "鬼泣3 特别版"
     },
     {
       "title_id": "01001B300B9BE000",
@@ -1626,7 +1641,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/01006C5015E84000/game.tsv",
-      "note": "games/01006C5015E84000/README.md"
+      "note": "games/01006C5015E84000/README.md",
+      "name_zh": "极乐迪斯科 最终剪辑版"
     },
     {
       "title_id": "01008BA02525A000",
@@ -1714,7 +1730,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100B1A00D8CE000/game.tsv",
-      "note": "games/0100B1A00D8CE000/README.md"
+      "note": "games/0100B1A00D8CE000/README.md",
+      "name_zh": "毁灭战士 永恒"
     },
     {
       "title_id": "010073700E412000",
@@ -1815,7 +1832,8 @@
       ],
       "aka": [],
       "profile": "games/0100A250097F0000/game.tsv",
-      "note": "games/0100A250097F0000/README.md"
+      "note": "games/0100A250097F0000/README.md",
+      "name_zh": "龙珠 斗士Z"
     },
     {
       "title_id": "010051C0134F8000",
@@ -2005,7 +2023,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/01008C8012920000/game.tsv",
-      "note": "games/01008C8012920000/README.md"
+      "note": "games/01008C8012920000/README.md",
+      "name_zh": "消逝的光芒 白金版"
     },
     {
       "title_id": "0100C49025D3E000",
@@ -2085,7 +2104,8 @@
       ],
       "aka": [],
       "profile": "games/01001BB01E8E2000/game.tsv",
-      "note": "games/01001BB01E8E2000/README.md"
+      "note": "games/01001BB01E8E2000/README.md",
+      "name_zh": "FANTASIAN 新次元"
     },
     {
       "title_id": "0100755017EE0000",
@@ -2135,7 +2155,8 @@
       ],
       "aka": [],
       "profile": "games/01000EA014150000/game.tsv",
-      "note": "games/01000EA014150000/README.md"
+      "note": "games/01000EA014150000/README.md",
+      "name_zh": "最终幻想 像素复刻版"
     },
     {
       "title_id": "0100CE4010AAC000",
@@ -2176,7 +2197,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100606026F12000/game.tsv",
-      "note": "games/0100606026F12000/README.md"
+      "note": "games/0100606026F12000/README.md",
+      "name_zh": "最终幻想 共鸣"
     },
     {
       "title_id": "0100B8A026F14000",
@@ -2198,7 +2220,8 @@
       ],
       "aka": [],
       "profile": "games/0100B8A026F14000/game.tsv",
-      "note": "games/0100B8A026F14000/README.md"
+      "note": "games/0100B8A026F14000/README.md",
+      "name_zh": "最终幻想 共鸣（亚洲版）"
     },
     {
       "title_id": "010038B015560000",
@@ -2228,7 +2251,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/010038B015560000/game.tsv",
-      "note": "games/010038B015560000/README.md"
+      "note": "games/010038B015560000/README.md",
+      "name_zh": "最终幻想战略版 伊瓦利斯编年史"
     },
     {
       "title_id": "0100BC300CB48000",
@@ -2271,7 +2295,8 @@
       ],
       "aka": [],
       "profile": "games/0100EB100AB42000/game.tsv",
-      "note": "games/0100EB100AB42000/README.md"
+      "note": "games/0100EB100AB42000/README.md",
+      "name_zh": "最终幻想XII 黄道纪元"
     },
     {
       "title_id": "0100A6301214E000",
@@ -2291,7 +2316,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100A6301214E000/game.tsv",
-      "note": "games/0100A6301214E000/README.md"
+      "note": "games/0100A6301214E000/README.md",
+      "name_zh": "火焰纹章 Engage"
     },
     {
       "title_id": "010055D009F78000",
@@ -2334,7 +2360,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/010029B018432000/game.tsv",
-      "note": "games/010029B018432000/README.md"
+      "note": "games/010029B018432000/README.md",
+      "name_zh": "幽灵诡计"
     },
     {
       "title_id": "0100B0500FE4E000",
@@ -2354,7 +2381,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100B0500FE4E000/game.tsv",
-      "note": "games/0100B0500FE4E000/README.md"
+      "note": "games/0100B0500FE4E000/README.md",
+      "name_zh": "干得漂亮！"
     },
     {
       "title_id": "0100189018E56000",
@@ -2423,7 +2451,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100A00019DE0000/game.tsv",
-      "note": "games/0100A00019DE0000/README.md"
+      "note": "games/0100A00019DE0000/README.md",
+      "name_zh": "哈迪斯2"
     },
     {
       "title_id": "0100F7E00C70E000",
@@ -2656,7 +2685,8 @@
       ],
       "aka": [],
       "profile": "games/010027F017B12000/game.tsv",
-      "note": "games/010027F017B12000/README.md"
+      "note": "games/010027F017B12000/README.md",
+      "name_zh": "邪恶冥刻"
     },
     {
       "title_id": "0100D2D009028000",
@@ -2683,7 +2713,8 @@
       ],
       "aka": [],
       "profile": "games/0100D2D009028000/game.tsv",
-      "note": "games/0100D2D009028000/README.md"
+      "note": "games/0100D2D009028000/README.md",
+      "name_zh": "深入"
     },
     {
       "title_id": "0100B1F023E08000",
@@ -2726,7 +2757,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100ECB027316000/game.tsv",
-      "note": "games/0100ECB027316000/README.md"
+      "note": "games/0100ECB027316000/README.md",
+      "name_zh": "日本乡村生活冒险"
     },
     {
       "title_id": "0100C9302832C000",
@@ -2748,7 +2780,8 @@
       ],
       "aka": [],
       "profile": "games/0100C9302832C000/game.tsv",
-      "note": "games/0100C9302832C000/README.md"
+      "note": "games/0100C9302832C000/README.md",
+      "name_zh": "K-Pop Rising 追梦之路"
     },
     {
       "title_id": "0100D7000C2C6000",
@@ -3131,7 +3164,8 @@
       ],
       "aka": [],
       "profile": "games/0100BDE00862A000/game.tsv",
-      "note": "games/0100BDE00862A000/README.md"
+      "note": "games/0100BDE00862A000/README.md",
+      "name_zh": "马力欧网球Aces"
     },
     {
       "title_id": "0100B99019412000",
@@ -3201,7 +3235,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100B0C0086B0000/game.tsv",
-      "note": "games/0100B0C0086B0000/README.md"
+      "note": "games/0100B0C0086B0000/README.md",
+      "name_zh": "洛克人11"
     },
     {
       "title_id": "0100C99024EDE000",
@@ -3246,7 +3281,8 @@
       ],
       "aka": [],
       "profile": "games/010012301932A000/game.tsv",
-      "note": "games/010012301932A000/README.md"
+      "note": "games/010012301932A000/README.md",
+      "name_zh": "褪黑素"
     },
     {
       "title_id": "010093801237C000",
@@ -3312,7 +3348,8 @@
       ],
       "aka": [],
       "profile": "games/0100CAC01C2E4000/game.tsv",
-      "note": "games/0100CAC01C2E4000/README.md"
+      "note": "games/0100CAC01C2E4000/README.md",
+      "name_zh": "恐龙战队 丽塔的时间倒流"
     },
     {
       "title_id": "0100DCD01F306000",
@@ -3449,7 +3486,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/010051701FB46000/game.tsv",
-      "note": "games/010051701FB46000/README.md"
+      "note": "games/010051701FB46000/README.md",
+      "name_zh": "怪物火车2"
     },
     {
       "title_id": "01006C7021024000",
@@ -3604,7 +3642,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/010043B013C5C000/game.tsv",
-      "note": "games/010043B013C5C000/README.md"
+      "note": "games/010043B013C5C000/README.md",
+      "name_zh": "新·美妙世界"
     },
     {
       "title_id": "0100F4300BF2C000",
@@ -3673,7 +3712,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100B8E016F76000/game.tsv",
-      "note": "games/0100B8E016F76000/README.md"
+      "note": "games/0100B8E016F76000/README.md",
+      "name_zh": "尼尔 自动人形 尤尔哈终结版（亚洲版）"
     },
     {
       "title_id": "01007C600EB42000",
@@ -3716,7 +3756,8 @@
       ],
       "aka": [],
       "profile": "games/010057D006492000/game.tsv",
-      "note": "games/010057D006492000/README.md"
+      "note": "games/010057D006492000/README.md",
+      "name_zh": "歧路旅人"
     },
     {
       "title_id": "01005270232F2000",
@@ -3873,7 +3914,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/01008DD013200000/game.tsv",
-      "note": "games/01008DD013200000/README.md"
+      "note": "games/01008DD013200000/README.md",
+      "name_zh": "奥日与萤火意志"
     },
     {
       "title_id": "01003DC0144B6000",
@@ -3988,7 +4030,8 @@
       ],
       "aka": [],
       "profile": "games/0100B98019068000/game.tsv",
-      "note": "games/0100B98019068000/README.md"
+      "note": "games/0100B98019068000/README.md",
+      "name_zh": "胡椒研磨器"
     },
     {
       "title_id": "010062B01525C000",
@@ -4075,7 +4118,8 @@
       ],
       "aka": [],
       "profile": "games/0100BA0003EEA000/game.tsv",
-      "note": "games/0100BA0003EEA000/README.md"
+      "note": "games/0100BA0003EEA000/README.md",
+      "name_zh": "绘图方块S"
     },
     {
       "title_id": "010089701567A000",
@@ -4097,7 +4141,8 @@
       ],
       "aka": [],
       "profile": "games/010089701567A000/game.tsv",
-      "note": "games/010089701567A000/README.md"
+      "note": "games/010089701567A000/README.md",
+      "name_zh": "绘图方块S MD & Master System 版"
     },
     {
       "title_id": "0100C9600A88E000",
@@ -4119,7 +4164,8 @@
       ],
       "aka": [],
       "profile": "games/0100C9600A88E000/game.tsv",
-      "note": "games/0100C9600A88E000/README.md"
+      "note": "games/0100C9600A88E000/README.md",
+      "name_zh": "绘图方块S2"
     },
     {
       "title_id": "010079200D330000",
@@ -4141,7 +4187,8 @@
       ],
       "aka": [],
       "profile": "games/010079200D330000/game.tsv",
-      "note": "games/010079200D330000/README.md"
+      "note": "games/010079200D330000/README.md",
+      "name_zh": "绘图方块S3"
     },
     {
       "title_id": "0100C250115DC000",
@@ -4163,7 +4210,8 @@
       ],
       "aka": [],
       "profile": "games/0100C250115DC000/game.tsv",
-      "note": "games/0100C250115DC000/README.md"
+      "note": "games/0100C250115DC000/README.md",
+      "name_zh": "绘图方块S4"
     },
     {
       "title_id": "0100AC30133EC000",
@@ -4185,7 +4233,8 @@
       ],
       "aka": [],
       "profile": "games/0100AC30133EC000/game.tsv",
-      "note": "games/0100AC30133EC000/README.md"
+      "note": "games/0100AC30133EC000/README.md",
+      "name_zh": "绘图方块S5"
     },
     {
       "title_id": "010025901432A000",
@@ -4207,7 +4256,8 @@
       ],
       "aka": [],
       "profile": "games/010025901432A000/game.tsv",
-      "note": "games/010025901432A000/README.md"
+      "note": "games/010025901432A000/README.md",
+      "name_zh": "绘图方块S6"
     },
     {
       "title_id": "01009B2016104000",
@@ -4229,7 +4279,8 @@
       ],
       "aka": [],
       "profile": "games/01009B2016104000/game.tsv",
-      "note": "games/01009B2016104000/README.md"
+      "note": "games/01009B2016104000/README.md",
+      "name_zh": "绘图方块S7"
     },
     {
       "title_id": "01002CE017D26000",
@@ -4251,7 +4302,8 @@
       ],
       "aka": [],
       "profile": "games/01002CE017D26000/game.tsv",
-      "note": "games/01002CE017D26000/README.md"
+      "note": "games/01002CE017D26000/README.md",
+      "name_zh": "绘图方块S8"
     },
     {
       "title_id": "010021A0197BA000",
@@ -4273,7 +4325,8 @@
       ],
       "aka": [],
       "profile": "games/010021A0197BA000/game.tsv",
-      "note": "games/010021A0197BA000/README.md"
+      "note": "games/010021A0197BA000/README.md",
+      "name_zh": "绘图方块S9"
     },
     {
       "title_id": "0100B7C00933A000",
@@ -4386,7 +4439,8 @@
       ],
       "aka": [],
       "profile": "games/01003D200BAA2000/game.tsv",
-      "note": "games/01003D200BAA2000/README.md"
+      "note": "games/01003D200BAA2000/README.md",
+      "name_zh": "宝可梦 不可思议的迷宫 救助队DX"
     },
     {
       "title_id": "0100A3D008C5C000",
@@ -4571,7 +4625,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/01007BB017812000/game.tsv",
-      "note": "games/01007BB017812000/README.md"
+      "note": "games/01007BB017812000/README.md",
+      "name_zh": "传送门"
     },
     {
       "title_id": "0100ABD01785C000",
@@ -4591,7 +4646,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100ABD01785C000/game.tsv",
-      "note": "games/0100ABD01785C000/README.md"
+      "note": "games/0100ABD01785C000/README.md",
+      "name_zh": "传送门2"
     },
     {
       "title_id": "0100210019428000",
@@ -4674,7 +4730,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/01007820196A6000/game.tsv",
-      "note": "games/01007820196A6000/README.md"
+      "note": "games/01007820196A6000/README.md",
+      "name_zh": "荒野大镖客 救赎"
     },
     {
       "title_id": "010099A00BC1E000",
@@ -4694,7 +4751,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/010099A00BC1E000/game.tsv",
-      "note": "games/010099A00BC1E000/README.md"
+      "note": "games/010099A00BC1E000/README.md",
+      "name_zh": "生化危机4"
     },
     {
       "title_id": "01002A000CD48000",
@@ -4716,7 +4774,8 @@
       ],
       "aka": [],
       "profile": "games/01002A000CD48000/game.tsv",
-      "note": "games/01002A000CD48000/README.md"
+      "note": "games/01002A000CD48000/README.md",
+      "name_zh": "生化危机6"
     },
     {
       "title_id": "010032E00E6E2000",
@@ -4876,7 +4935,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100D5B026844000/game.tsv",
-      "note": "games/0100D5B026844000/README.md"
+      "note": "games/0100D5B026844000/README.md",
+      "name_zh": "银松镇"
     },
     {
       "title_id": "01005EA01C0FC000",
@@ -4917,7 +4977,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100BD400DC52000/game.tsv",
-      "note": "games/0100BD400DC52000/README.md"
+      "note": "games/0100BD400DC52000/README.md",
+      "name_zh": "灵魂旅人"
     },
     {
       "title_id": "0100A0902789A000",
@@ -5067,7 +5128,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/010089C01E9CA000/game.tsv",
-      "note": "games/010089C01E9CA000/README.md"
+      "note": "games/010089C01E9CA000/README.md",
+      "name_zh": "蒸汽世界 劫掠2"
     },
     {
       "title_id": "010016100A186000",
@@ -5115,7 +5177,8 @@
       ],
       "aka": [],
       "profile": "games/01008BC024FDE000/game.tsv",
-      "note": "games/01008BC024FDE000/README.md"
+      "note": "games/01008BC024FDE000/README.md",
+      "name_zh": "命运石之门 RE:BOOT"
     },
     {
       "title_id": "010008C00B2F2000",
@@ -5137,7 +5200,8 @@
       ],
       "aka": [],
       "profile": "games/010008C00B2F2000/game.tsv",
-      "note": "games/010008C00B2F2000/README.md"
+      "note": "games/010008C00B2F2000/README.md",
+      "name_zh": "史帝芬宇宙：拯救光明"
     },
     {
       "title_id": "0100599012F08000",
@@ -5251,7 +5315,8 @@
       ],
       "aka": [],
       "profile": "games/010075101EF84000/game.tsv",
-      "note": "games/010075101EF84000/README.md"
+      "note": "games/010075101EF84000/README.md",
+      "name_zh": "迷失"
     },
     {
       "title_id": "0100EC9010258000",
@@ -5334,7 +5399,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/01004BD017080000/game.tsv",
-      "note": "games/01004BD017080000/README.md"
+      "note": "games/01004BD017080000/README.md",
+      "name_zh": "幻想水浒传 I&II HD复刻版"
     },
     {
       "title_id": "010028600EBDA000",
@@ -5666,7 +5732,8 @@
       ],
       "aka": [],
       "profile": "games/0100DE501433A000/game.tsv",
-      "note": "games/0100DE501433A000/README.md"
+      "note": "games/0100DE501433A000/README.md",
+      "name_zh": "俄罗斯方块效应 连接"
     },
     {
       "title_id": "010021C000B6A000",
@@ -6028,7 +6095,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/010008301AA96000/game.tsv",
-      "note": "games/010008301AA96000/README.md"
+      "note": "games/010008301AA96000/README.md",
+      "name_zh": "决胜分：ATP 与 WTA 官方游戏"
     },
     {
       "title_id": "010051F0207B2000",
@@ -6072,7 +6140,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/010075001CDAA000/game.tsv",
-      "note": "games/010075001CDAA000/README.md"
+      "note": "games/010075001CDAA000/README.md",
+      "name_zh": "动手装修 终极版"
     },
     {
       "title_id": "01002C9022770000",
@@ -6274,7 +6343,8 @@
       ],
       "aka": [],
       "profile": "games/010082400BCC6000/game.tsv",
-      "note": "games/010082400BCC6000/README.md"
+      "note": "games/010082400BCC6000/README.md",
+      "name_zh": "无名大鹅"
     },
     {
       "title_id": "0100F9D023176000",
@@ -6296,7 +6366,8 @@
       ],
       "aka": [],
       "profile": "games/0100F9D023176000/game.tsv",
-      "note": "games/0100F9D023176000/README.md"
+      "note": "games/0100F9D023176000/README.md",
+      "name_zh": "取景器"
     },
     {
       "title_id": "0100254027E50000",
@@ -6316,7 +6387,8 @@
       "contributors": [],
       "aka": [],
       "profile": "games/0100254027E50000/game.tsv",
-      "note": "games/0100254027E50000/README.md"
+      "note": "games/0100254027E50000/README.md",
+      "name_zh": "阴凉处的村庄"
     },
     {
       "title_id": "0100563010E0C000",
