@@ -33,8 +33,9 @@
 
 1. **界面简体中文**：不改上游英文原文，英文始终是查找键；运行时由 `dev.peanuts.app.Tr` 从 APK 资源里的 `assets/l10n/zh_CN.tsv`（精确词条）与 `zh_CN.patterns.tsv`（整串正则规则）查表替换，跟随手机语言，未命中时回退英文。全部 `TextView` / `Button` / `EditText` / `CheckBox` / `Switch` / `RadioButton` 换成 `Tr*` 子类，`Sheet` 弹窗与各页面文案一并覆盖：主页与库、游戏页、构建日志、套件、存档、联机、作弊/模组、GPU 驱动页、开发者与高级页（`DM_*` 环境变量说明）等。
 2. **游戏中文名**：`release/zh-names.tsv`（281 条 Title ID → 中文名）由 `scripts/zh_names.py` 合并进 `release/games.json` / 游戏目录与 `app/src/main/res/raw/peanuts_games.json`，游戏在哪一处显示都按 **Title ID** 取名，所以韩版、日版转储也显示同一个中文名（如 `01008D7016438000` → 十三机兵防卫圈）。
-3. **构建与发布**：新增工作流 [`.github/workflows/android-cn.yml`](.github/workflows/android-cn.yml)（手动指定 `version` 构建 APK，可选 `publish` 发布到本仓库 Releases）。
-4. **本地化工具与测试**：`l10n/`（词典与回归样例）、`tools/l10n/`（校验、扫描、同步进 assets）、`tests/test_l10n.py`；用法见 [l10n/README.md](l10n/README.md)。
+3. **带上仓库里全部 282 个游戏 profile**：上游发布只列 **198** 个游戏——这些游戏由上游验证过并发布了签名的构建套件；本分支把仓库里全部 **282** 个 Switch 1 profile 都列进游戏清单（`app/gradle.properties` 的 `nxGames` 与 `release/release-titles.txt`，游戏目录与中文名一并列出）。**其余 84 个游戏上游尚未测试、也还没有签名的构建套件**，本分支先放行它们出现在列表里，等上游发布对应套件后即可打包游玩；在没有套件之前它们还构建不了（`tests/test_kits_tools.py` 对这一条已放行）。
+4. **构建与发布**：新增工作流 [`.github/workflows/android-cn.yml`](.github/workflows/android-cn.yml)（手动指定 `version` 构建 APK，可选 `publish` 发布到本仓库 Releases）。
+5. **本地化工具与测试**：`l10n/`（词典与回归样例）、`tools/l10n/`（校验、扫描、同步进 assets）、`tests/test_l10n.py`；用法见 [l10n/README.md](l10n/README.md)。
 
 上游发布新版本后，合并并运行：
 
