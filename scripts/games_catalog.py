@@ -5,6 +5,7 @@ this app version ships, from the sources the repository keeps:
 - release/release-titles.txt: which games ship (the release's title IDs);
 - games/<title ID>/game.tsv: the profile's name, its builds (build rows: the update's version number and display version), the builds
   Android plays (android_builds; all build rows without it) and the package's version;
+- release/zh-names.tsv: the games' Chinese names (scripts/zh_names.py), which the app shows as the game's name;
 - release/games.tsv: the catalog's order, the name players know, the Game update cell where a profile has no display version ("?"),
   whether a companion exists, the GitHub accounts of the game's contributors (the Brought by column), and the other names players find it
   by (the app's game search: dev.peanuts.ui.GameSearch).
@@ -58,6 +59,21 @@ def game_rows(root=ROOT):
     return rows
 
 
+def zh_names(root=ROOT):
+    """title ID → the game's Chinese name (release/zh-names.tsv, scripts/zh_names.py)"""
+    path = root / 'release/zh-names.tsv'
+    if not path.is_file():
+        return {}
+    out = {}
+    for ln in path.read_text(encoding='utf-8').splitlines():
+        if not ln.strip() or ln.startswith('#'):
+            continue
+        cells = [c.strip() for c in ln.split('\t')]
+        if len(cells) >= 2 and cells[0] and cells[1]:
+            out[cells[0]] = cells[1]
+    return out
+
+
 def profile(root, title_id):
     path = root / 'games' / title_id / 'game.tsv'
     if not path.is_file():
@@ -92,6 +108,7 @@ def display(shown, cell, count):
 def build(root=ROOT, warn=print):
     shipped = titles(root)
     rows = game_rows(root)
+    zh = zh_names(root)
     version = (root / 'VERSION').read_text(encoding='utf-8').strip()
     games = []
     order = [t for t in rows if t in shipped] + [t for t in shipped if t not in rows]
@@ -123,6 +140,8 @@ def build(root=ROOT, warn=print):
             'profile': f'games/{t}/game.tsv',
             'note': f'games/{t}/README.md' if note.is_file() else None,
         })
+        if zh.get(t):
+            games[-1]['name_zh'] = zh[t]   # the game's Chinese name (release/zh-names.tsv), shown as the game's name
     for t in rows:
         if t not in shipped:
             warn(f'catalog: {GAMES} lists {t} ({rows[t]["name"]}), which release-titles.txt does not ship; left out')

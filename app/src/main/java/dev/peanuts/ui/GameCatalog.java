@@ -22,7 +22,7 @@ final class GameCatalog {
 
     /** A game of the catalog */
     static final class Entry {
-        String titleId = "", name = "", since = "";
+        String titleId = "", name = "", zh = "", since = "";
         boolean companion, isNew;
         final List<String> versions = new ArrayList<>();   // the versions this app builds, as players read them, newest first ("" for a base game without one)
         final List<Long> numbers = new ArrayList<>();      // the same builds' version numbers (0: the base game alone)
@@ -73,6 +73,7 @@ final class GameCatalog {
                 Entry x = new Entry();
                 x.titleId = g.optString("title_id", "").toUpperCase(Locale.ROOT);
                 x.name = g.optString("name", x.titleId);
+                x.zh = g.isNull("name_zh") ? "" : g.optString("name_zh", "");   // the game's Chinese name (release/zh-names.tsv)
                 JSONArray b = g.optJSONArray("builds");
                 if (b != null) for (int k = 0; k < b.length(); k++) {
                     JSONObject o = b.getJSONObject(k);
@@ -90,7 +91,9 @@ final class GameCatalog {
                 strings(g.optJSONArray("aka"), x.aka);
                 long[] v = new long[x.numbers.size()];
                 for (int k = 0; k < v.length; k++) v[k] = x.numbers.get(k);
-                x.search = new GameSearch.Game(x.titleId, x.name, x.aka, v);
+                List<String> aka = new ArrayList<>(x.aka);
+                if (!x.zh.isEmpty()) aka.add(x.zh);   // a player searches with the Chinese name too
+                x.search = new GameSearch.Game(x.titleId, x.name, aka, v);
                 out.add(x);
             }
         } catch (Exception e) {
@@ -103,6 +106,16 @@ final class GameCatalog {
     private static void strings(JSONArray a, List<String> into) {
         if (a != null) for (int i = 0; i < a.length(); i++) if (!a.isNull(i)) into.add(a.optString(i));
     }
+
+    /** The games' Chinese names by title ID, as the catalog gives them (release/zh-names.tsv) */
+    static synchronized java.util.Map<String, String> zhNames(Context c) {
+        java.util.Map<String, String> out = new java.util.HashMap<>();
+        for (Entry e : all(c)) if (!e.zh.isEmpty()) out.put(e.titleId, e.zh);
+        return out;
+    }
+
+    /** The name the app shows for a game: its Chinese name when it has one, else the catalog's */
+    static String shown(Entry e) { return e.zh.isEmpty() ? e.name : e.zh; }
 
     /** A game of the catalog by its title ID, null when this app version does not include it */
     static Entry of(Context c, String titleId) {

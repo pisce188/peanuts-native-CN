@@ -1082,3 +1082,117 @@ On the second screen, a TV or beside the game	在副屏、电视上，或游戏�
 A mod kit downloaded on another device	在另一台设备上下载的模组套件
 The app needs All files access to read the games in these folders	应用需要“所有文件访问权限”才能读取这些文件夹里的游戏
 Once a day on Wi-Fi, from peanuts-kits on GitHub	每天一次，经 Wi-Fi 从 GitHub 上的 peanuts-kits 获取
+Back to the game	返回游戏
+Pause the game	暂停游戏
+Quick menu	快捷菜单
+Back up the save	备份存档
+Stop the game	停止游戏
+Open the game menu	打开游戏菜单
+Open the in-game panel	打开游戏内面板
+Did not load	未能加载
+stopped by the user	被用户停止
+no save folder	没有存档文件夹
+This game has no save yet.	此游戏还没有存档。
+The game kept saving while it was copied. Try again in a moment.	复制时游戏还在存档，请稍后再试。
+The backup did not finish. The save was only read, never changed.	备份未完成。存档只被读取，未被修改。
+Today	今天
+Yesterday	昨天
+From the game	来自游戏
+None	无
+Pictures from this device. They stay in the app and only change how the game is shown. Settings › Library › Add folder › Frontend pictures takes them from ES-DE or Cocoon.	图片来自本机。它们留在应用里，只改变游戏的显示方式。设置 › 游戏库 › 添加文件夹 › 前端图片 可从 ES-DE 或 Cocoon 取图。
+Add cheats or mods from this device	从此设备添加金手指或模组
+No companion for this game yet	此游戏还没有伴侣
+No companion for this game yet.	此游戏还没有伴侣。
+No build kit for this game yet	此游戏还没有构建套件
+No build kit for this game yet.	此游戏还没有构建套件。
+Phone's language	手机语言
+Chinese (Simplified)	中文（简体）
+not a console language, so English (US)	不是主机语言，因此用 English (US)
+Now	当前
+History	历史
+the companion installs after it	之后安装伴侣
+Converting the game's code	转换游戏代码
+Finding the shaders	查找着色器
+Making shaders for this phone	为本机制作着色器
+Finishing up	收尾
+Installing the companion	安装伴侣
+Importing the game	导入游戏
+Builds, now	构建，当前
+Builds, history	构建，历史
+Nothing builds now	现在没有构建任务
+About an hour left	约 1 小时后
+About a minute	约 1 分钟
+About an hour	约 1 小时
+Each game's own (most: Docked)	各游戏自己的设置（多数：底座）
+1x (the game's own)	1x（游戏原生）
+The size the game's picture is drawn at. Above 1x is sharper and heavier, below 1x is lighter. From the next start.	游戏画面绘制的尺寸。高于 1x 更清晰也更吃性能，低于 1x 更轻。下次启动生效。
+SGSR 1 (sharp, fast, one pass)	SGSR 1（锐利、快速、单趟）
+Nearest neighbor (fastest, blocky)	最近邻（最快，块状）
+Bilinear (fastest, softest)	双线性（最快，最柔和）
+FSR 1 (sharp, fast; too bright on Qualcomm's driver in some games)	FSR 1（锐利、快；某些游戏中高通驱动下偏亮）
+Native (sharpest, slowest)	原生（最清晰，最慢）
+Home, or hold − and + (half a second)	Home，或长按 − 与 +（半秒）
+Home button only	仅 Home 键
+Hold − and + only (half a second)	仅长按 − 与 +（半秒）
+. By touch: swipe in from the left edge, or the right edge for the quick menu, or Back	。触屏操作：从左边缘向内滑，或从右边缘向内滑打开快捷菜单，或按返回
+Two screens	双屏
+Game	游戏
+No TV	无电视
+Foldable	折叠屏
+Phone	手机
+Tablet	平板
+top	上
+bottom	下
+device	设备
+phone	手机
+tablet	平板
+handheld	掌机
+foldable	折叠屏
+Choose a screen to go to its settings.	选择一块屏幕进入它的设置。
+With a controller connected, the game shares the screen with its companion. Without one, the game has the whole screen and Companion in the in-game menu opens the companion over it.	连接手柄时，游戏与伴侣共用屏幕。没有手柄时，游戏占用整个屏幕，可从游戏内菜单的“伴侣”把伴侣打开到画面上。
+The game has the whole screen. Companion in the in-game menu opens its companion over it.	游戏占用整个屏幕。可从游戏内菜单的“伴侣”把伴侣打开到画面上。
+Add a user	添加用户
+Change picture	更换图片
+Rename	重命名
+Show saves	显示存档
+Who's playing?	谁在玩？
+Asks when there are two or more users	有两个及以上用户时询问
+No Miis yet, shared by every user	还没有 Mii，所有用户共用
+No saves yet	还没有存档
+No saves yet. Each game keeps a save for every user.	还没有存档。每个游戏会为每位用户保留一份存档。
+Has a save	有存档
+has a save	有存档
+A new save for	新建存档：
+keeps a save for each user.	为每位用户保留一份存档。
+Not set: hold Home (on the AYN Thor: Back) for the quick menu	未设置：游戏中长按 Home（AYN Thor 上是 Back）打开快捷菜单
+Off, nothing is downloaded	关闭，不下载任何内容
+What builds your games. New ones are not looked for	构建游戏所需的内容。不会检查更新
+On. A calm start and no notices over the game. Pick each part below.	开启。安静启动，游戏时不弹提示。可在下面逐项选择。
+The game's cover and a peanut instead of log lines, until the game shows.	用游戏封面和一颗花生代替日志，直到游戏画面出现。
+No notice while the game makes graphics in the background. On a first run, parts of the picture may be missing for a moment.	游戏在后台生成图形时不显示提示。首次运行时可能有短暂的画面缺失。
+No notice when the graphics driver left out parts of the picture.	图形驱动漏画部分画面时不显示提示。
+Every switch starts at Auto: nothing is written and the app decides. A change applies at the next start; a line in env.txt or Extra environment wins.	每个开关默认都是“自动”：不写入任何值，由应用决定。改动在下次启动生效；env.txt 或“额外环境变量”中的行优先。
+Reset all	全部重置
+Search a name, a symptom or DM_...	搜索名称、症状或 DM_...
+Search finds more switches.	搜索可以找到更多开关。
+Nothing matches	没有匹配项
+. Turn on Developer to search every switch.	。开启“开发者”可搜索全部开关。
+Nothing to set here	这里没有可设置的项
+. Experimental shows the rest.	。开启“实验性”可显示其余项。
+Frame generation floor	帧生成下限
+Texture cache limit	纹理缓存上限
+Memory pressure guard	内存压力保护
+Mesh prepass workaround	网格预通道变通方案
+Soft textures	柔和纹理
+Soft texture levels	柔和纹理层级
+generated frames look bad when the game runs slowly (raise it); 0 always generates	游戏运行缓慢时生成的帧看起来很差（可调高）；0 表示始终生成
+the game is killed for memory (lower it) or textures keep reloading (raise it)	游戏因内存被杀死（调低）或纹理反复重载（调高）
+textures reload and stutter although the phone has free memory (Off gives the older behaviour)	手机还有空闲内存但纹理反复重载并卡顿（关闭则为旧行为）
+the picture shows spikes or flicker on models (it is a workaround for Qualcomm's driver)	模型上出现尖刺或闪烁（这是高通驱动的变通方案）
+the game runs out of memory; large textures lose their finest level and look a little soft	游戏内存不足；大纹理丢失最细层级并略显模糊
+the game still runs out of memory with Soft textures on (more levels save more, and look softer)	开启柔和纹理后游戏仍内存不足（层级越多越省内存，也越模糊）
+On with Qualcomm's driver when its mesh shaders are on, else off	高通驱动且网格着色器开启时启用，否则关闭
+On: the texture cache shrinks when Android stalls on memory	开启：Android 内存吃紧时缩小纹理缓存
+Measured from free memory	根据可用内存测算
+The game's profile decides	由游戏配置决定
+1 level	1 层

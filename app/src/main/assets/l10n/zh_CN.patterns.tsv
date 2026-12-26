@@ -53,3 +53,31 @@ The base game, title ID (.+)	基础游戏、Title ID $1
 The base game and update (.+)	基础游戏与更新 $1
 Newest change, (.+)	最新变更：$1
  Try a short name or the title ID on your file\.	  试试简称，或你文件上的 Title ID。
+About (\d+) hour (\d+) minutes left	约 $1 小时 $2 分钟后
+About (\d+) hours (\d+) minutes left	约 $1 小时 $2 分钟后
+About (\d+) hours left	约 $1 小时后
+About (\d+) minutes left	约 $1 分钟后
+About (\d+) minutes	约 $1 分钟
+About (\d+) hours	约 $1 小时
+Playing for (\d+) h (\d+) min	已游玩 $1 小时 $2 分钟
+Playing for (\d+) h	已游玩 $1 小时
+Playing for (\d+) min	已游玩 $1 分钟
+last (.+)	最近 $1
+(\d+) min	$1 分钟
+(\d+) h	$1 小时
+(\d+) connected: (.+)	已连接 $1 个：$2
+Opens the quick menu in a game: (.+)	游戏中打开快捷菜单：$1
+Phone's language \u00b7 (.+)	手机语言 · $1
+(\d+) saves	$1 个存档
+(\d+) save	$1 个存档
+Auto: (.+)\. Settings: (.+)\.	自动：$1。设置：$2。
+Auto: (.+)\.	自动：$1。
+(.+) builds now\.	$1 正在构建。
+While you play, the game is on the (.+) screen and its companion on the TV\.	游玩时，游戏在 $1 屏，伴侣在电视上。
+While you play, the game is on the (.+) screen and its companion on the (.+) one\.	游玩时，游戏在 $1 屏，伴侣在 $2 屏。
+While you play, the game is on the TV and its companion on the (.+) screen\. The (.+) screen is off\.	游玩时，游戏在电视上，伴侣在 $1 屏，$2 屏关闭。
+While you play, the game is on the TV and its companion on this (\w+)\.	游玩时，游戏在电视上，伴侣在这台$1上。
+While you play, the game is on this (\w+) and its companion on the TV\.	游玩时，游戏在这台$1上，伴侣在电视上。
+Bottom screen, Games without a companion, Swap screens and Match main screen brightness are for a second screen built into the device\. This (\w+) has none\.	下屏、没有伴侣的游戏、交换屏幕、匹配主屏亮度只适用于设备内置的第二块屏幕。这台$1没有第二块屏幕。
+(.+), the companion installs after it	$1，之后安装伴侣
+(.+)\. By touch: swipe in from the left edge, or the right edge for the quick menu, or Back	$1。触屏操作：从左边缘向内滑，或从右边缘向内滑打开快捷菜单，或按返回

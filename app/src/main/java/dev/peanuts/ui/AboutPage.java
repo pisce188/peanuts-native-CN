@@ -379,10 +379,16 @@ final class AboutPage {
         LinearLayout col = new LinearLayout(a);
         col.setOrientation(LinearLayout.VERTICAL);
         col.setPadding(PUi.dp(a, 10), 0, 0, 0);
-        TextView name = PUi.text(a, g.name, 14, R.color.pn_text, 600);
+        TextView name = PUi.text(a, GameCatalog.shown(g), 14, R.color.pn_text, 600);
         name.setSingleLine(true);
         name.setEllipsize(TextUtils.TruncateAt.END);
         col.addView(name);
+        if (!g.zh.isEmpty()) {   // the English name under the Chinese one
+            TextView en = PUi.text(a, g.name, 11, R.color.pn_text_2, 400);
+            en.setSingleLine(true);
+            en.setEllipsize(TextUtils.TruncateAt.END);
+            col.addView(en);
+        }
         Flow line = new Flow(a, PUi.dp(a, 6));
         String versions = g.versionsLine();
         if (!versions.isEmpty()) {

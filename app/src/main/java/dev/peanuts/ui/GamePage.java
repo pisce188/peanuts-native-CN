@@ -73,6 +73,16 @@ public final class GamePage {
     /** The game's icon, version and publisher, once read (any may be null) */
     public interface Meta { void meta(Bitmap icon, String version, String publisher); }
 
+    /** The game's English name under the shown (Chinese) one; null when the app shows no different name */
+    private static TextView nameEn(Context a, String titleId, String shown) {
+        GameCatalog.Entry e = GameCatalog.of(a, titleId);
+        if (e == null || e.zh.isEmpty() || e.name.equals(shown)) return null;
+        TextView en = PUi.text(a, e.name, 13, R.color.pn_text_2, 400);
+        en.setMaxLines(2);
+        en.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        return en;
+    }
+
     private static String area;        // the area that shows, null: the tiles
     private static String areaFor;     // the title its area is kept for
     private static String pending;     // the area the page opens at (Settings › Users: Saves)
@@ -249,6 +259,8 @@ public final class GamePage {
         name.setEllipsize(android.text.TextUtils.TruncateAt.END);
         name.setAccessibilityHeading(true);
         col.addView(name);
+        TextView en = nameEn(a, f.titleId, f.name);
+        if (en != null) col.addView(en);
         LinearLayout facts = PUi.row(a);
         TextView version = chip(a), publisher = chip(a);
         facts.addView(version, PUi.wrap());
@@ -365,6 +377,8 @@ public final class GamePage {
         name.setEllipsize(android.text.TextUtils.TruncateAt.END);
         name.setAccessibilityHeading(true);
         PUi.add(side, name, 10);
+        TextView en = nameEn(a, f.titleId, f.name);
+        if (en != null) PUi.add(side, en, 2);
         LinearLayout facts = PUi.row(a);
         TextView version = chip(a), publisher = chip(a);
         facts.addView(version, PUi.wrap());

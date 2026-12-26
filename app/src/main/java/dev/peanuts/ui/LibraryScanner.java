@@ -91,6 +91,8 @@ final class LibraryScanner {
     static final class Title {
         final String titleId;
         String name = "";
+        /** The name the catalog and the profile give it (English), kept while {@link #name} shows the Chinese name */
+        String nameEn = "";
         Source base;
         final List<Source> updates = new ArrayList<>(), dlcs = new ArrayList<>();
         /** The original base dumps (NSP/XCI) of a game whose base is a .nup made from them: the game no longer needs them to play or rebuild, only to take a
@@ -159,6 +161,7 @@ final class LibraryScanner {
         }
         Map<String, String> profiles = Upstream.profiles();
         Map<String, String> catalogNames = CompanionPort.names(ctx);
+        Map<String, String> zhNames = GameCatalog.zhNames(ctx);
         for (Title t : titles.values()) {
             // the home folder and what to launch
             if (t.base != null && t.base.isDirect()) { t.home = t.base.file.getParentFile(); t.launch = t.base.file; }
@@ -176,6 +179,9 @@ final class LibraryScanner {
             if (t.name == null) t.name = profiles.get(t.titleId);
             if (t.name == null) for (Upstream.Entry e : list) if (e.titleId.equals(t.titleId) && !e.name.isEmpty()) { t.name = e.name; break; }
             if (t.name == null || t.name.isEmpty()) t.name = t.titleId;
+            t.nameEn = t.name;
+            String zh = zhNames.get(t.titleId);
+            if (zh != null && !zh.isEmpty()) t.name = zh;   // the Chinese name the app shows (release/zh-names.tsv)
             // the status
             if (!profiles.containsKey(t.titleId)) t.status = Status.NO_PROFILE;
             else {

@@ -208,8 +208,20 @@ public final class GameCatalogPage extends Activity {
         button.setFocusedByDefault(true);
     }
 
-    private TextView name(float sp) {
-        TextView t = PUi.text(this, game.name, sp, R.color.pn_text, 800);
+    private View name(float sp) {
+        if (game.zh.isEmpty()) return titleView(game.name, sp);
+        LinearLayout col = new LinearLayout(this);   // the Chinese name, the English one under it
+        col.setOrientation(LinearLayout.VERTICAL);
+        col.addView(titleView(game.zh, sp));
+        TextView en = PUi.text(this, game.name, 13, R.color.pn_text_2, 400);
+        en.setMaxLines(2);
+        en.setEllipsize(TextUtils.TruncateAt.END);
+        col.addView(en);
+        return col;
+    }
+
+    private TextView titleView(String text, float sp) {
+        TextView t = PUi.text(this, text, sp, R.color.pn_text, 800);
         t.setMaxLines(3);
         t.setEllipsize(TextUtils.TruncateAt.END);
         t.setAccessibilityHeading(true);

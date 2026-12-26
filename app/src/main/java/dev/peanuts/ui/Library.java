@@ -986,6 +986,8 @@ public final class Library {
         Row(Object game, Upstream.Entry entry, LibraryScanner.Title title) { this.game = game; this.entry = entry; this.title = title; }
         String id() { return title != null ? title.titleId : entry.titleId; }
         String name() { return title != null ? title.name : entry.name; }
+        /** The name the catalog gives in English: the search finds the game by it too, and the cover shows it under the Chinese name */
+        String nameEn() { return title != null ? title.nameEn : entry.name; }
         boolean directMissing() {
             if (title != null && title.base != null && title.base.isDirect())
                 return !dev.peanuts.build.NspDirect.missingFiles(title.base.file).isEmpty();
@@ -1449,7 +1451,8 @@ public final class Library {
         int all = rows.size(), ready = 0, toBuild = 0, noProfile = 0;
         List<Row> bl = new ArrayList<>(), rd = new ArrayList<>(), bd = new ArrayList<>(), np = new ArrayList<>();
         for (Row r : rows) {
-            boolean shown = find.isEmpty() || r.name().toLowerCase(Locale.ROOT).contains(find.toLowerCase(Locale.ROOT));
+            boolean shown = find.isEmpty() || r.name().toLowerCase(Locale.ROOT).contains(find.toLowerCase(Locale.ROOT))
+                    || r.nameEn().toLowerCase(Locale.ROOT).contains(find.toLowerCase(Locale.ROOT));
             if (isBuilding(r)) { if (shown) bl.add(r); continue; }   // the other filters never show it
             switch (r.status()) {
                 case READY: ready++; if (shown) rd.add(r); break;
@@ -2302,6 +2305,7 @@ public final class Library {
         FrameLayout frame;
         TextView tile;
         String name;
+        String nameEn = "";   // the English name, shown under the Chinese one
         CharSequence state;   // the state in words: the description, Compact, the large cover's line, the name bar
         int stateColor;
         boolean plays, building, ownBuild, stopped, queued, queueStopped, companion, askFound, kitFix, feedFresh;
@@ -2363,6 +2367,7 @@ public final class Library {
         k.queued = k.qi != null && k.qi.waiting();
         k.queueStopped = k.qi != null && k.qi.stopped();
         k.name = r.name();
+        k.nameEn = r.name() != null && r.name().equals(r.nameEn()) ? "" : r.nameEn();
         k.companion = companionInstalled(r);
         // P1 (version truth): a "Build needed" cover splits into "File gone" and "Wrong version" when the scan knows enough (r.title set); a listed-only row
         // (r.title == null) keeps today's plain "Build needed" since LibraryScanner never looked at it
@@ -2994,6 +2999,14 @@ public final class Library {
         n.setGravity(along);
         n.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);   // the strip says it
         facts.addView(n, PUi.wrap());
+        if (k.nameEn != null && !k.nameEn.isEmpty()) {   // the English name under the Chinese one
+            TextView en = PUi.text(a, k.nameEn, 13, R.color.pn_text_2, 400);
+            en.setMaxLines(1);
+            en.setEllipsize(TextUtils.TruncateAt.END);
+            en.setGravity(along);
+            en.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+            facts.addView(en, PUi.wrap());
+        }
 
         LinearLayout line = PUi.row(a);
         line.setGravity(Gravity.CENTER_VERTICAL | along);
