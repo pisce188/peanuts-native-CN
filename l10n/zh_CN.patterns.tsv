@@ -88,3 +88,36 @@ Step (\d+) of (\d+)	第 $1 步，共 $2 步
 (\d+) update and DLC folder	$1 个更新与 DLC 文件夹
 In (.+), with (.+)\. Anything here can be changed later in Settings\.	在 $1 中，并有 $2。这里的任何内容之后都可以在“设置”里修改。
 In (.+)\. Anything here can be changed later in Settings\.	在 $1 中。这里的任何内容之后都可以在“设置”里修改。
+Version (.+), by (.+)\. Recommended for this phone\.	版本 $1，作者 $2。此驱动推荐用于此手机。
+Version (.+), by (.+)\.	版本 $1，作者 $2。
+Version (.+)\. Recommended for this phone\.	版本 $1。此驱动推荐用于此手机。
+Version (.+)\.	版本 $1。
+By (.+)\. Recommended for this phone\.	作者 $1。此驱动推荐用于此手机。
+By (.+)\.	作者 $1。
+Default \((.+)\)	默认（$1）
+Recommended \((.+)\)	推荐（$1）
+The phone's own driver for its (.+)\.	手机自带的驱动，适用于它的 $1。
+This phone's GPU is (.+)\. Look for drivers made for Adreno (.+)\.	此手机的 GPU 是 $1。请查找为 Adreno $2 制作的驱动。
+This phone's GPU is (.+)\. Check each release's supported GPUs\.	此手机的 GPU 是 $1。请查看每个发布版本支持的 GPU。
+This phone's GPU is (.+)\. Games need a PanVK build with placed memory maps, and not every build has them\. Check the release notes for your GPU model\.	此手机的 GPU 是 $1。游戏需要带放置式内存映射的 PanVK 构建，并非每个构建都有。请查看适用于你 GPU 型号的发布说明。
+It is made for (.+)\. This phone's GPU is (.+), so games may not start with it\. You can pick System again at any time\.	它是为 $1 制作的。此手机的 GPU 是 $2，游戏可能无法启动。你可以随时改回系统驱动。
+Not made for this phone's (.+)	不是为此手机的 $1 制作的
+Not installed: (.+)\. The drivers and your choice are as they were\.	未安装：$1。驱动和你的选择保持原样。
+The releases did not load: (.+)\. Check the connection and try again\.	发布版本未能加载：$1。请检查网络后重试。
+Installed and picked (.+) for this game\. It applies from the next game start\.	已安装并为该游戏选中 $1。将在下次游戏启动时生效。
+Installed and picked (.+)\. It applies from the next game start\.	已安装并选中 $1。将在下次游戏启动时生效。
+Install (.+)\?	安装 $1？
+Remove (.+)\?	移除 $1？
+GitHub answered (\d+)	GitHub 返回 $1
+(\d+(?:\.\d+)? [KM]B) of (\d+(?:\.\d+)? [KM]B)	$1 / $2
+Pre-release, (.+)	预发布，$1
+Every row you set for (.+) goes back to Auto\.	你为 $1 设置的每一行都会回到「自动」。
+For (.+) only; these win over Settings > Advanced\. Auto writes nothing\. A change applies at the next start\.	仅针对 $1；这些设置胜过 设置 > 高级。「自动」不写入任何内容。改动在下次启动时生效。
+([▾▸]) (Graphics|Performance|Memory|Input|Audio|Packing|Game|Diagnostics) \((\d+)\)	$1 $2（$3）
+A number from (.+) to (.+)\. Empty or Auto writes nothing\.	从 $1 到 $2 的数字。留空或「自动」不写入任何内容。
+The value after (.+)=\. Empty or Auto writes nothing\.	$1= 后面的值。留空或「自动」不写入任何内容。
+Auto: (.+)\. Settings: (.+)\.	自动：$1。设置：$2。
+Auto: (.+)\.	自动：$1。
+Set in (.+)\.	在 $1 中设置。
+This one has its own control: (.+)\.	此项由它自己的控件设置：$1。
+(.+) \(from Settings\)	$1（来自设置）

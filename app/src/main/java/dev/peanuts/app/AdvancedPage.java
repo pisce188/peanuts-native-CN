@@ -50,8 +50,8 @@ final class AdvancedPage {
         LinearLayout sw = new LinearLayout(a);
         sw.setOrientation(LinearLayout.HORIZONTAL);
         Switch exp = new TrSwitch(a), dv = new TrSwitch(a);
-        exp.setText("Experimental  ");
-        dv.setText("Developer  ");
+        exp.setText(Tr.t("Experimental") + "  ");
+        dv.setText(Tr.t("Developer") + "  ");
         exp.setChecked(experimental);
         dv.setChecked(dev);
         sw.addView(exp, Ui.wrap());

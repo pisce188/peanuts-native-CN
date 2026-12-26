@@ -1,5 +1,6 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.Tr;
 import dev.peanuts.app.TrRadioButton;
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -213,7 +214,7 @@ public final class DriverActivity extends Activity {
         View focus = null;
         for (String[] s : all) {
             String about = ABOUT.get(s[0]);
-            LinearLayout r = row(s[1], (about != null ? about + "\n" : "") + "github.com/" + s[0], v -> openSource(s));
+            LinearLayout r = row(s[1], (about != null ? Tr.t(about) + "\n" : "") + "github.com/" + s[0], v -> openSource(s));
             r.addView(chevron());
             sources.addView(r);
             if (s[0].equals(focusSource)) focus = r;
@@ -311,8 +312,8 @@ public final class DriverActivity extends Activity {
 
     private void remove(DriverPort.Driver d) {
         if (installing) return;
-        PUi.confirmDanger(this, "Remove " + d.name + "?", "Deleted: the app's copy of this driver.\n\nKept: the zip you installed it from, your games, packs and saves. "
-                + "This removes the driver for every game in the app. Games that picked it will use System.", "Remove driver", () -> {
+        PUi.confirmDanger(this, "Remove " + d.name + "?", Tr.t("Deleted: the app's copy of this driver.") + "\n\n"
+                + Tr.t("Kept: the zip you installed it from, your games, packs and saves. This removes the driver for every game in the app. Games that picked it will use System."), "Remove driver", () -> {
             if (installing) return;
             try { DriverPort.remove(this, d); } catch (ReflectiveOperationException | RuntimeException e) { Log.w(TAG, "remove driver: " + e); }
             render();
