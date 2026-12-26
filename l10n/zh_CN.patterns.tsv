@@ -81,3 +81,10 @@ While you play, the game is on this (\w+) and its companion on the TV\.	游玩�
 Bottom screen, Games without a companion, Swap screens and Match main screen brightness are for a second screen built into the device\. This (\w+) has none\.	下屏、没有伴侣的游戏、交换屏幕、匹配主屏亮度只适用于设备内置的第二块屏幕。这台$1没有第二块屏幕。
 (.+), the companion installs after it	$1，之后安装伴侣
 (.+)\. By touch: swipe in from the left edge, or the right edge for the quick menu, or Back	$1。触屏操作：从左边缘向内滑，或从右边缘向内滑打开快捷菜单，或按返回
+Step (\d+) of (\d+)	第 $1 步，共 $2 步
+(\d+) game folders	$1 个游戏文件夹
+(\d+) game folder	$1 个游戏文件夹
+(\d+) update and DLC folders	$1 个更新与 DLC 文件夹
+(\d+) update and DLC folder	$1 个更新与 DLC 文件夹
+In (.+), with (.+)\. Anything here can be changed later in Settings\.	在 $1 中，并有 $2。这里的任何内容之后都可以在“设置”里修改。
+In (.+)\. Anything here can be changed later in Settings\.	在 $1 中。这里的任何内容之后都可以在“设置”里修改。

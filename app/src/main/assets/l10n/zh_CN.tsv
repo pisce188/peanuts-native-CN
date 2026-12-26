@@ -1196,3 +1196,82 @@ On: the texture cache shrinks when Android stalls on memory	开启：Android 内
 Measured from free memory	根据可用内存测算
 The game's profile decides	由游戏配置决定
 1 level	1 层
+Welcome	欢迎
+All set	全部就绪
+Setting up Peanuts Native	正在设置 Peanuts Native
+Set up	开始设置
+Step 1	步骤 1
+Step 2	步骤 2
+Step 3	步骤 3
+Step 4	步骤 4
+Step 5	步骤 5
+File access	文件访问
+Your games	你的游戏
+New kits	新套件
+Keys, firmware and folders stay on this device.	密钥、固件和文件夹都留在这台设备上。
+Add your keys	添加密钥
+Add your firmware	添加固件
+Where are your games?	你的游戏在哪里？
+Keep your games up to date?	要让游戏保持最新吗？
+Looking for your games	正在查找你的游戏
+Your games are set up	你的游戏已设置好
+Your own Switch games, built for this device. Five short steps: file access, your keys, your firmware, your games and their updates.	属于你自己的 Switch 游戏，为这台设备构建。五个短步骤：文件访问、密钥、固件、游戏及其更新。
+The app reads your games and your firmware where you keep them, on this device or an SD card. Android asks for this once.	应用会从你存放游戏和固件的位置读取它们，无论在本机还是 SD 卡上。Android 只会询问一次。
+The prod.keys of your own console. The app opens NSP and XCI files with them; they never leave this device.	你自己主机的 prod.keys。应用用它打开 NSP 和 XCI 文件；密钥不会离开这台设备。
+Games take their fonts from it, Miis their parts. The same version as your keys.	游戏从固件中取字体，Mii 取所需的部分。固件版本要与密钥一致。
+Every folder with NSP, NSZ, XCI, XCZ, .nup files or dump folders. Add each place you keep games.	每个存放 NSP、NSZ、XCI、XCZ、.nup 文件或 dump 文件夹的位置。把你存放游戏的每处都添加进来。
+New games and fixes come as small build kits, without an app update. The app asks before it changes a game.	新游戏和修复以小体积的构建套件提供，不需要更新应用。应用在改动游戏前会先询问。
+game folder	游戏文件夹
+update and DLC folder	更新与 DLC 文件夹
+File access allowed	已允许文件访问
+Android opens its page for this app: turn the switch on, then come back here.	Android 会打开本应用的设置页：打开那个开关，然后回到这里。
+Allow access	允许访问
+Allow file access first	请先允许文件访问
+Not a prod.keys. Nothing was changed.	这不是 prod.keys 文件。未做任何改动。
+Choose another file	选择其他文件
+prod.keys added	已添加 prod.keys
+Choose prod.keys	选择 prod.keys
+Firmware not added: add your prod.keys	未添加固件：请先添加 prod.keys
+Add your keys first: the firmware is read with them	请先添加密钥：固件要用密钥来读取
+Go to keys	前往添加密钥
+Allow file access: the firmware is read then	请先允许文件访问：之后才能读取固件
+Firmware not added	未添加固件
+Not read. Pick your own console's firmware, the same version as your keys	未能读取。请选择你自己主机的固件，版本要与密钥一致
+A folder	文件夹
+Its NCA files, unpacked	其中未打包的 NCA 文件
+A .zip file	.zip 文件
+As it comes	原样提供
+Use Download	使用“下载”文件夹
+Use the Games folder	使用“游戏”文件夹
+Make a Games folder	创建“游戏”文件夹
+The Games folder could not be made. Add a folder instead.	无法创建“游戏”文件夹。请改为添加一个文件夹。
+Updates and DLC in a folder of their own? Add it too	更新和 DLC 放在单独的文件夹？也把它添加进来
+Add another update and DLC folder	再添加一个更新与 DLC 文件夹
+Every kit is signed, and the app checks it before it uses it.	每个套件都有签名，应用在使用前会先校验。
+Nothing is downloaded. You can turn it on later in Settings, under App.	不会下载任何内容。之后可在“设置”的“应用”里开启。
+Look for new kits	查找新套件
+Keys later: needed before your first build	稍后再添加密钥：首次构建前需要它
+Firmware later: needed before your first build	稍后再添加固件：首次构建前需要它
+Five steps, about a minute. Everything can be changed later in Settings.	五个步骤，约一分钟。之后都可以在“设置”里修改。
+Android lets an app read folders outside its own only with this access. The app reads the folders you add, and nothing leaves this device.	Android 只在这项授权下才允许应用读取自己以外的文件夹。应用只读取你添加的文件夹，任何内容都不会离开这台设备。
+An NSP or XCI file is locked with your console's keys. The app reads it with them on this device and never sends them anywhere.	NSP 或 XCI 文件用你主机的密钥加密。应用在本机上用密钥读取它，绝不把任何内容发送出去。
+Games take their fonts from your console's firmware, and Miis their parts. Without the fonts some games stop at their start.	游戏从主机的固件中取字体，Mii 也取所需的部分。没有字体，部分游戏会在启动处卡住。
+Add every folder you keep games in: the phone, an SD card, both. Open a folder's chip to remove it; its files stay.	把你存放游戏的所有文件夹都添加进来：手机、SD 卡，或两者。点开文件夹的标签可以移除它，其中的文件会保留。
+Game folders	游戏文件夹
+Update and DLC folders	更新与 DLC 文件夹
+Games found	找到的游戏
+Your games show on Home now. Anything here can be changed later in Settings.	你的游戏现在会显示在主页。这里的任何内容之后都可以在“设置”里修改。
+Not added yet	尚未添加
+Not allowed yet	尚未允许
+Needed for	用于
+Reading your games	读取你的游戏
+Building a game	构建游戏
+SD card	SD 卡
+How should the in-game menus look?	游戏内菜单要什么样式？
+Pick how the menus look in a game. The menu's own settings change it later.	选择游戏内菜单的样式。之后可在菜单自己的设置里更改。
+Two menus	两个菜单
+One menu at the right	右侧单个菜单
+The game menu at the left, the settings at the right.	游戏菜单在左边，设置在右边。
+Everything in one place over the game.	所有内容集中在一处，覆盖在游戏画面上。
+The game in full view on top, the menu below.	上屏全屏显示游戏，菜单在下方。
+For two screens	适用于双屏
