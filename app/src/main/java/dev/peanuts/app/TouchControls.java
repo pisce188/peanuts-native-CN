@@ -638,7 +638,7 @@ final class TouchControls extends View implements dev.peanuts.companion.ArrangeS
     /** Turbo's presses and the seconds they are spread over, typed (a number outside its range is the nearest one inside, an empty field changes nothing), and whether it runs from one tap to the next rather than while held */
     private void turboDialog(int s, int times, int seconds, boolean toggle) {
         android.widget.EditText n = number(times, 4, EditorInfo.IME_ACTION_NEXT), sec = number(seconds, 2, EditorInfo.IME_ACTION_DONE);
-        android.widget.CheckBox tap = new android.widget.CheckBox(getContext());
+        TrCheckBox tap = new TrCheckBox(getContext());
         tap.setText("Tap to start, tap again to stop (no need to hold)");
         tap.setTextSize(16);
         tap.setChecked(toggle);
@@ -646,7 +646,7 @@ final class TouchControls extends View implements dev.peanuts.companion.ArrangeS
             int a = typed(n), b = typed(sec);
             if (a >= 0 && b >= 0) timing(() -> editor.setTurbo(s, Math.max(1, a), b, tap.isChecked()));
         };
-        android.widget.Button ok = new android.widget.Button(getContext(), null, android.R.attr.buttonBarButtonStyle);
+        TrButton ok = new TrButton(getContext(), null, android.R.attr.buttonBarButtonStyle);
         ok.setText("OK");
         LinearLayout row = new LinearLayout(getContext());   // one row and the box under it, no title and no buttons below: in landscape the keyboard leaves room for no more
         row.setGravity(android.view.Gravity.CENTER_VERTICAL);
@@ -1242,7 +1242,7 @@ final class TouchControls extends View implements dev.peanuts.companion.ArrangeS
             body.row(dev.peanuts.ui.Sheet.slider(getContext(), rows[k], SHAPE_NAMES, Math.round((v[k] - ControlsDoc.SHAPE_MIN) * 10), "50 %", "150 %",
                     i -> { v[at] = ControlsDoc.SHAPE_MIN + i / 10f; apply.run(); }));
         }
-        android.widget.CheckBox centre = new android.widget.CheckBox(getContext());
+        TrCheckBox centre = new TrCheckBox(getContext());
         centre.setText("The middle presses too (no dead spot: each direction reaches the centre)");
         centre.setChecked(c.centre);
         centre.setOnCheckedChangeListener((b, on) -> { mid[0] = on; apply.run(); });

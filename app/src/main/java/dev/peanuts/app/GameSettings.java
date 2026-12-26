@@ -557,7 +557,7 @@ final class GameSettings {
                 + "submission (the older behaviour). A DM_NVN_GPU_TS line in env.txt wins.");
         android.widget.RadioGroup rg = new android.widget.RadioGroup(a);
         for (int k = 0; k < labels.length; k++) {
-            android.widget.RadioButton rb = new android.widget.RadioButton(a);
+            TrRadioButton rb = new TrRadioButton(a);
             rb.setText(labels[k]);
             rb.setId(k + 1);
             rg.addView(rb);
@@ -605,7 +605,7 @@ final class GameSettings {
         box.text(ResPresets.NOTE + " Menus and text follow the window. Sizes marked about are estimates. The 3D pictures are made from your game files when the game is prepared.");
         android.widget.RadioGroup rg = new android.widget.RadioGroup(a);
         for (int k = 0; k <= (simple ? ps.size() - 1 : ps.size()); k++) {   // the tester rows add Advanced after the presets
-            android.widget.RadioButton rb = new android.widget.RadioButton(a);
+            TrRadioButton rb = new TrRadioButton(a);
             if (k < ps.size()) {
                 ResPresets.Preset p = ps.get(k);
                 boolean missing = p.overlay() && SceneRes.overlay(rows, pd, p.id) == null;
@@ -658,7 +658,7 @@ final class GameSettings {
                   + "Made from your game files when the game is prepared; applies at the next start. A DM_ROMFS_OVERLAY line in env.txt wins.");
         android.widget.RadioGroup rg = new android.widget.RadioGroup(a);
         for (int k = 0; k < labels.length; k++) {
-            android.widget.RadioButton rb = new android.widget.RadioButton(a);
+            TrRadioButton rb = new TrRadioButton(a);
             rb.setText(labels[k]);
             rb.setId(k + 1);
             rg.addView(rb);

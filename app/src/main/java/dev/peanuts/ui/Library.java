@@ -1,6 +1,8 @@
 package dev.peanuts.ui;
 
 import dev.peanuts.app.Tr;
+import dev.peanuts.app.TrRadioButton;
+import dev.peanuts.app.TrSwitch;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
@@ -2079,7 +2081,7 @@ public final class Library {
         Sheet.Body wrap = new Sheet.Body(a);
         android.widget.RadioGroup g = new android.widget.RadioGroup(a);
         for (int i = 0; i < LibrarySort.MODES.length; i++) {
-            android.widget.RadioButton rb = new android.widget.RadioButton(a);
+            TrRadioButton rb = new TrRadioButton(a);
             rb.setId(View.generateViewId());
             rb.setText(LibrarySort.HINTS[i] == null ? LibrarySort.LABELS[i] : PUi.joined(LibrarySort.LABELS[i], LibrarySort.HINTS[i]));
             rb.setMinHeight(PUi.dp(a, 48));
@@ -2088,7 +2090,7 @@ public final class Library {
             if (i == LibrarySort.index(cur)) rb.setChecked(true);
         }
         wrap.group(g);
-        android.widget.Switch apart = new android.widget.Switch(a);
+        TrSwitch apart = new TrSwitch(a);
         apart.setText("Keep Ready, Build needed and Not supported yet apart");
         apart.setChecked(PeanutsPrefs.librarySortGrouped(a));
         apart.setMinHeight(PUi.dp(a, 48));
@@ -3259,7 +3261,7 @@ public final class Library {
         Sheet.Body wrap = new Sheet.Body(a);
         android.widget.RadioGroup g = new android.widget.RadioGroup(a);
         for (int i = 0; i < HomeViews.COUNT; i++) {
-            android.widget.RadioButton rb = new android.widget.RadioButton(a);
+            TrRadioButton rb = new TrRadioButton(a);
             rb.setId(View.generateViewId());
             rb.setText(HomeViews.NAMES[i]);
             rb.setMinHeight(PUi.dp(a, 48));

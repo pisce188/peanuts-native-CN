@@ -14,3 +14,40 @@ No app can open https://example.org/x	没有应用可以打开 https://example.o
 That folder is not on this phone's storage (content://x).	该文件夹不在此手机的存储中（content://x）。
 3 found	找到 3 个
 Build with update v65536	带上更新 v65536 构建
+All 12	全部 12
+Building 3	构建中 3
+Ready 8	就绪 8
+Build needed 2	需要构建 2
+Not Supported Yet 4	尚不支持 4
+3 hidden	3 个已隐藏
+Played 3 days ago	3 天前玩过
+Played on Jan 2, 2026	玩于 Jan 2, 2026
+3 h 43 min played	已玩 3 h 43 min
+What is new in 0.2.3.2	0.2.3.2 的新内容
+A fix for Super Mario Odyssey is ready	Super Mario Odyssey 的修复已就绪
+Builds start from 23:00	构建从 23:00 开始
+Looking in 2 folders…	正在查看 2 个文件夹…
+Looking in 1 folder…	正在查看 1 个文件夹…
+Done: 12 games in your library. Tap to read the folders again.	完成：游戏库里有 12 个游戏。点一下可重新读取文件夹。
+Done: 1 game in your library. Tap to read the folders again.	完成：游戏库里有 1 个游戏。点一下可重新读取文件夹。
+prod.keys is in the app (1234 bytes)	应用内已有 prod.keys（1234 字节）
+Firmware added from /storage/emulated/0/fw	已添加固件，来源 /storage/emulated/0/fw
+Original 1.2 GB	原始 1.2 GB
+Deleted game.nup, 1.2 GB freed	已删除 game.nup，释放 1.2 GB
+Could not delete game.nup	无法删除 game.nup
+All  132	全部  132
+New in 0.2.3.2  12	0.2.3.2 新增  12
+With a dual-screen companion  5	有双屏伴侣  5
+New in 0.2.3.2	0.2.3.2 新增
+In your library, ready.	在你的游戏库中，ready。
+Found by its short name odyssey	按简称 odyssey 找到
+Also known as Super Mario Odyssey	又名 Super Mario Odyssey
+Found by its title ID	按 Title ID 找到
+This title ID is its update	这个 Title ID 是它的更新
+This title ID is a DLC of it	这个 Title ID 是它的 DLC
+This file is update v65536. This app builds it.	此文件是更新 v65536，本应用会构建它。
+This file is an update this app does not build. Dump update v131072.	此文件是本应用不构建的更新。请转储更新 v131072。
+The base game, title ID 0100000000010000	基础游戏、Title ID 0100000000010000
+The base game and update v65536	基础游戏与更新 v65536
+Newest change, 1.2.0	最新变更：1.2.0
+ Try a short name or the title ID on your file.	  试试简称，或你文件上的 Title ID。

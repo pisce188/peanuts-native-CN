@@ -8,6 +8,9 @@ import android.os.Looper;
 import android.provider.DocumentsContract;
 import android.widget.Toast;
 
+import dev.peanuts.app.Tr;
+import dev.peanuts.app.TrTextView;
+
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -299,8 +302,8 @@ public final class ModImportUi {
         r.setPadding(0, 24, 0, 8);
         r.setClickable(true);
         r.setOnClickListener(l);
-        android.widget.TextView t = new android.widget.TextView(a);
-        t.setText(emoji + "  " + label);
+        TrTextView t = new TrTextView(a);
+        t.setText(emoji + "  " + Tr.t(label));
         t.setTextSize(16);
         r.addView(t);
         return r;

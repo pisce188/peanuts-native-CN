@@ -864,3 +864,221 @@ The build of	构建：
 This file is update	此文件是更新
 Try this if	在以下情况可试
 Turn off	关闭
+Grid	网格
+Row	横排
+Compact	紧凑
+Carousel	轮播
+Covers	封面
+All	全部
+Not played	未玩过
+Played today	今天玩过
+Played yesterday	昨天玩过
+Stop	停止
+Starting	正在启动
+Start	开始
+is ready to play.	已可以游玩。
+in progress	进行中
+making the game	正在预处理游戏
+installing the dual-screen companion	正在安装双屏伴侣
+importing the game	正在导入游戏
+, for later	，稍后
+needs a signed kit	需要已签名的套件
+Unsigned kit	未签名的套件
+hide	隐藏
+All files access	所有文件访问权限
+Name A–Z	名称 A–Z
+Recently added	最近加入
+Most recent first	最近玩过的排前面
+Newest in the library first	游戏库里最新加入的排前面
+Most hours first	游玩时间最长的排前面
+Building, playing, updating and what to try when something fails (opens the browser)	构建、游玩、更新，以及出问题时可以尝试什么（会打开浏览器）
+Layout, when it shows, size, opacity and vibration	布局、显示时机、大小、透明度与振动
+Where the game sits on this screen	游戏在这块屏上的位置
+Keeps the busiest threads off the small cores	让最忙的线程不落到小核上
+For all games. A game can have its own choice in the in-game menu	对所有游戏生效。单个游戏可以在游戏内菜单里另选
+The same look on a game's companion screen	游戏伴侣屏上也用同样的效果
+Game, pack and save folders	游戏、包与存档文件夹
+Remove leftovers and old files; never saves	删除残留和旧文件，绝不动存档
+While Home shows a game being prepared	主页显示有游戏正在准备时
+Can this phone run your games?	这台手机能跑你的游戏吗？
+Needs no game	不需要有游戏
+The newest log	最新的日志
+Your reports, their replies and fixes to try	你的报告、回复以及可以尝试的修复
+A report with the newest log, to peanuts-native.dev	把最新日志连同报告发送到 peanuts-native.dev
+Lets adb commands add games, start Prepare and install GPU drivers. Off: only you, in the app	允许 adb 命令添加游戏、启动准备和安装 GPU 驱动。关闭：只能在应用里由你本人操作
+· release app only	· 仅正式版应用可用
+From a backup; the current save is backed up first	从备份恢复；当前存档会先备份
+A .zip or a save folder	一个 .zip 或存档文件夹
+Backed up first; the game starts from the beginning	会先备份；游戏从头开始
+Remakes what does not fit	重新生成不合的部分
+Forget the job or delete its files	忘记该任务或删除它的文件
+One .zip, into a folder you pick	一个 .zip，解到一个你选的文件夹
+A .zip or a pack folder	一个 .zip 或包文件夹
+A shortcut that starts this game	启动这个游戏的快捷方式
+This game's newest run or build	这个游戏最近一次运行或构建
+Helps others with your GPU	用你的 GPU 帮助别人
+Prepare again rewrites the game's code from your dump (a few minutes; shaders are kept).	再次准备会从你的 dump 重写游戏的代码（需要几分钟；着色器会保留）。
+An extra driver setting is forcing the system driver. Change that setting to use your selected driver.	某个额外的驱动设置正在强制使用系统驱动。改掉那个设置才能用你选的驱动。
+Firmware and keys should be the same version.	固件和密钥应为同一版本。
+A new build starts only while the phone charges	仅在充电时开始新的构建
+Delete original dumps of games already built	删除已构建游戏的原始 dump
+The companion's screen follows the main screen's brightness	伴侣屏跟随主屏的亮度
+Make your own Miis for games	为游戏制作你自己的 Mii
+Cheats and mods in the quick menu	快捷菜单里的金手指与模组
+Also offer a new version on its first day, before it is a full release	新版本发布第一天、还没正式发布时也提供
+Games find your amiibo on Peanuts' stand, from their next start. Off: they find none, as before.	游戏从下次启动起会在 Peanuts 的台座上找到你的 amiibo。关闭：和以前一样找不到。
+Turning this on downloads each amiibo's picture from AmiiboAPI on GitHub (raw.githubusercontent.com) when a page shows it. Off: Peanuts' own card, nothing downloaded.	开启后，页面显示 amiibo 时会从 GitHub 上的 AmiiboAPI（raw.githubusercontent.com）下载它的图片。关闭：用 Peanuts 自己的卡片，不下载任何东西。
+Pages for your games on the second screen	副屏上你的游戏页面
+Pages for your games beside them, or in the in-game menu	你的游戏页面：放在游戏旁边，或在游戏内菜单里
+developer readout on (long press to turn off)	开发者读数已开启（长按关闭）
+Used by games and companions. Missing characters in Android's fonts can prevent a game from starting.	供游戏和伴侣使用。Android 字体里缺字可能导致游戏无法启动。
+On: no .nup copy for NSP and XCI	开：NSP 和 XCI 不复制 .nup
+Off: imports into a .nup copy	关：导入时会复制成 .nup
+Off. Tap to follow the system's touch feedback setting again.	关。点一下可重新跟随系统的触摸反馈设置。
+System: follows Android's touch feedback setting. Tap to turn the app's own haptics off.	系统：跟随 Android 的触摸反馈设置。点一下可关闭应用自己的触感。
+Reduced: fades and progress only. Tap to follow the system's animation setting again.	减弱：只保留淡入淡出和进度。点一下可重新跟随系统的动画设置。
+System: follows Android's animation setting. Tap for reduced motion (fades and progress only).	系统：跟随 Android 的动画设置。点一下改为减弱动效（只保留淡入淡出和进度）。
+On: soft sounds for each step, choice and Play. Silent when Android's touch sounds are off or the phone is on silent.	开：每一步、每次选择和开始游戏时播放轻柔提示音。Android 的触摸提示音关闭或手机静音时不响。
+Off. Tap for soft sounds on each step, choice and Play, here and in the in-game menus.	关。点一下开启轻柔提示音：每一步、每次选择和开始游戏时都会响，这里和游戏内菜单都包括。
+On: music or a video keeps playing beside the game.	开：音乐或视频会伴随游戏继续播放。
+Off: starting a game pauses music or a video.	关：启动游戏时会暂停音乐或视频。
+On: messages for testers and the in-game menu's tool words show. Tap to turn them off.	开：显示给测试者的消息和游戏内菜单里的工具用词。点一下关闭。
+Off: no messages for testers, and the in-game menu in plain words. The log keeps them. Tap to show them.	关：不显示给测试者的消息，游戏内菜单用普通说法。日志里仍然保留。点一下显示它们。
+On: games start on the other screen, the companion is on this one. Tap to swap back. Takes effect at the next game start.	开：游戏在另一屏启动，伴侣在本屏。点一下换回。下次启动游戏时生效。
+Off: games start on this screen, the companion is on the other one. Tap to swap, for a clip-on top screen. Takes effect at the next game start.	关：游戏在本屏启动，伴侣在另一屏。点一下交换，适用于夹在上方的副屏。下次启动游戏时生效。
+Play on the TV: a game starts full screen on a TV or monitor. Tap to follow the system.	在电视上玩：游戏在电视或显示器上全屏启动。点一下恢复跟随系统。
+System: a TV or monitor shows what Android sends it. Tap to start games on the TV instead.	系统：电视或显示器显示 Android 发送给它的内容。点一下改为在电视上启动游戏。
+On: a second screen shows the game you are on, with Play and its page. Tap to leave that screen to Android.	开：副屏显示你正在看的游戏，以及“开始游戏”和它的页面。点一下把这块屏交还给 Android。
+Off: a second screen shows Android's own launcher while you are here. Tap to turn it on.	关：你在这里时，副屏显示 Android 自己的桌面。点一下开启。
+On: with a controller connected, the game shares this screen with its companion. Arrange screens in the in-game menu moves them.	开：连接手柄后，游戏与伴侣共用这块屏。游戏内菜单里的“排列屏幕”可以调整两者位置。
+Off: the game keeps the whole screen; Companion in the in-game menu opens the companion over it.	关：游戏占满整屏；游戏内菜单里的“伴侣”会在其上打开伴侣。
+Play on the TV is on: the game goes to the TV, its companion stays on this device.	“在电视上玩”已开启：游戏输出到电视，伴侣留在此设备上。
+On: while you play on this device, a connected TV or monitor shows the companion.	开：你在此设备上玩时，连接的电视或显示器显示伴侣。
+Off: the companion stays on this device.	关：伴侣留在此设备上。
+Needs Bottom screen on.	需要开启“下屏”。
+Android's own screen while you play. Tap for the game's live stats there.	你玩时显示 Android 自己的屏幕。点一下改为在那里显示游戏的实时统计。
+Stats: frame rate, frame times, GPU, CPU, temperature, battery and the game's RAM while you play. A four-finger tap on the game hides or shows it. Tap for the game's cover instead.	统计：游玩时显示帧率、帧时间、GPU、CPU、温度、电量以及游戏占用的内存。在游戏上四指轻点可隐藏或显示。点一下改为显示游戏封面。
+The game's cover stays on the second screen while you play. A four-finger tap on the game hides or shows it. Tap to leave it to Android.	你玩时副屏显示游戏的封面。在游戏上四指轻点可隐藏或显示。点一下把它交还给 Android。
+Reads the folders again	重新读取文件夹
+Needed to build a game (Build asks for them). Tap to pick the prod.keys from your own console.	构建游戏时需要（构建时会要求）。点一下从你自己的主机里选 prod.keys。
+Reading the firmware…	正在读取固件…
+Waiting for file access	正在等待文件访问权限
+Firmware added	已添加固件
+not added yet	尚未添加
+Firmware and keys	固件与密钥
+Choose keys	选择密钥
+Pick your prod.keys	选择 prod.keys
+Pick the folder your firmware is extracted into, or a firmware .zip (its NCA files flat inside, stored or deflated).	选择已解压的固件文件夹，或固件 .zip（里面的 NCA 文件平铺，可用 stored 或 deflated 压缩）。
+Folder	文件夹
+Pick your firmware folder	选择固件文件夹
+Zip file	Zip 文件
+Pick your firmware zip	选择固件 zip
+Pick the file from the phone's storage (not Recent or a cloud provider), so the app can open it by its path.	请从手机的存储里选文件（不要从“最近”或云服务里选），这样应用才能按路径打开它。
+Waiting for file access: allow All files access for the app, and the firmware is read.	正在等待文件访问权限：为应用开启“所有文件访问权限”后就会读取固件。
+Allow alarms	允许闹钟
+Without it the app waits in the background, and Android may stop that wait before the night.	没有它，应用只能在后台等待，而 Android 可能在天亮前就中止这次等待。
+Android has no Alarms & reminders page here	此设备上的 Android 没有“闹钟和提醒”页面
+the picker gave no file	选择器没有返回文件
+that file is too large for a prod.keys	该文件对 prod.keys 来说太大了
+Keys loaded	已载入密钥
+That file is not a prod.keys the app can read. Your keys were not changed. Pick the prod.keys from your own console, the same version as your firmware.	该文件不是应用能读的 prod.keys。你的密钥没有被改动。请从你自己的主机里选与固件同版本的 prod.keys。
+The importer is not in this build: the firmware is read when it is.	此构建不含导入器：等它可用时才会读取固件。
+Firmware not added: add your prod.keys first (Keys, above). The firmware is read then; choose it again if it is not.	未添加固件：请先添加 prod.keys（见上方“密钥”）。之后才会读取固件；若没有读取请再选一次。
+Copying the firmware zip…	正在复制固件 zip…
+that file is too large for a firmware zip	该文件对固件 zip 来说太大了
+Nothing to free: no built game still has its original game files in your folders (or the library is still scanning).	没有可释放的空间：没有已构建游戏还在你的文件夹里保留原始游戏文件（或者游戏库仍在扫描）。
+These games are built, so they play and rebuild without their original dump. Keep the original if you will add a later game update: an update can only be applied to the original.	这些游戏已构建，所以没有原始 dump 也能玩、能重新构建。如果之后要加游戏更新，请保留原始文件：更新只能作用在原始文件上。
+Delete the original dump?	删除原始 dump？
+To add a later game update you will need this file again.	以后要添加游戏更新时还需要这个文件。
+Deleted	已删除
+Could not delete	无法删除
+peanuts cracked	Peanuts 已破解
+Dual-screen companion	双屏伴侣
+Play together	联机游玩
+Not in your library	不在你的游戏库里
+Open game page	打开游戏页
+Add game files	添加游戏文件
+Your files have an update this app does not build	你的文件里有本应用不构建的更新
+Dump update	转储更新
+Brought by	提供
+The base game	基础游戏
+. No update.	。没有更新。
+. Version	。版本
+, no update.	，没有更新。
+is the newest.	是最新的。
+Without it, the base game builds too.	没有它也能构建基础游戏。
+Optional. DLC you own goes with the game into the build.	可选。你拥有的 DLC 会和游戏一起进入构建。
+Your files	你的文件
+The base game and an update	基础游戏与某个更新
+How it runs	运行情况
+Still being brought up on Android	在 Android 上仍在完善
+It may stop or draw wrongly on any device.	在任何设备上都可能停止或画面异常。
+The Readiness check in Settings, Help says what this device has.	“设置 › 帮助”里的就绪检查会显示这台设备具备什么。
+On the second screen while you play, from Settings, App.	游玩时显示在副屏，可在“设置 › 应用”里开启。
+Tested between two devices on the same Wi-Fi.	已在同一 Wi-Fi 下的两台设备之间测试。
+Mod kit:	模组套件：
+Add the mod in the game's Mods & Cheats, the build kit makes it run.	在游戏的“模组与金手指”里添加该模组，构建套件会让它运行起来。
+Cheats come with it	自带金手指
+Turn them on in the game's Mods & Cheats.	在游戏的“模组与金手指”里打开。
+Plays together with a PC that hosts the game.	可以与托管该游戏的电脑一起游玩。
+Up to	上限
+Frame rate cap, in the game's Graphics.	帧率上限，在游戏的“画面”里设置。
+Display Fill	显示：填满
+Not tested on this game yet.	还没有在这个游戏上测试。
+The picture takes the shape of your screen.	画面会按你的屏幕形状铺开。
+A game option of its own	游戏自己的选项
+game options of its own	游戏自己的选项
+In the game's Game options.	在游戏的“游戏选项”里。
+Known issues	已知问题
+None listed	暂无
+Reports from players are on GitHub.	玩家的反馈在 GitHub 上。
+Reports on GitHub	GitHub 上的反馈
+Reports on GitHub, opens the browser	GitHub 上的反馈，会打开浏览器
+Show the older version	显示旧版本
+older versions	旧版本
+Dump the base game. This app builds it without an update.	转储基础游戏。本应用不需要更新也能构建它。
+Dump the base game and one of its updates. Their title IDs differ in the last three digits only: 000 is the game, 800 its update.	转储基础游戏和它的某个更新。两者的 Title ID 只有最后三位不同：000 是游戏，800 是它的更新。
+Copy title ID	复制 Title ID
+The companions' runtime	伴侣的运行时
+Its notice	它的声明
+All notices	所有声明
+This app's license notice	本应用的许可声明
+Read	查看
+From Eden and lsfg-vk	来自 Eden 与 lsfg-vk
+Frame generation without Lossless.dll	无需 Lossless.dll 的帧生成
+pnk crates	pnk 相关 crate
+Reads and checks .pnk build kits	读取并校验 .pnk 构建套件
+Build Kits	构建套件
+peanuts-kits signed kit feed	peanuts-kits 的已签名套件源
+The FSR upscaler	FSR 超分辨率器
+Loads a custom GPU driver	加载自定义 GPU 驱动
+Unpacks the shader library	解包着色器库
+The font games fall back to	游戏回退时使用的字体
+Shader translation, the default Miis	着色器转换、默认的 Mii
+Some fixes, adapted	一些修复（已适配）
+The Miis' colours and face layout	Mii 的配色与面部布局
+Unpacks the Mii parts' textures	解包 Mii 部件的贴图
+Every amiibo's name, use and picture	所有 amiibo 的名称、用处与图片
+tmouh's 60 fps for Animal Crossing	tmouh 为《动物森友会》做的 60 fps
+.bin files, or ZIP packs of them	.bin 文件，或打包成 ZIP 的 .bin
+Every .bin in it and its folders	其中及其子文件夹里的所有 .bin
+Not in a local room	不在本地房间中
+No save yet	还没有存档
+Backing up	正在备份
+Just now	刚刚
+Not backed up	未备份
+You can send a new report with the log	你可以带着日志再发一份报告
+For every controller, and the phone without one. A game can turn it off for itself.	对所有手柄、以及没有手柄的手机生效。单个游戏可以自己关闭。
+Saving	正在保存
+A .zip or a .txt	一个 .zip 或 .txt
+With Atmosphère, Eden or Ryujinx folders, or a mod's	含 Atmosphère、Eden 或 Ryujinx 文件夹，或某个模组的
+The Cheats and Mods tabs in the quick menu	快捷菜单里的“金手指与模组”标签页
+Its files as you added them, in Atmosphère's folders	按你添加时的样子保存的文件，位于 Atmosphère 的文件夹里
+A .zip or a pack folder made elsewhere	在别处做好的 .zip 或包文件夹
+A shortcut that opens this game	打开这个游戏的快捷方式
+The newest build of this game, for a bug report	这个游戏最新的构建，用于错误报告
+Only this file. The app asks for each one	只有这个文件。每个文件应用都会问你
+On the second screen, a TV or beside the game	在副屏、电视上，或游戏旁边
+A mod kit downloaded on another device	在另一台设备上下载的模组套件
+The app needs All files access to read the games in these folders	应用需要“所有文件访问权限”才能读取这些文件夹里的游戏
+Once a day on Wi-Fi, from peanuts-kits on GitHub	每天一次，经 Wi-Fi 从 GitHub 上的 peanuts-kits 获取

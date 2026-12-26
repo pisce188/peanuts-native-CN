@@ -971,7 +971,7 @@ public final class GameActivity extends Activity implements SurfaceHolder.Callba
      */
     private void readinessDialog(String title, String msg, String details, String report, String go, boolean required) {
         String id = titleId();
-        android.widget.CheckBox again = required ? null : new android.widget.CheckBox(this);
+        TrCheckBox again = required ? null : new TrCheckBox(this);
         AlertDialog.Builder b = new dev.peanuts.ui.Sheet(this).setTitle(title).setCancelable(false).setNeutralButton("Details", null);
         if (again == null) b.setMessage(msg);
         else {

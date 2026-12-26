@@ -1,6 +1,7 @@
 package dev.peanuts.ui;
 
 import dev.peanuts.app.Tr;
+import dev.peanuts.app.TrRadioButton;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
@@ -326,11 +327,12 @@ public final class KitsPage extends Activity {
                         {"build", "Only when I build", "A game gets its kit when you build it"}, {"off", "Off", "Nothing is looked for or downloaded by itself"}};
         String now = companions ? PeanutsPrefs.companionsAuto(this) ? "mine" : "ask" : !PnkFeedClient.feedAllowed(this) ? "off" : PeanutsPrefs.kitsAhead(this);
         for (String[] x : m) {
-            android.widget.RadioButton rb = new android.widget.RadioButton(this);
+            TrRadioButton rb = new TrRadioButton(this);
             rb.setId(View.generateViewId());
-            android.text.SpannableString s = new android.text.SpannableString(x[1] + "\n" + x[2]);
-            s.setSpan(new android.text.style.AbsoluteSizeSpan(13, true), x[1].length(), s.length(), 0);
-            s.setSpan(new android.text.style.ForegroundColorSpan(PUi.col(this, R.color.pn_text_2)), x[1].length(), s.length(), 0);
+            String head = Tr.t(x[1]), tail = Tr.t(x[2]);
+            android.text.SpannableString s = new android.text.SpannableString(head + "\n" + tail);
+            s.setSpan(new android.text.style.AbsoluteSizeSpan(13, true), head.length(), s.length(), 0);
+            s.setSpan(new android.text.style.ForegroundColorSpan(PUi.col(this, R.color.pn_text_2)), head.length(), s.length(), 0);
             rb.setText(s);
             rb.setTextSize(16);
             rb.setPadding(PUi.dp(this, 16), PUi.dp(this, 5), 0, PUi.dp(this, 5));

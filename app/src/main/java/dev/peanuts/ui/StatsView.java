@@ -1,5 +1,7 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.TrCheckBox;
+import dev.peanuts.app.TrRadioButton;
 import dev.peanuts.app.TrTextView;
 import android.app.ActivityManager;
 import android.content.Context;
@@ -1021,7 +1023,7 @@ public final class StatsView extends FrameLayout {
         android.widget.RadioGroup g = new android.widget.RadioGroup(c);
         for (int i = 0; i < labels.length; i++) {
             int k = i;
-            android.widget.RadioButton b = new android.widget.RadioButton(c);
+            TrRadioButton b = new TrRadioButton(c);
             b.setId(View.generateViewId());
             b.setText(labels[i]);
             b.setTextSize(15);
@@ -1064,7 +1066,7 @@ public final class StatsView extends FrameLayout {
         String[] keys = {StatsConfig.SIMPLE, StatsConfig.FULL};
         for (int i = 0; i < keys.length; i++) {
             String k = keys[i];
-            android.widget.RadioButton b = new android.widget.RadioButton(c);
+            TrRadioButton b = new TrRadioButton(c);
             b.setId(View.generateViewId());
             b.setText(names[i]);
             b.setTextSize(15);
@@ -1207,7 +1209,7 @@ public final class StatsView extends FrameLayout {
 
     /** A switch row, as the top screen panel's (PanelPolish draws the switch): its name at the left, the switch at the right */
     private android.widget.CheckBox toggle(Context c, String label, boolean on, View.OnClickListener l) {
-        android.widget.CheckBox b = new android.widget.CheckBox(c);
+        TrCheckBox b = new TrCheckBox(c);
         b.setText(label);
         b.setTextSize(16);
         b.setTextColor(text);

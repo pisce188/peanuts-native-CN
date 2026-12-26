@@ -1599,7 +1599,7 @@ public final class MainActivity extends Activity {
                 box.text(b.message + "\n\n" + PrepareText.ANYWAY_WARNING);
                 box.add(Ui.details(this, b.detail + "\nPack: " + g.packDir), dev.peanuts.ui.Sheet.LABEL);
 
-                android.widget.CheckBox again = new android.widget.CheckBox(this);
+                TrCheckBox again = new TrCheckBox(this);
                 again.setText("Don't show for this game version again");
                 if (rememberKey == null) again.setEnabled(false);
                 box.group(again);

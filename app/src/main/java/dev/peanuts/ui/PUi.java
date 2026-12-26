@@ -1,5 +1,6 @@
 package dev.peanuts.ui;
 
+import dev.peanuts.app.Tr;
 import dev.peanuts.app.TrButton;
 import dev.peanuts.app.TrSwitch;
 import dev.peanuts.app.TrTextView;
@@ -119,7 +120,7 @@ public final class PUi {
                 s.append(' ');   // read as a pause
                 s.setSpan(new Bar(), at, at + 1, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
             }
-            s.append(parts[i]);
+            s.append(Tr.t(parts[i]));   // a part is a label of its own: Tr.t leaves a span or Chinese as it is
         }
         return s;
     }
