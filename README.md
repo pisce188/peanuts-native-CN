@@ -21,6 +21,31 @@
 > [!NOTE]
 > Peanuts Native is in development. The current release is on the [releases page](https://github.com/igawa6/peanuts-native/releases). It is not affiliated with Nintendo.
 
+---
+
+## 简体中文版（本仓库）
+
+本仓库是 [igawa6/peanuts-native](https://github.com/igawa6/peanuts-native) 的**简体中文分支**（`pisce188/peanuts-native-CN`），在上游基础上加入简体中文界面与游戏中文名。
+
+**下载**：[本仓库 Releases](https://github.com/pisce188/peanuts-native-CN/releases/latest) 里的 `PeanutsNative-<版本>.apk`（版本号形如 `0.2.3.1`，第四段是本分支的构建号，与官方包同版本号但签名不同，**不能覆盖安装官方版**，需先卸载官方版；卸载会清掉应用内的 `prod.keys`、固件字体与设置，重装后在应用里重新选一次）。手机语言为中文时界面自动显示简体中文，其他语言仍是英文。
+
+本分支相对上游的改动：
+
+1. **界面简体中文**：不改上游英文原文，英文始终是查找键；运行时由 `dev.peanuts.app.Tr` 从 APK 资源里的 `assets/l10n/zh_CN.tsv`（精确词条）与 `zh_CN.patterns.tsv`（整串正则规则）查表替换，跟随手机语言，未命中时回退英文。全部 `TextView` / `Button` / `EditText` / `CheckBox` / `Switch` / `RadioButton` 换成 `Tr*` 子类，`Sheet` 弹窗与各页面文案一并覆盖：主页与库、游戏页、构建日志、套件、存档、联机、作弊/模组、GPU 驱动页、开发者与高级页（`DM_*` 环境变量说明）等。
+2. **游戏中文名**：`release/zh-names.tsv`（281 条 Title ID → 中文名）由 `scripts/zh_names.py` 合并进 `release/games.json` / 游戏目录与 `app/src/main/res/raw/peanuts_games.json`，游戏在哪一处显示都按 **Title ID** 取名，所以韩版、日版转储也显示同一个中文名（如 `01008D7016438000` → 十三机兵防卫圈）。
+3. **构建与发布**：新增工作流 [`.github/workflows/android-cn.yml`](.github/workflows/android-cn.yml)（手动指定 `version` 构建 APK，可选 `publish` 发布到本仓库 Releases）。
+4. **本地化工具与测试**：`l10n/`（词典与回归样例）、`tools/l10n/`（校验、扫描、同步进 assets）、`tests/test_l10n.py`；用法见 [l10n/README.md](l10n/README.md)。
+
+上游发布新版本后，合并并运行：
+
+```sh
+python3 -m tools.l10n.sync --check   # 词典格式与 assets 同步校验
+python3 -m unittest tests.test_l10n # 回归测试
+```
+
+---
+
+
 ## Contents
 
 [Supported games](#supported-games) | [Features](#features) | [What you need](#what-you-need) | [Getting started](#getting-started) | [Settings](#settings-worth-knowing) | [Companions](#companions) | [FAQ](#faq) | [Contributing](#contributing) | [Credits](#credits-and-license)

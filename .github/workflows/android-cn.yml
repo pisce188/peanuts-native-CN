@@ -157,7 +157,7 @@ jobs:
           if gh release view "$tag" > /dev/null 2>&1; then
             gh release upload "$tag" "PeanutsNative-$VERSION.apk" --clobber
           else
-            gh release create "$tag" "PeanutsNative-$VERSION.apk" --prerelease \
+            gh release create "$tag" "PeanutsNative-$VERSION.apk" \
               --title "Peanuts Native 中文版 $VERSION" \
-              --notes "Peanuts Native 中文版的 $VERSION：界面简体中文（跟随手机语言），其余与上游 $VERSION 相同。"
+              --notes-file .github/cn-release-notes.md
           fi
