@@ -44,6 +44,28 @@ python3 -m tools.l10n.sync --check   # 词典格式与 assets 同步校验
 python3 -m unittest tests.test_l10n # 回归测试
 ```
 
+### 中文双屏伴侣包
+
+双屏伴侣包会**优先下载已支持的汉化版**：在 app 的游戏界面点下载即可，表里有的游戏走中文包，其余仍走官方英文伴侣包目录。汉化包托管在 [peanuts-native-companion-releases-CN](https://github.com/pisce188/peanuts-native-companion-releases-CN/releases)，下载需要**魔法上网**（能访问 GitHub）。
+
+已支持的汉化游戏伴侣包如下：
+
+| 游戏 | TitleID | 作者 |
+|---|---|---|
+| 集合啦！动物森友会 | `01006F8002326000` | [gabrie](https://github.com/gabrie) |
+| 塞尔达传说 旷野之息 | `01007EF00011E000` | [gabrie](https://github.com/gabrie) |
+| 塞尔达传说 智慧的再现 | `01008CF01BAAC000` | [gabrie](https://github.com/gabrie) |
+| 勇者斗恶龙XI S | `01006C300E9F0000` | [gabrie](https://github.com/gabrie) |
+| 勇者斗恶龙 创世小玩家2（港版） | `01001C500E72E000` | [gabrie](https://github.com/gabrie) |
+| 最终幻想 共鸣（亚版） | `0100B8A026F14000`<br>`0100606026F12000` | [gabrie](https://github.com/gabrie) |
+| 星之卡比 探索发现 | `01004D300C5AE000` | [gabrie](https://github.com/gabrie) |
+| 超级马力欧兄弟 惊奇 | `010015100B514000` | [gabrie](https://github.com/gabrie) |
+| 女神异闻录5 皇家版（亚洲版） | `01004B10157F2000`<br>`01005CA01580E000` | [gabrie](https://github.com/gabrie) |
+| 宝可梦传说 阿尔宙斯 | `01001F5010DFA000` | [gabrie](https://github.com/gabrie) |
+| 塞尔达传说 王国之泪 | `0100F2C0115B6000` | [gabrie](https://github.com/gabrie) |
+
+同一游戏的多行 TitleID 共用同一个汉化包（内容相同，仅包内 `title_id` 不同）；后加的地区版 TitleID（`0100606026F12000`、`01005CA01580E000`）是把原包重打包得到的，能否加载取决于该地区游戏本体的构建版本（`build_ids` 仍是原包的）。
+
 ---
 
 
